@@ -1,31 +1,31 @@
 {
-  "date": "2026-11-27",
-  "updated_at": "2026-11-27 23:47 UTC",
+  "date": "2026-11-28",
+  "updated_at": "2026-11-28 22:16 UTC",
   "stats": {
-    "total": 17,
-    "total_reach_display": "16.0M",
-    "brands_hit": 7,
+    "total": 8,
+    "total_reach_display": "12.3M",
+    "brands_hit": 3,
     "brands_total": 10,
-    "media_count": 16
+    "media_count": 7
   },
   "brand_counts": {
     "eufyMake": 1,
-    "Bambu Lab": 7,
-    "xTool": 2,
-    "Procolored": 1,
-    "Anycubic": 2,
+    "Bambu Lab": 6,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
     "Formlabs": 0,
     "Longer": 0,
     "Elegoo": 0,
-    "Creality": 2,
-    "Cricut": 3
+    "Creality": 0,
+    "Cricut": 1
   },
   "articles": [
     {
-      "id": "f0e1b3d871",
-      "title": "Best 3D printer deal: Save $40 on Bambu Lab A1 mini combo",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92dTNScmlBQTN1V25GVDhZNWJLckpvdGxHWGdIRlV3Z3pobWRqM09NN2k5ZmRCUnRCZjNvLWxiS0ZnaXBNUXJscUFoN3pSQmJWQlp0czgtYU5ZN0YxOFpaa1IxTnZVWF93X3MwdF9MdWRUR29JRTFHREppcng5QWM?oc=5",
-      "media": "Mashable",
+      "id": "5ae19819a7",
+      "title": "Bambu Lab’s 3D printers smashed our workshop tests — here's the ones to buy",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZXJwSXYxLWdnZkVsbktTVjBVSlBOUjItcVF6YTI5T1p6Z1JBMWJVemJKYUk0TXVodnNYdHpKdDVhbThUUG9NMFM0MEhXMHBVSmpaMEZuYThCaFdGWGdjeXZCamt1aUVBbzlzM2tTa0t4VzRzUXpOX0t2TDNFQk1DaE9wZ0Y2aDhqUUtkX0JEM0xIcXhlSnJrQnYzMlY4bUdUcmFXSm9VMUduV3lzQ3IwX1FlN0Z5RlJYa2p2Z1Q5QW50a2phQWh3NWM1NA?oc=5",
+      "media": "TechRadar",
       "uvpm": 10000000,
       "uvpm_display": "10.0M",
       "tier": 1,
@@ -33,29 +33,29 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-11-27T20:34:47+00:00",
-      "summary": "Best 3D printer deal: Save $40 on Bambu Lab A1 mini combo &nbsp;&nbsp; Mashable"
+      "published": "2026-11-28T13:20:14+00:00",
+      "summary": "Bambu Lab’s 3D printers smashed our workshop tests — here's the ones to buy &nbsp;&nbsp; TechRadar"
     },
     {
-      "id": "8b4ba04e65",
-      "title": "Beyond 3D Printing: xTool X1 Expands the Maker’s Toolkit with Five Laser Technologies",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa3JrVU1ZdHVXaE9CRXJLekxYNExYd1R0RjVFWHBFSFcxXzNRZVR0d3NROThmdmtpZ2piOXoxRHlSQkhDbUNFbEF4WER5WWZ2MDZOTWpQakVMaDZvWnluTHNrYVVzZlJMOFBLYkE2ZXEtd0tJYzFaaVptYnN5Qmo0UXc5dXFDY09KVlk1UEUxOHhOWjNkQ19LSWF6MnAzakhUdVVXb1RaZGY?oc=5",
-      "media": "All3DP",
-      "uvpm": 1800000,
-      "uvpm_display": "1.8M",
+      "id": "5f6f0d61a6",
+      "title": "Bambu Lab Enters 3D Scanning With $1,699 S1 and Free Pro Editing Tools",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0I2WnBzMWM3MlBrM3F0Z0J4MU1OT3hFcHExblp0VnFTOTdjaEVjQkt3WmFuN08wbWdJNWlSbHM4aVpMM19pcUJHQW9NMWdNQ00wTkNjREdkeU5lT0ZuS1lFRVJFRWZ0LVh5SUhiazBVSTl5MnduMlh4NnZxZG01Zm00bUxFLVRHQ0F2dHdrRWRITUt1LWJpOTRDVGozcFlLWnpSNHZiUU10VWE0MHotNnRB?oc=5",
+      "media": "3D Printing Industry",
+      "uvpm": 850000,
+      "uvpm_display": "850K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "xTool"
+        "Bambu Lab"
       ],
-      "published": "2026-11-27T14:58:40+00:00",
-      "summary": "Beyond 3D Printing: xTool X1 Expands the Maker’s Toolkit with Five Laser Technologies &nbsp;&nbsp; All3DP"
+      "published": "2026-11-28T10:28:08+00:00",
+      "summary": "Bambu Lab Enters 3D Scanning With $1,699 S1 and Free Pro Editing Tools &nbsp;&nbsp; 3D Printing Industry"
     },
     {
-      "id": "000eb338a8",
-      "title": "UK in-store debut for eufyMake as Anker opens first UK store",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObnM1Z3d0S1lGdGg0blpERkkteFQtMXVyd2xzaUVSRl9SQkl0Rmp0bnIxSHRLelFSUnBMZ0c1YjBWQ3pBYmdlNEdUZng4QUVLdmoyMzduTF9XdVNRUm45N2RBNzJvY19DWE9MTl91cENXaU9VZlRDQUdob1lYRmkwbjVXVlhIelhyd3o4aFFxSTl4MEZ1T0l5anBiekNHQWdj?oc=5",
-      "media": "Printweek",
+      "id": "68d328d1d0",
+      "title": "Make custom phone cases, gifts, and more: eufyMake’s E1 UV printer is over $1000 off for Black Friday",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOWZwalkxNnhVQ2I3TnNfaEFfRl9EdU94UVJaeDJxUnYzVmZnZXBiWGRUWW5RaGlUNEIwSUxMOGFLVFlvSmliSDZYOGw1Z1dBYy1oX19Obk1UaEE1Y2dFcVczZHVlQ09XcDZMU0h3dWdmcjFuZEVpUTJoUkNFVzB1cFlNaXpnMHFYTlA3WG9OWXlrZTZXUzBXVXFXY213a0tYVmF0dVBpTEVZVEhNU0w1dm5NWUNGb0FvdVg4TVZPQjd0aE1EZ2c?oc=5",
+      "media": "9to5Toys",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -63,13 +63,13 @@
       "brands": [
         "eufyMake"
       ],
-      "published": "2026-11-27T13:41:36+00:00",
-      "summary": "UK in-store debut for eufyMake as Anker opens first UK store &nbsp;&nbsp; Printweek"
+      "published": "2026-11-28T20:47:00+00:00",
+      "summary": "Make custom phone cases, gifts, and more: eufyMake’s E1 UV printer is over $1000 off for Black Friday &nbsp;&nbsp; 9to5Toys"
     },
     {
-      "id": "6df5d77143",
-      "title": "Best Black Friday 2026 3D Printer deals live — hot deals on Creality, Prusa, Bambu Lab, Elegoo, Anycubic, and more",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRjk5aEVuMW43Y2JGc2luUGlrX2VmRjBEWV9VaXBoV0Vqc2JKOWFSNFNKZ1FVWjRtbE4tb1E1dFNZaXFaNXhTSk9lTm9pdjVxNWVuelJ2MFVTTkUtQlRFVFZHYUxqRGNEdDMzNjZFbjBSTkI5M0tKY051VnNfeWtsbHVjRHhXamNlMWlDR3Zmdw?oc=5",
+      "id": "1fd65063d0",
+      "title": "Best Cyber Monday 2026 3D Printer deals live — hot Black Friday deals on Creality, Prusa, Bambu Lab, Elegoo, Anycubic, and more that you can still get",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXVHS2x6MDU1Yy1MeVhYTUNUUjl4b2x6ZFo4UFQxbFFkbEo2d0prSW9Lc0ZrT2VlNkZOU1BrQ3VPSF9nZWlJNnZLTjk2R2ZxWlNBd0lxdlVhOV9LRFZVcjRFcm42QkQ4UC1PdV9MZThsbnZROWJCUXFiTFFaNFhlRlNUQ19pdmYw?oc=5",
       "media": "Tom's Hardware",
       "uvpm": 300000,
       "uvpm_display": "300K",
@@ -78,14 +78,14 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-11-27T23:07:35+00:00",
-      "summary": "Best Black Friday 2026 3D Printer deals live — hot deals on Creality, Prusa, Bambu Lab, Elegoo, Anycubic, and more &nbsp;&nbsp; Tom's Hardware"
+      "published": "2026-11-28T20:25:59+00:00",
+      "summary": "Best Cyber Monday 2026 3D Printer deals live — hot Black Friday deals on Creality, Prusa, Bambu Lab, Elegoo, Anycubic, and more that you can still get &nbsp;&nbsp; Tom's Hardware"
     },
     {
-      "id": "9d06faa76a",
-      "title": "3D printing is more affordable than you might think – especially this Black Friday",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZEJQQWVMM1VBdFhyR3ZFbUdVZWxteWtIbkdycnVyWU5FOTNGQkNjNTNZemtIZW9JcmhuTk1CQnB3SllXNmYwS1F5THlSY3cwUjBCYjZVS1B3NF9UbG1IWWZTeUVlZHVhODBTS21iRm9wa2E4SzRRTkVUbWNTSU1qTVp0a1pyTVN5SEt6TGV0b0dualB2amJOZEl1alVGSncxZURFZWdtb2d4Rzc4RXYtYw?oc=5",
-      "media": "PC Guide",
+      "id": "bf3dc0da0f",
+      "title": "LIVE: The best Black Friday 3D printing deals are here",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQVVWSDNjOEZ4LVlKZFlYU3EtNTZxbkdPT0JFNTh0RzFmU2UyV3JmTmkyTkhTZ3BZcXV0Tm9BT05mQTF0SUVTZVk4dWRNVmFWdC1lYklveVFRdFA0QkVERXBtYWo2eURvZXRpeDFhU1RUbG5VREI4eWhBcWpPYUVyT3NR?oc=5",
+      "media": "Creative Bloq",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -93,14 +93,14 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-11-27T18:32:56+00:00",
-      "summary": "3D printing is more affordable than you might think – especially this Black Friday &nbsp;&nbsp; PC Guide"
+      "published": "2026-11-28T16:57:22+00:00",
+      "summary": "LIVE: The best Black Friday 3D printing deals are here &nbsp;&nbsp; Creative Bloq"
     },
     {
-      "id": "ce659294e6",
-      "title": "The Bambu Lab P2S 3D Printer Is 15% Off With This Black Friday Deal",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWJmMjRxYlgzWWtRb0t6QlFJeWNiWThWN3BMTGNJX1dQdHpyYUdrM2tZTTR4endiVERNTHlOUmZXSE9xT2dWVFdob0hDWS1JMXZ5aGxsZmx5dFVFVnFSQWQ0aVhfb094SVFRdE1YTXB3RDFrRkhGV2VBangteVpBc1J3dXZ0anFnZnJyQWJQcU8xdGdEemdOMU4zOEFfSDZ3al8tR1JLbEk5UQ?oc=5",
-      "media": "PCMag UK",
+      "id": "0fff30b984",
+      "title": "4 tricks that 3D printer manufacturers never tell you about",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEdyNjk5X0E4WEhBd3dyZlhBWHQ1cjhYYXdMcWR2RE9CckdGdnMwdHlnalJmanpyMHdpVUlJLXVqZldfWEtEbjZLcEtqSDQ2dE9VX3NvT0U3TmM3LWNMd2d5dFFab3RYd013UHpHamNjN2l5ajlDQ2ZQN2FPNmRzb0d3RmpEZw?oc=5",
+      "media": "How-To Geek",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -108,30 +108,14 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-11-27T13:58:37+00:00",
-      "summary": "The Bambu Lab P2S 3D Printer Is 15% Off With This Black Friday Deal &nbsp;&nbsp; PCMag UK"
+      "published": "2026-11-28T20:30:15+00:00",
+      "summary": "4 tricks that 3D printer manufacturers never tell you about &nbsp;&nbsp; How-To Geek"
     },
     {
-      "id": "14f49a0054",
-      "title": "The best Black Friday 3D printer deals start at $159.99 at Amazon",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1feG9kSV9VbWxPNWs0N2hFcl9faFJrcVZFc3dCR0k4em1wc1lHNlBiUDdseGpaczJrcldEcUh0NXltdENJT1lHMkhYN3RvcDRPaHFJNVRKOHFQb2haMGRHQWR1RUpuY25HOXR4U1lualQ?oc=5",
-      "media": "Popular Science",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab",
-        "Creality"
-      ],
-      "published": "2026-11-27T02:04:20+00:00",
-      "summary": "The best Black Friday 3D printer deals start at $159.99 at Amazon &nbsp;&nbsp; Popular Science"
-    },
-    {
-      "id": "8f7085c0e3",
-      "title": "The ultimate Black Friday 3D printer gift guide — bargains from Bambu Lab, Prusa Research, and Elegoo plus $199 kid-friendly printers",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeUJZeEtScTE4SzRzVjNMRlBJTVFITm9NTXNIMFIxNXQ2VmFQSnFMRlZfYkk5THNjQUozYXVTYlVRVXNsNXVLdVBCb0JTWEZPR1F5TUwtdW5ndVB1Q2hITVp6MUtZTGEydTlGZ0RQSkNaMERzX0hCWFp2SlF2ZkR3N1ZBbHJSUjZNd19OY09YQ1A2Qy1nZ2RNWFpQSnNZSkxPWEVEZUpVSHNCMmc1bm9zOHBaQ3lLaS1GTkpTZkZRa0tHMjEyWHluWUVZQldHRUZmWS1HVkM2MVlRbEpKbVphdFc2X3UzRjVMUzIya0x1UHpDYzdFdF9MSUxzZDFRMG5tV1E?oc=5",
-      "media": "Tom's Hardware",
+      "id": "0c528522c1",
+      "title": "The biggest problem in 3D printing might just get solved",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12YnhXX1d2YzV0YlJ6VUZoTUxpMmR3bUlEWHVtUmxoS210dTBLeWtiQ2lGRV9Wajl2ejdJaEhrTTJUX1JFY3ZhWUlMcWVscFlnenBOQkFkdnNqeFhQcnNWV25rd29FdUdfcFNiczJ2WFJzaFZVUHc?oc=5",
+      "media": "MakeUseOf",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -139,119 +123,14 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-11-27T14:41:55+00:00",
-      "summary": "The ultimate Black Friday 3D printer gift guide — bargains from Bambu Lab, Prusa Research, and Elegoo plus $199 kid-friendly printers &nbsp;&nbsp; Tom's Hardware"
+      "published": "2026-11-28T12:00:17+00:00",
+      "summary": "The biggest problem in 3D printing might just get solved &nbsp;&nbsp; MakeUseOf"
     },
     {
-      "id": "9671246947",
-      "title": "Here Are the Best 3D Printer Deals for Black Friday",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGI4bnVzMFdXQ0RpOWZmdlhZR1dXQWlkSkVpT3h0di1fZlE1YlhpWDNKb3REZHNOTUc4SFpXeldiSkZjZGhpRTJZZG9QWi1JdUdmOFFhckI2SWZRckJIRGNKTGk0dS05R0g4OXJhMzFKTW13eFRYODVWb19JQWJzeWNXeGFZT1lTTGZr?oc=5",
-      "media": "IGN Southeast Asia",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-11-27T11:14:04+00:00",
-      "summary": "Here Are the Best 3D Printer Deals for Black Friday &nbsp;&nbsp; IGN Southeast Asia"
-    },
-    {
-      "id": "8ee6741f9b",
-      "title": "xTool F2 Portable Dual-Laser Engraver Review",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZGtsYThBTkx4bXpyalFSS25XRTg0LUNHXzh1NVV4c2dBVXVTZ3FQR3EwSm1CWlk0aXh2V0dsYVQ0X3JVOFhjT0ZDcElRV0RXMzNEOFFkM2NXcURGdDVxZnc5eG04UlQzXzQ5T3FDeG0zTU1Mc1BQaC04MENYMjVHaTJIaExiM3dOMXRrRXpn?oc=5",
-      "media": "YugaTech",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "hands_on_review",
-      "brands": [
-        "xTool"
-      ],
-      "published": "2026-11-27T08:56:28+00:00",
-      "summary": "xTool F2 Portable Dual-Laser Engraver Review &nbsp;&nbsp; YugaTech"
-    },
-    {
-      "id": "29296cfc7e",
-      "title": "Procolored to Launch Four-Day Black Friday Mega Sale Across Products and Bundles on November 27",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQX09QWkRqMUpvbXN5aUxreDV0dmp4UWRYUmo1dnZ3NngtdkVjUXlPUFhfZVJEeFo3czJ6ODVpNG1PUEJ1N3k4UENueWEzcEQ0YUhfX2dDc282WXdkbjhVWERZcVEwZWh1ampQRjNHdGlBZ0ZCT21kbGdYN1dXSEh2cFpTX2FXel82Q3hzWGd6cm1xRnczZ0I2aW40Tm5Fc2xralNkbmJIOUh4NHBzWS1UZC1udUVqYXpsOEplQTROLWRFYWVPelRQOGtVSWhGRkFrZlZoRlpsYzhIaEI5ZXI5bg?oc=5",
-      "media": "StreetInsider",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "product_news",
-      "brands": [
-        "Procolored"
-      ],
-      "published": "2026-11-27T06:23:35+00:00",
-      "summary": "Procolored to Launch Four-Day Black Friday Mega Sale Across Products and Bundles on November 27 &nbsp;&nbsp; StreetInsider"
-    },
-    {
-      "id": "2d1f001d8e",
-      "title": "Best Black Friday 3D printer deals for beginners in 2026, chosen by an expert",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1RSVEttUURCUm1nWHNlNVVYSnVKTGFaazg0MUltRE5vaThvQkUxUVdXNVYteEpyRnNZTlRTa0FjUGo5aGdQcXFkUjRraWpJZEpMUWN5Nmo2bk1JMEFVeFVrdWpsZ21RZ1ZEODdQZ3FqLTdzUi0zdG56TTZ6SEhGd3RYTGxMb0luRDY0dWpkWHBZbXh4Wk53QXhMbEtmWUotX285OXZ2Yl9qbWlhZUkyZVlMNA?oc=5",
-      "media": "GamesRadar+",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Anycubic"
-      ],
-      "published": "2026-11-27T14:44:55+00:00",
-      "summary": "Best Black Friday 3D printer deals for beginners in 2026, chosen by an expert &nbsp;&nbsp; GamesRadar+"
-    },
-    {
-      "id": "bcf390c7a4",
-      "title": "Black Friday 3D Printer Deals for Beginners (2026)",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRG9qQTlVcHpXVEhOQ09PZVhtQlRhYTBvajRKQ0NoOFNOZ1kwUTkyQmtGMl9ZX2t6Zlppb1JaaTh5ZXVEc09NVHlXS3lFZUxRSjVvVjUxOGdpejFiX3R3UG9vYXYxNXNiVE12UUN2ZF91TDZaUkRoTGV5R2hqQlBfRdIBhgFBVV95cUxPVlZrUC10TnRQWFVMMDBKZ1QyQXdjNXhiQ3liellEM1hGNXZwdG5tal92VnFDalZSaHRORkpTbkRpWV82cUlST1ljcTJVZnItOUFIX0xEY3RHWk42ZTNHSEQzeWxObk9mMXdpVS00R0J6b1NhdHk2NVU2TDYwTnR1b0tPOTJFZw?oc=5",
-      "media": "Gagadget.com",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Anycubic"
-      ],
-      "published": "2026-11-27T13:48:14+00:00",
-      "summary": "Black Friday 3D Printer Deals for Beginners (2026) &nbsp;&nbsp; Gagadget.com"
-    },
-    {
-      "id": "3e166caff5",
-      "title": "Black Friday 3D printer deals include $100 off Creality’s K2 Combo and Flashforge from $236",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0djcjRKaE1QcDNPLXhGZ05Ya0ctdk9fcXROTHRxUjgtVnNocGZCOEgwVkxnVURwMnVqcU5hQ1BPZ005UTBCcU1DXzhSdk5acmtQblFWOUhtMnIycmdnY0R2SWt5bkZ2Y2xIQ3VRMVd5NjYwRHZUM1FRZFNoWTZuREF2VDVGX2pT?oc=5",
-      "media": "MIXED News",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Creality"
-      ],
-      "published": "2026-11-27T18:03:31+00:00",
-      "summary": "Black Friday 3D printer deals include $100 off Creality’s K2 Combo and Flashforge from $236 &nbsp;&nbsp; MIXED News"
-    },
-    {
-      "id": "34b7299112",
-      "title": "Crafters, This Cricut Machine Is a Game-Changer and It Just Hit Its Lowest Price Ever",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeW9PN0dtVFRCaVlvZ3dYQUZadG1TNjdlQ0NiWHRfWEtsWm1CbkxaeGU2RTFpdGpkM2JJN3otSHVsTWtPNmNNcjZUT3ZoRjV5V2E0bUNmNHFFejN3YW1RSjVjUUlrY3ZQQktqc0J2eVd2UDBKYXBCOHRrSHdueGt3Ykx1OFFIOU5pdVNOVGpPNWtuQ0RqcFBaZEFxMA?oc=5",
-      "media": "Yahoo",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "product_news",
-      "brands": [
-        "Cricut"
-      ],
-      "published": "2026-11-27T00:02:00+00:00",
-      "summary": "Crafters, This Cricut Machine Is a Game-Changer and It Just Hit Its Lowest Price Ever &nbsp;&nbsp; Yahoo"
-    },
-    {
-      "id": "55d68236ce",
-      "title": "Cricut Black Friday and Cyber Monday Deals 2026: Which Cricut Machine to Buy",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR2c3MG9DM1ZjY1dUQmp3cm8zVXBXY1VCaGU3RmJLcmxaLUZwTU16b0hLdzh1cGREeHZoX005SzNUOXFfNmduN2xubkVjZWNUUnBGTk03SWNUcjhmSThrbVhiN2dpckxnaUU1TlQ1ZE8zYTJaWi1qQXp1UDQyVURkcC1n?oc=5",
-      "media": "The Art Insider",
+      "id": "973f8b9d71",
+      "title": "From Maker 5 to Joy 2, get up to 30% off Cricut’s massive bundle sale",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3BkVDYyWWVPVDVzNlp4Rmh1cVBxSzRxX3phVjNCUTlEMFRwcUdxTU9Ienhad2Jibkk3QzVWOUQwNVJfZFdpM1lCSlBPVXk4MUJHcm02c2RMY1pibVBEUjRGSkF3QV9sVFcwY0VHVGZsZWM4bXUzQjN2ZWpTQkVTSzlKRk1TWmZQUUhtMXVqX2FwNUx2alE?oc=5",
+      "media": "Creative Bloq",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -259,23 +138,8 @@
       "brands": [
         "Cricut"
       ],
-      "published": "2026-11-27T21:31:37+00:00",
-      "summary": "Cricut Black Friday and Cyber Monday Deals 2026: Which Cricut Machine to Buy &nbsp;&nbsp; The Art Insider"
-    },
-    {
-      "id": "994539ef88",
-      "title": "Crafters, This Cricut Machine Is a Game-Changer and It Just Hit Its Lowest Price Ever",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaThwWnFHbWc0LXQxWjNpNjBaOGlYZ2Vhd0ppRFhkU2JwODVfemFCQzgyTUFkTks3dEM2SkpidV92b2FKMEd6Si1RTVdHR1pmcDJjaDZEd0JodXYwTXVLX241cUp5TXZyeWZRTk9aY2wyd2tHbTBGRWFRNlI1MnRHUFE2LUsyQkpDM1ZtejNMZ3dHMWxQZ0hSTDdJcmNDd2J0VFE?oc=5",
-      "media": "Good Housekeeping",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "product_news",
-      "brands": [
-        "Cricut"
-      ],
-      "published": "2026-11-27T00:02:00+00:00",
-      "summary": "Crafters, This Cricut Machine Is a Game-Changer and It Just Hit Its Lowest Price Ever &nbsp;&nbsp; Good Housekeeping"
+      "published": "2026-11-28T13:00:00+00:00",
+      "summary": "From Maker 5 to Joy 2, get up to 30% off Cricut’s massive bundle sale &nbsp;&nbsp; Creative Bloq"
     }
   ]
 }
