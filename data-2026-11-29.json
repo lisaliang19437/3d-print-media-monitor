@@ -1,0 +1,176 @@
+{
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29 22:18 UTC",
+  "stats": {
+    "total": 10,
+    "total_reach_display": "12.4M",
+    "brands_hit": 5,
+    "brands_total": 10,
+    "media_count": 9
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 6,
+    "xTool": 1,
+    "Procolored": 0,
+    "Anycubic": 1,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 1,
+    "Cricut": 2
+  },
+  "articles": [
+    {
+      "id": "25be931eee",
+      "title": "I tested 50+ 3D printers — these are my top 5 Cyber Monday deals for beginners",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNczZkY3FRbERFekp2VTFQQkNKZjlYX2xldlc5UUQzNkoyN00xNWRMcG8yaFUtLTAyLVJyaUZLdUoxMGJQTFZ5UEg3eXpjQldwcW9GMS1vX2tjS21DTy0zd3NPMFc5NGd0aEE1WGllYWlXODQtWVhSYlhkdjkwanIxWUV3aE1XRW9FUERRMTlMbWNZb2tqTVVjZGoxaXViWW5ZaTVLVV9SOEEtN0JrajVzODM0aFNiTERwT01IMnM0YnpOVU9ZQVY2OU83VEZDakRhYVhsLWNCdTcydWJMVGlwNE1oUjFGbHQ4ZXNlT2FBRmo3ajA4?oc=5",
+      "media": "TechRadar",
+      "uvpm": 10000000,
+      "uvpm_display": "10.0M",
+      "tier": 1,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab",
+        "Creality"
+      ],
+      "published": "2026-11-29T12:25:00+00:00",
+      "summary": "I tested 50+ 3D printers — these are my top 5 Cyber Monday deals for beginners &nbsp;&nbsp; TechRadar"
+    },
+    {
+      "id": "533c524dc9",
+      "title": "Best Cyber Monday 2026 3D Printer deals live — hot deals on Creality, Prusa, Bambu Lab, Elegoo, Anycubic, and more",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Rd0JiVEdzT0FKbTZIaHhCMlJjN3h4cEVLSWo2b3BEREQ2R2RFd05qZVMyckJEZ2pyRklUb2ZubkRhVnB4aGV5VTlac04taDgwVnJXV2tWRU1hZXg1bzE2dzQ5TGY5YWg0bGc3Mk13MEwxeGdiYUppTldGaG8wUQ?oc=5",
+      "media": "Tom's Hardware",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-11-29T13:00:55+00:00",
+      "summary": "Best Cyber Monday 2026 3D Printer deals live — hot deals on Creality, Prusa, Bambu Lab, Elegoo, Anycubic, and more &nbsp;&nbsp; Tom's Hardware"
+    },
+    {
+      "id": "bfe1ff8bfd",
+      "title": "Last chance for Bambu Lab deals: some 3D printers are selling out!",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXlDYzE0LUJqWW9kMnNvVXNpb1VEMUVJRm15SnVIMV9Fa3lYTGtjUzdVcno1TzB1WV9uQTY0SGI1Q2pvTTgzWVR6LXV2VE5HTkYtc3M0ZHVrOFlSb2pfdnRzb2NodWJ5VUlHWkw4aW9PbkdfNXNDNGx5MTJTbkZldjRqd2FyaG9HUE9DXzhHVnFHQXpJUEdabzFsZFdPSnRk?oc=5",
+      "media": "Creative Bloq",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-11-29T19:03:53+00:00",
+      "summary": "Last chance for Bambu Lab deals: some 3D printers are selling out! &nbsp;&nbsp; Creative Bloq"
+    },
+    {
+      "id": "85428303c5",
+      "title": "A teenager's 160-printer warehouse shows how 3D printing outgrew the hobby shop",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeDFiRklVVlUzeFdtalZPcFBmdGhZcF9WbTl1MFp1enFzUnEwOU05c1BVUTJGMFhSWWhKQ0RfZVJFUnZCSFhaa3gzRVN1NVlWWWVsRWJqSll3M1dUMzhrSXUzWlZZRkpXb3F5b2cydmJidk0tZWtTaTlqZDhBeXdPR1NZNEg5eVpLSkwzbg?oc=5",
+      "media": "Fortune",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-11-29T14:19:00+00:00",
+      "summary": "A teenager's 160-printer warehouse shows how 3D printing outgrew the hobby shop &nbsp;&nbsp; Fortune"
+    },
+    {
+      "id": "e09053a559",
+      "title": "The future of 3D printing: 4 features your next printer will have",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGhSR3hjaUlvUzNpWGcyY3hnaVhlQzZTbk1mTkt5bV95SHJBVnVVYzRzVEhNcUl3VTdia0dNZkprUF9fUmpqNUJndHBUT3EydGV4S3RYN1FOd1pBTHpXREpJVGs2R3ZqS3RnVS1NeWU3ay0wVjFTeDVGaUFhV1pDYnFLbVFvSHRraVc3WmtlWTdLUUE?oc=5",
+      "media": "How-To Geek",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-11-29T17:00:16+00:00",
+      "summary": "The future of 3D printing: 4 features your next printer will have &nbsp;&nbsp; How-To Geek"
+    },
+    {
+      "id": "f65be939be",
+      "title": "Adam Savage Discovers How Laika Studios 3D-Printed Faces and Tears for Wildwood",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZF9lNmZjdnpLQ2VadGh1aGp3SXl3OFEza2VUZDhOYVZsQy1qeDhrZ2sxNU9JMWN5amRZYmlVT3J0ZFpYRDZaMWlTRGtVTDB6d3MtZzQ1aVdvSmRNb2JhZ05yNmQ3MEtVek5KUm5CdEFOOFUyUEk4WVFsaEJYTEkxY2cyUQ?oc=5",
+      "media": "TechEBlog -",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-11-29T08:33:14+00:00",
+      "summary": "Adam Savage Discovers How Laika Studios 3D-Printed Faces and Tears for Wildwood &nbsp;&nbsp; TechEBlog -"
+    },
+    {
+      "id": "7ba6a98870",
+      "title": "I found a way to turn my laser machine into a PCB fab",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tT3JURldiZFNPMDZBQmU0SUljejQ4VWs4OFhLSDU3dUx5TUx1SDVmU1ZhVGJvR2pHcFRmZVlXZjRHdmpveTF3WVB6MG5Dc251MTdYNkMyLWowRGtuT3MtQUN1MA?oc=5",
+      "media": "MakeUseOf",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "xTool"
+      ],
+      "published": "2026-11-29T20:00:16+00:00",
+      "summary": "I found a way to turn my laser machine into a PCB fab &nbsp;&nbsp; MakeUseOf"
+    },
+    {
+      "id": "80ccfdebd5",
+      "title": "Formlabs Form Studio 1 vs. Anycubic Photon P1: The Resin 3D Printers Compared",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY1hadDRJNG1KQTlyMDlYNHB6bmZBdE9pbDhBY19FbExNc2JVYkY1U3pvODVRWGFGX25saXdQVlFRa1JwUldvR09BbHg2bWtUZjhPbDNBc0ZBVkZpTWtHU08xN2k2WmptXzY5X093eHJHMDNMeUFTVUk3T0Z4T1NVeTBDcndJeDdST0VIb2xEekNOTWFCc25jRHQzal9qTzlIVkp2OUZ1cDNWU3YwNDhpc1FiVlRjQ0JUcmVrZGZIb1M2dlA1SmQxVw?oc=5",
+      "media": "3Druck.com",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Anycubic"
+      ],
+      "published": "2026-11-29T15:58:44+00:00",
+      "summary": "Formlabs Form Studio 1 vs. Anycubic Photon P1: The Resin 3D Printers Compared &nbsp;&nbsp; 3Druck.com"
+    },
+    {
+      "id": "29d242d019",
+      "title": "Cricut’s new Sticker machine is £50 off for a limited time",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkJGOWdkY0t2UHlkQmFfWnlYSzd0NEszWlZybW5KN2RKZ1hfMjVDbEhlblhYWDhtMzIxeDZMWjBSN0VLRXFZRl85UktfTG91QlVsZjRPcENnelB4d3UwaXZGR2k5TzV6VWh1RkV6cHhtZ3JNWEFYZ2NteDBtYXFoODJQajRlUkZGb2FpaXRtTjEzbHhKYmFsNWhB?oc=5",
+      "media": "Creative Bloq",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-11-29T20:33:34+00:00",
+      "summary": "Cricut’s new Sticker machine is £50 off for a limited time &nbsp;&nbsp; Creative Bloq"
+    },
+    {
+      "id": "d86ffb3bf4",
+      "title": "Silhouette Cameo Deals for Black Friday and Cyber Monday 2026: Which Machine to Buy",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2Z2SkNGQjBZNWJ6YzJ3bC1WalFoNV9hUXNqaFg5aDd3MnBoTlBuQTRTZXMtcnJSWExKMDVMQm5YVnduODBhQzBLd216RzFFUW9CZElvYV9GXzFtTmZVOFppdXFLUzAydDZBVDlETGtUMmN6aElXLVNpdjFhd2luTVE5OHBpaS1p?oc=5",
+      "media": "The Art Insider",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-11-28T23:30:00+00:00",
+      "summary": "Silhouette Cameo Deals for Black Friday and Cyber Monday 2026: Which Machine to Buy &nbsp;&nbsp; The Art Insider"
+    }
+  ]
+}
