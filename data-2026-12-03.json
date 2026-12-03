@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03 17:35 UTC",
+  "stats": {
+    "total": 4,
+    "total_reach_display": "86.6M",
+    "brands_hit": 2,
+    "brands_total": 10,
+    "media_count": 4
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 2,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 0,
+    "Cricut": 2
+  },
+  "articles": [
+    {
+      "id": "69171f367c",
+      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2VZVV94M2tHYU90OFVfWXB3Z25XLUVqNmJiaFRvZDEzN0RHVXN2WVBnQmVKWjh2QnBUeDl5clh3V1EtRFVyQnJyWmhzTkpCeDlfR25nOVBqRzBMTGZYOGsyQ2ZneURqR1VlWXNlSG1XMjc0S202R2x3MTdxX3dCNkNwSFQ4RE5oOFNLT0g5RmU1dw?oc=5",
+      "media": "The Verge",
+      "uvpm": 48000000,
+      "uvpm_display": "48.0M",
+      "tier": 1,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-02T21:00:00+00:00",
+      "summary": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects &nbsp;&nbsp; The Verge"
+    },
+    {
+      "id": "b8c35141f3",
+      "title": "Cyber Monday Deals on Bambu Lab 3D Printers and Lasers",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8td1VZaTk4X3FreXhfM25SS01vd0FQcGFnb185RHdaUVRxQ0x2WWNBbUFqRDN1R0ZYS1Vza0FrM1BpRzNzX2M2aVNmWm9KaElIaldxU1JhVU91TDNlbzdwbnNwU0o0YXBPTm9ITGRtVlA?oc=5",
+      "media": "CNET",
+      "uvpm": 38000000,
+      "uvpm_display": "38.0M",
+      "tier": 1,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-03T10:57:00+00:00",
+      "summary": "Cyber Monday Deals on Bambu Lab 3D Printers and Lasers &nbsp;&nbsp; CNET"
+    },
+    {
+      "id": "5e991d22be",
+      "title": "Bambu Lab’s Black Friday 3D printer deals return for the holidays: A1 Mini from $200, X2D Combo $110 off, more up to $300 off",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1gtMU9NTF9QWFV4ajlBOGJfVUQ4bFNKMVg3NTJqbGxlNTBOQ2NuZU41SEZmSE1hekRzaHVGZWZYcUVvclkzbDA1cDF1NW9CNkZTZG9hXzc4UWxVY3U2ZXJRRUYzNTdfekpyVURITTE0VGVJbUFJWEQ2YjhVdDR1dklRUWJNTEdjVUc2c2ZLemhQNVNtSmxUZzFfalE?oc=5",
+      "media": "9to5Toys",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-02T18:02:00+00:00",
+      "summary": "Bambu Lab’s Black Friday 3D printer deals return for the holidays: A1 Mini from $200, X2D Combo $110 off, more up to $300 off &nbsp;&nbsp; 9to5Toys"
+    },
+    {
+      "id": "d5877a027f",
+      "title": "Harry Styles fans are taking DIY concert fits to a whole new level: Here’s how you can make yours",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY21ueUJRTFJoY0dXVWpCRnl2aDAwdzVZelhiUThfaTR3aGpPa1lpazFqNEFUajRzX2NNalZQaDlxdFJqUXNNa21fRWUxbDZOR1pXUElSM1h3THh2cTJiaVdKcWpEU0lyU29VNHlsWTRBd0ZpaW9QbV90QnVvamkyWXUtcjg0Y1R6VWxRUTFOdkNHXzBueFJZdk9Qd1JNTk9oTzZ2Zkt1RnpESWNsQmR6bG9WeFdZTmJBQnpSbU1wRThFdnVQWE43c0FCVEl0WHlMcC1R0gHYAUFVX3lxTE8wSWh0MUR3M2dST0l4R2swa3dJNmN1ZzVMVm5KelVzYllKR0w5aXJrblBWdE5yTC0waW9NUXpQMDdIX21YZkFVZDBsQ2ZpZzNZOGJqRjMwT3BmVGtqVFBYZERULWw1eTlLWUpYZlhKaDhhYUZIVTNOT1Y2c25EcXRFOThuR1BnbW5yMVFaVkVEcGs3NDVDX0xPX1huN2NxT3QtTGhxVWVTeXZ6bmtHSW5pdUdmNVVscHZIOFhBd29WaTl0bEpuRjlPVE94RVJfMm1yb1RCTzl6UA?oc=5",
+      "media": "7NEWS",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-03T04:18:00+00:00",
+      "summary": "Harry Styles fans are taking DIY concert fits to a whole new level: Here’s how you can make yours &nbsp;&nbsp; 7NEWS"
+    }
+  ]
+}
