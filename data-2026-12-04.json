@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04 22:50 UTC",
+  "stats": {
+    "total": 3,
+    "total_reach_display": "1.4M",
+    "brands_hit": 2,
+    "brands_total": 10,
+    "media_count": 3
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 2,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 1,
+    "Creality": 0,
+    "Cricut": 0
+  },
+  "articles": [
+    {
+      "id": "4103db9acb",
+      "title": "Bambu Lab launches year-end sale with 3D printers starting at $199",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQldJMGpPYTdXLTd3MWxndFp2RG5PZEg0SFh4X0pWTE9QNi1pcjhOZzlmbVU4UUtsTHBKbHpBWW1SeXRKenJkbDREMENVNGRKSHlKeVR4RFVrRDZLeXRKR3hWMHE5dXdPa1c2OFV4ZWtQNS1Udmdaek94SWNsM29lQWxmbExlRUNfYnBnZ2ZUbTYzNEQyMURSaXhsQ2l0TWg4NDZhTDFBS3g1NThrWXc?oc=5",
+      "media": "3D Printing Industry",
+      "uvpm": 850000,
+      "uvpm_display": "850K",
+      "tier": 2,
+      "category": "product_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-04T11:31:08+00:00",
+      "summary": "Bambu Lab launches year-end sale with 3D printers starting at $199 &nbsp;&nbsp; 3D Printing Industry"
+    },
+    {
+      "id": "5b3dd2b02f",
+      "title": "Bambu Lab introduces a nine-tool H3C 3D printer in India for complex prototypes and multi-material projects",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWDZoRmUxQzNzYnV1TnlmVDhzZFFlSWQ1OTBxUDBqWnJyb29nSDh2SXNvQkw1Wi1hYVRLYXBrY2J4eHRJTWQ2WUNyMndlQTlUUFhUT1FyWHVxM1dNOXE4ZWhDc3ZyX2Y1dnBRWk1NcGxiV1JqWjRzOWZlRS00eDFaVVFfVy1wTDBrSjV1WVZBV1lyQ29iZVBYcHF0SGFGNHQ0VnAxOXR2OG44VzBGSWdZeXY0WE9uRDJERUg3R2xpOEhMMXROMUNFb0wzWUJ4dTIyS3p2NlNCUTRGb2UyNzFoMUIxbkhfcHRfWlk5ZXRLZTN1dkNtQ0c4LVlzWmM1UQ?oc=5",
+      "media": "HT Tech",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-04T06:48:02+00:00",
+      "summary": "Bambu Lab introduces a nine-tool H3C 3D printer in India for complex prototypes and multi-material projects &nbsp;&nbsp; HT Tech"
+    },
+    {
+      "id": "2df1961642",
+      "title": "Up to $250 off 3D printers makes the Elegoo Christmas sale even better than Black Friday",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnR3MnFodUhYWTB3TXpLMXZOY0pKSF9maHlYWkQ3MFBsVy1oVVRGNldvLWNjM1lqVVliVC1iQzdtbDFSa2dpb2dJcmlQOFQ0dkhZbHV6SEhCTUptY05FTHRfTUdIUzM0dTFibUR1UzF5ZGd6YUxFTlRpeFlUZjBRN1YzZ3JteWhOanViMmgwX3NBdkZUVXNTdkEtQ05YVEp3bVdXeVU2a18ydnMxMDV0dU5BRDBTX1VlZUlzTTcxZ0tXMVk?oc=5",
+      "media": "Creative Bloq",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Elegoo"
+      ],
+      "published": "2026-12-04T01:02:40+00:00",
+      "summary": "Up to $250 off 3D printers makes the Elegoo Christmas sale even better than Black Friday &nbsp;&nbsp; Creative Bloq"
+    }
+  ]
+}
