@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04 22:50 UTC",
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05 22:30 UTC",
   "stats": {
-    "total": 3,
-    "total_reach_display": "1.4M",
-    "brands_hit": 2,
+    "total": 4,
+    "total_reach_display": "1.7M",
+    "brands_hit": 5,
     "brands_total": 10,
-    "media_count": 3
+    "media_count": 4
   },
   "brand_counts": {
     "eufyMake": 0,
@@ -14,57 +14,74 @@
     "xTool": 0,
     "Procolored": 0,
     "Anycubic": 0,
-    "Formlabs": 0,
+    "Formlabs": 1,
     "Longer": 0,
     "Elegoo": 1,
-    "Creality": 0,
-    "Cricut": 0
+    "Creality": 1,
+    "Cricut": 1
   },
   "articles": [
     {
-      "id": "4103db9acb",
-      "title": "Bambu Lab launches year-end sale with 3D printers starting at $199",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQldJMGpPYTdXLTd3MWxndFp2RG5PZEg0SFh4X0pWTE9QNi1pcjhOZzlmbVU4UUtsTHBKbHpBWW1SeXRKenJkbDREMENVNGRKSHlKeVR4RFVrRDZLeXRKR3hWMHE5dXdPa1c2OFV4ZWtQNS1Udmdaek94SWNsM29lQWxmbExlRUNfYnBnZ2ZUbTYzNEQyMURSaXhsQ2l0TWg4NDZhTDFBS3g1NThrWXc?oc=5",
-      "media": "3D Printing Industry",
-      "uvpm": 850000,
-      "uvpm_display": "850K",
+      "id": "84b0a10645",
+      "title": "The Maker’s Toolbox: xTool C1 Color Cutter Review",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ3JXUEozUDExQUhILTFpazhoR1RpZFBSVzN6SjllbmU3SERRZ0QzdVZRMFlRaXBRZmJHUnFMR21kaFU3QlZJcWtIamF1eDdiS0FlOTdvSGZGUV9hbzFlSU9PREJiN1RqTkRvd3dEa1Eycm83WXNxSVZtMWEzczFhQm5JSEdOaE5DTTBLM1lpRjJ0Ylo2?oc=5",
+      "media": "Hackster.io",
+      "uvpm": 800000,
+      "uvpm_display": "800K",
       "tier": 2,
-      "category": "product_news",
+      "category": "hands_on_review",
       "brands": [
-        "Bambu Lab"
+        "Cricut"
       ],
-      "published": "2026-12-04T11:31:08+00:00",
-      "summary": "Bambu Lab launches year-end sale with 3D printers starting at $199 &nbsp;&nbsp; 3D Printing Industry"
+      "published": "2026-12-05T13:09:03+00:00",
+      "summary": "The Maker’s Toolbox: xTool C1 Color Cutter Review &nbsp;&nbsp; Hackster.io"
     },
     {
-      "id": "5b3dd2b02f",
-      "title": "Bambu Lab introduces a nine-tool H3C 3D printer in India for complex prototypes and multi-material projects",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWDZoRmUxQzNzYnV1TnlmVDhzZFFlSWQ1OTBxUDBqWnJyb29nSDh2SXNvQkw1Wi1hYVRLYXBrY2J4eHRJTWQ2WUNyMndlQTlUUFhUT1FyWHVxM1dNOXE4ZWhDc3ZyX2Y1dnBRWk1NcGxiV1JqWjRzOWZlRS00eDFaVVFfVy1wTDBrSjV1WVZBV1lyQ29iZVBYcHF0SGFGNHQ0VnAxOXR2OG44VzBGSWdZeXY0WE9uRDJERUg3R2xpOEhMMXROMUNFb0wzWUJ4dTIyS3p2NlNCUTRGb2UyNzFoMUIxbkhfcHRfWlk5ZXRLZTN1dkNtQ0c4LVlzWmM1UQ?oc=5",
-      "media": "HT Tech",
+      "id": "7f2930d76d",
+      "title": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts — bargain deals on Bambu Lab, Elegoo, and Creality printers, with filament and resin models and consumables on sale",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOUUNmYllFMm1PSE5mdWpCSFFIRjZhOVJyR0ZGQTdQVXpSU1V4SzNmZ1VudXVDT205TmZxSUdBSFFLMFpYdXpCTHNwTmJGVHhRWFkzdTFTcUV0TUZvTEVaR1d3cHpKdGoxT2JrMFRxU2l2cTJ0WmNJQzhXcDhlMU5EQ2FwMTRGa1FWaUVQQjdlVElaZlVMYV9pZ3lPU0tMY3JzQVRtVDBzSWVOV01LMk5LNEZoUnBXcVFiQVVlOVpVOXFJZGJlUlBoU1dTQUJTcjB4VXVqU0FTTVZpMEdxTDAwT2d2cVl4ME5QRHRHelRObWdwSmc3M2d6dVVVMHItT19TbzFrTGhnVXdpUDdTcFVoa3VTeEQ5Wi02TFJoODlGc2dLRDl2TWRSdVBYa09UN2hTX0dTc2wwVUlkaDJRTzhnbVRCSl85eC0zckFtLVRMc29SLUFZOXdBLUlNQk9fVHZQWEpzUm5kSWsxeFBoekVj?oc=5",
+      "media": "Tom's Hardware",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "Bambu Lab"
+        "Bambu Lab",
+        "Elegoo",
+        "Creality"
       ],
-      "published": "2026-12-04T06:48:02+00:00",
-      "summary": "Bambu Lab introduces a nine-tool H3C 3D printer in India for complex prototypes and multi-material projects &nbsp;&nbsp; HT Tech"
+      "published": "2026-12-05T13:00:00+00:00",
+      "summary": "Score a 3D printer for as low as $199 before the holidays, thanks to these huge winter sale discounts — bargain deals on Bambu Lab, Elegoo, and Creality printers, with filament and resin models and consumables on sale &nbsp;&nbsp; Tom's Hardware"
     },
     {
-      "id": "2df1961642",
-      "title": "Up to $250 off 3D printers makes the Elegoo Christmas sale even better than Black Friday",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnR3MnFodUhYWTB3TXpLMXZOY0pKSF9maHlYWkQ3MFBsVy1oVVRGNldvLWNjM1lqVVliVC1iQzdtbDFSa2dpb2dJcmlQOFQ0dkhZbHV6SEhCTUptY05FTHRfTUdIUzM0dTFibUR1UzF5ZGd6YUxFTlRpeFlUZjBRN1YzZ3JteWhOanViMmgwX3NBdkZUVXNTdkEtQ05YVEp3bVdXeVU2a18ydnMxMDV0dU5BRDBTX1VlZUlzTTcxZ0tXMVk?oc=5",
+      "id": "93ecc5b387",
+      "title": "Bambu Lab’s Christmas bundle deals slash up to $100 off 3D printers for beginners and pros",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEMzbk9FVWY3X2VtOUcyWDh3UjQwRHFIMmpYTzk3ZUZhT0xuSkFKWHlDaUlzbU9UeGdkY1VWcUdBRk5HUE9pbTluOVZsSE16SUpZZGhFMWctcEs2VGJMOUxBaUs3Q3VZVER6YWFLMFhoY2ZUaDhxX3N2bUthcEZOcDMtRU94QW9XdTNzSEV2ZkxPeGxzMEt3VUx2QnRJMkt2R0ZsT1JXLVRCNFVOa3JBclE5TjR6R0NNb21MS1ozd3BWdm5t?oc=5",
       "media": "Creative Bloq",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "Elegoo"
+        "Bambu Lab"
       ],
-      "published": "2026-12-04T01:02:40+00:00",
-      "summary": "Up to $250 off 3D printers makes the Elegoo Christmas sale even better than Black Friday &nbsp;&nbsp; Creative Bloq"
+      "published": "2026-12-05T16:00:27+00:00",
+      "summary": "Bambu Lab’s Christmas bundle deals slash up to $100 off 3D printers for beginners and pros &nbsp;&nbsp; Creative Bloq"
+    },
+    {
+      "id": "057eaa6baf",
+      "title": "The Cheaper Printer Fits Taller Parts: Formlabs Form Studio 1 vs. Form 4",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzM1pJSGRtZ2FNRmtGYzJsbmdmdzlmSGVhYXVIb2o2eUtGeDNERkZnR0Flc2hUQU9scDRTakxaSWFYNzRRZmZOeFJYLXZkbHFvUkhtOU1lZl9tcE12c05MMlVvZXZKLVBwaThRSHlscDZfRlBxZWM2M0lB?oc=5",
+      "media": "The Gadgeteer",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Formlabs"
+      ],
+      "published": "2026-12-05T19:05:00+00:00",
+      "summary": "The Cheaper Printer Fits Taller Parts: Formlabs Form Studio 1 vs. Form 4 &nbsp;&nbsp; The Gadgeteer"
     }
   ]
 }
