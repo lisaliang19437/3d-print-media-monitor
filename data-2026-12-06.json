@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06 22:30 UTC",
+  "stats": {
+    "total": 1,
+    "total_reach_display": "300K",
+    "brands_hit": 1,
+    "brands_total": 10,
+    "media_count": 1
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 0,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 0,
+    "Cricut": 1
+  },
+  "articles": [
+    {
+      "id": "9473cfebb5",
+      "title": "Three January classes offer adults access to Tye Preston’s makerspace tools",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMXJtbHBqX3czUkQ0T2Jua0NWX3FNRmhka1FyR1FEYzlOb3RGN0xXaXNodEZnUTFEX3FaaktOdDk5MFk2Y2puUXZleHN2LTloUk1xN3BJNHctZ1FKOEFlWVE1WDlOSEZHWGNHWmF5T01fcmNPWFlIOUZ4WHJiV293QmJrMHBabm5CYmc?oc=5",
+      "media": "comal.news",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-06T19:31:43+00:00",
+      "summary": "Three January classes offer adults access to Tye Preston’s makerspace tools &nbsp;&nbsp; comal.news"
+    }
+  ]
+}
