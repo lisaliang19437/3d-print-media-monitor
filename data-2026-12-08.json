@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08 04:41 UTC",
+  "stats": {
+    "total": 4,
+    "total_reach_display": "900K",
+    "brands_hit": 3,
+    "brands_total": 10,
+    "media_count": 3
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 0,
+    "xTool": 1,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 1,
+    "Cricut": 2
+  },
+  "articles": [
+    {
+      "id": "af14814f90",
+      "title": "Brass Challenge Coins on the xTool F2 Ultra UV: Best Settings",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVNmU3VjJfWDA3SzV4X08ybUl3VkZhRFRvYVJTMnBjT0xXY1RBS0ZRb0VFVGVKU3RBN1dfVlp3OVdzcV9nNUFkT3pDS296ODZLRmhwS2Q5TzBmY0lV?oc=5",
+      "media": "YouTube",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "xTool"
+      ],
+      "published": "2026-12-07T05:33:48+00:00",
+      "summary": "Brass Challenge Coins on the xTool F2 Ultra UV: Best Settings &nbsp;&nbsp; YouTube"
+    },
+    {
+      "id": "c9530a0310",
+      "title": "Save Big on 3D Printers During Creality's Holiday Sale",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa21LOU5jb1JsMGtoZmZlNk4yQnFnVmthOUw4RjRaX0NpMlpYWUZOUVRkdk50U3hsTjNnU0VVX0FuLW9oZkhvcU4zOG83a2ZKSW8yODFRVHdackJfYjdNYmRBMDVGbmpRaVhOaGJLdW9GWnhHUHduNHdVTzA2VDBKbE5uYWwxaDQwMFE?oc=5",
+      "media": "IGN",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Creality"
+      ],
+      "published": "2026-12-08T00:05:00+00:00",
+      "summary": "Save Big on 3D Printers During Creality's Holiday Sale &nbsp;&nbsp; IGN"
+    },
+    {
+      "id": "460bfff0ba",
+      "title": "You're Missing Out on THIS Cricut Feature! | Cricut Can Too!",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBPeGdyTVF6WGl6Vm1jVThJbmlac19zZnJoNURDT2dVMno3WHE2Y2NVZGRNMWlUa1p0ZExmblVjUGIwdw?oc=5",
+      "media": "YouTube",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-08T00:00:28+00:00",
+      "summary": "You're Missing Out on THIS Cricut Feature! | Cricut Can Too! &nbsp;&nbsp; YouTube"
+    },
+    {
+      "id": "ebd8b3f3aa",
+      "title": "xTool C1 Color Cutter REVIEW",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91N1RENzh5ZjBwY3dxNVJYUlVVV29TaVNUYzVaOUdkb2M4TUVHWURmRkVkaVE0UjR1clZOQ0ZkSFV5UU9rSmFuREJ1cTh2QzlPWFBUQllhY19kLVBkTWtKZG1hN1l2ZEZTMGfSAWpBVV95cUxPdTdURDc4eWYwcGN3cTVSWFJVVVdvU2lTVGM1WjlHZG9jOE1FR1lEZkZFZGlRNFI0dXJWTkNGZEhVeVFPa0phbkRCdXE4dkM5T1hQVEJZYWNfZC1QZE1rSmRtYTdZdmRGUzBn?oc=5",
+      "media": "MacSources",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-07T14:30:00+00:00",
+      "summary": "xTool C1 Color Cutter REVIEW &nbsp;&nbsp; MacSources"
+    }
+  ]
+}
