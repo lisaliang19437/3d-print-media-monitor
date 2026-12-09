@@ -1,46 +1,46 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08 04:41 UTC",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09 01:29 UTC",
   "stats": {
-    "total": 4,
-    "total_reach_display": "900K",
-    "brands_hit": 3,
+    "total": 2,
+    "total_reach_display": "600K",
+    "brands_hit": 2,
     "brands_total": 10,
-    "media_count": 3
+    "media_count": 2
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 0,
-    "xTool": 1,
+    "Bambu Lab": 1,
+    "xTool": 0,
     "Procolored": 0,
     "Anycubic": 0,
     "Formlabs": 0,
     "Longer": 0,
     "Elegoo": 0,
     "Creality": 1,
-    "Cricut": 2
+    "Cricut": 0
   },
   "articles": [
     {
-      "id": "af14814f90",
-      "title": "Brass Challenge Coins on the xTool F2 Ultra UV: Best Settings",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVNmU3VjJfWDA3SzV4X08ybUl3VkZhRFRvYVJTMnBjT0xXY1RBS0ZRb0VFVGVKU3RBN1dfVlp3OVdzcV9nNUFkT3pDS296ODZLRmhwS2Q5TzBmY0lV?oc=5",
-      "media": "YouTube",
+      "id": "02e3305061",
+      "title": "Bambu Lab to Open First Authorised Singapore Store at Funan on 18 December",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRjFyTEVHdE1NcFZGYmtYYUY4NGMzcFMwTGtTYUdVZnozYmVuVFVjQ1VYWmlvZUFIMENlUzFEWXMxUktobjQ3TDduYjdFa3gxRFYtTWkwNG5hV3VWTTdDTWprRHptSWR5WUVuUW1oLU1SVXhPZ3dDdW9CQXFlenJyVUJoVTRscXk3bHV3S2dxUTB3QjhSWHFsZVRYRklTbGdPSlI5MG5PUkVDVF9WZmc?oc=5",
+      "media": "Alvinology",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "xTool"
+        "Bambu Lab"
       ],
-      "published": "2026-12-07T05:33:48+00:00",
-      "summary": "Brass Challenge Coins on the xTool F2 Ultra UV: Best Settings &nbsp;&nbsp; YouTube"
+      "published": "2026-12-08T09:38:49+00:00",
+      "summary": "Bambu Lab to Open First Authorised Singapore Store at Funan on 18 December &nbsp;&nbsp; Alvinology"
     },
     {
-      "id": "c9530a0310",
-      "title": "Save Big on 3D Printers During Creality's Holiday Sale",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa21LOU5jb1JsMGtoZmZlNk4yQnFnVmthOUw4RjRaX0NpMlpYWUZOUVRkdk50U3hsTjNnU0VVX0FuLW9oZkhvcU4zOG83a2ZKSW8yODFRVHdackJfYjdNYmRBMDVGbmpRaVhOaGJLdW9GWnhHUHduNHdVTzA2VDBKbE5uYWwxaDQwMFE?oc=5",
-      "media": "IGN",
+      "id": "8fdf90cbc5",
+      "title": "Creality Christmas deals 2026: K2 Pro at $549, K2 Plus at $854, extra 5% off the K3",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxOWRCSTFrNUVVMGY2c3FMQ0lHR3ltSzBCQkFBZFVaN181ckViMXRpdmxia3dfTU1ORmhuY2k5dElZTnVTdy1fSXF5VGhkem80SE56blBweU5VZnNpODFpTVJIVThyWkVpc3c?oc=5",
+      "media": "https://3dprinting.com/",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -48,38 +48,8 @@
       "brands": [
         "Creality"
       ],
-      "published": "2026-12-08T00:05:00+00:00",
-      "summary": "Save Big on 3D Printers During Creality's Holiday Sale &nbsp;&nbsp; IGN"
-    },
-    {
-      "id": "460bfff0ba",
-      "title": "You're Missing Out on THIS Cricut Feature! | Cricut Can Too!",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBPeGdyTVF6WGl6Vm1jVThJbmlac19zZnJoNURDT2dVMno3WHE2Y2NVZGRNMWlUa1p0ZExmblVjUGIwdw?oc=5",
-      "media": "YouTube",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Cricut"
-      ],
-      "published": "2026-12-08T00:00:28+00:00",
-      "summary": "You're Missing Out on THIS Cricut Feature! | Cricut Can Too! &nbsp;&nbsp; YouTube"
-    },
-    {
-      "id": "ebd8b3f3aa",
-      "title": "xTool C1 Color Cutter REVIEW",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91N1RENzh5ZjBwY3dxNVJYUlVVV29TaVNUYzVaOUdkb2M4TUVHWURmRkVkaVE0UjR1clZOQ0ZkSFV5UU9rSmFuREJ1cTh2QzlPWFBUQllhY19kLVBkTWtKZG1hN1l2ZEZTMGfSAWpBVV95cUxPdTdURDc4eWYwcGN3cTVSWFJVVVdvU2lTVGM1WjlHZG9jOE1FR1lEZkZFZGlRNFI0dXJWTkNGZEhVeVFPa0phbkRCdXE4dkM5T1hQVEJZYWNfZC1QZE1rSmRtYTdZdmRGUzBn?oc=5",
-      "media": "MacSources",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "hands_on_review",
-      "brands": [
-        "Cricut"
-      ],
-      "published": "2026-12-07T14:30:00+00:00",
-      "summary": "xTool C1 Color Cutter REVIEW &nbsp;&nbsp; MacSources"
+      "published": "2026-12-08T09:46:21+00:00",
+      "summary": "Creality Christmas deals 2026: K2 Pro at $549, K2 Plus at $854, extra 5% off the K3 &nbsp;&nbsp; https://3dprinting.com/"
     }
   ]
 }

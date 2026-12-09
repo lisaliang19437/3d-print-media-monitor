@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09 01:29 UTC",
+  "stats": {
+    "total": 2,
+    "total_reach_display": "600K",
+    "brands_hit": 2,
+    "brands_total": 10,
+    "media_count": 2
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 1,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 1,
+    "Cricut": 0
+  },
+  "articles": [
+    {
+      "id": "02e3305061",
+      "title": "Bambu Lab to Open First Authorised Singapore Store at Funan on 18 December",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRjFyTEVHdE1NcFZGYmtYYUY4NGMzcFMwTGtTYUdVZnozYmVuVFVjQ1VYWmlvZUFIMENlUzFEWXMxUktobjQ3TDduYjdFa3gxRFYtTWkwNG5hV3VWTTdDTWprRHptSWR5WUVuUW1oLU1SVXhPZ3dDdW9CQXFlenJyVUJoVTRscXk3bHV3S2dxUTB3QjhSWHFsZVRYRklTbGdPSlI5MG5PUkVDVF9WZmc?oc=5",
+      "media": "Alvinology",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-08T09:38:49+00:00",
+      "summary": "Bambu Lab to Open First Authorised Singapore Store at Funan on 18 December &nbsp;&nbsp; Alvinology"
+    },
+    {
+      "id": "8fdf90cbc5",
+      "title": "Creality Christmas deals 2026: K2 Pro at $549, K2 Plus at $854, extra 5% off the K3",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxOWRCSTFrNUVVMGY2c3FMQ0lHR3ltSzBCQkFBZFVaN181ckViMXRpdmxia3dfTU1ORmhuY2k5dElZTnVTdy1fSXF5VGhkem80SE56blBweU5VZnNpODFpTVJIVThyWkVpc3c?oc=5",
+      "media": "https://3dprinting.com/",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Creality"
+      ],
+      "published": "2026-12-08T09:46:21+00:00",
+      "summary": "Creality Christmas deals 2026: K2 Pro at $549, K2 Plus at $854, extra 5% off the K3 &nbsp;&nbsp; https://3dprinting.com/"
+    }
+  ]
+}
