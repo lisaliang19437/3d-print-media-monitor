@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11 07:50 UTC",
+  "stats": {
+    "total": 6,
+    "total_reach_display": "11.5M",
+    "brands_hit": 4,
+    "brands_total": 10,
+    "media_count": 6
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 2,
+    "xTool": 1,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 1,
+    "Cricut": 2
+  },
+  "articles": [
+    {
+      "id": "6c10007a71",
+      "title": "3D Printer Black Friday deals: Get $120 off this Bambu Lab PS2 Combo 3D Printer",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81ZVhYRFFaTThPeU9LWlZYMW9Hbm4weEUzQWdOZ2RMRzNiTmRMRlBvYzN5Nk9ZWGpWRVloQy0zQnFEa1NtQ2VGOXFhQ1ZpdGZwZGNnN2pCTlZoUnIwWFhUREkxNzdhLWpBbkJ3eUx6QkRENjg?oc=5",
+      "media": "Mashable",
+      "uvpm": 10000000,
+      "uvpm_display": "10.0M",
+      "tier": 1,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-11T00:58:05+00:00",
+      "summary": "3D Printer Black Friday deals: Get $120 off this Bambu Lab PS2 Combo 3D Printer &nbsp;&nbsp; Mashable"
+    },
+    {
+      "id": "45cd54e07e",
+      "title": "A 256 x 256 x 256mm build volume for $259: Bambu Lab's A1 3D printer is 15% off",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nTS0zbFNIZDdiTm1JQm1LdHR4SjdJb2ZTUmt3NnBmSk1PSUlVZEREak1JS3U0TnNBSExqbldMcTFZeXE4TEFyOHlWQnd6Z2ZxZEpUN2prQlEwY1g0SGlMbFpCUEI5cGNmMjBKS3JR?oc=5",
+      "media": "How-To Geek",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-10T22:33:15+00:00",
+      "summary": "A 256 x 256 x 256mm build volume for $259: Bambu Lab's A1 3D printer is 15% off &nbsp;&nbsp; How-To Geek"
+    },
+    {
+      "id": "e6d52f386a",
+      "title": "From digital designs to finished goods with the xTool M2",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmQ1eTByVi1GcFZ5cFBsRVp1a3VrSHdtbEkwVC1MUVFNMmJsbVlLX1BiQTA2TDhfT0hYRURWdGt1YUVya21obEJIUjZ3U3R5SC1sME9JbWduNDV0clNVQk5qNUhiZGhoNkRkWTRJS213bXA4OGVmdUhXczBSQWZLWF9jVXhyVkgzbnhwa3NR?oc=5",
+      "media": "Manila Bulletin",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "xTool"
+      ],
+      "published": "2026-12-11T00:23:51+00:00",
+      "summary": "From digital designs to finished goods with the xTool M2 &nbsp;&nbsp; Manila Bulletin"
+    },
+    {
+      "id": "3d94d323f6",
+      "title": "Creality Christmas Gift Guide 2026: 8 Printers, Led by the K3",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rN0JUaE1DZmZMdXdBQ20zSWR3NlhBRXZkd0V6OVN1RzdpYlQwY0JfMGFSWU9va0l0VkEtRG5mNUlINmlTN2RrNnVxdGR1TnhIa0NDdmI1em9mLVljMm1PSzBaMi12Vk02TV85R0dvR1I?oc=5",
+      "media": "https://3dprinting.com/",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Creality"
+      ],
+      "published": "2026-12-10T15:53:32+00:00",
+      "summary": "Creality Christmas Gift Guide 2026: 8 Printers, Led by the K3 &nbsp;&nbsp; https://3dprinting.com/"
+    },
+    {
+      "id": "a30e5f8b07",
+      "title": "I surprised myself with how I could use xTool’s crafting machine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemJ1NTI0cmRCMmdleFZzOVVKRUJEWnk2X1drYmgwSEVsMU5VcXlXSEZ2WjNtLXFoMXd2NXdoUHlTTDdqX1NjSEF2ZDB0VTF3TTB6Z0hLNDVkZmpJN2dXeHRkbjdHY0l2c2hoNzF2Y2RjM21NT2otaXcwTC1FLS1YdkhBdlZ0UGJUVkV0LXBR?oc=5",
+      "media": "GadgetGuy",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-10T23:13:15+00:00",
+      "summary": "I surprised myself with how I could use xTool’s crafting machine &nbsp;&nbsp; GadgetGuy"
+    },
+    {
+      "id": "b553199388",
+      "title": "This clever Cricut machine lets you turn your favourite photos into custom stickers",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWNDczJoa3lqZUxXQnp0MnBYZlh2Vl83dWc1REhQekNVUkxjYVlIcjFiT0ktX0ZYeldaM3dEamNjbVpwZnZueXlzbWZndHRELUxEZEZnVk96R2MxeU9aVjBqTkxiQ0pCRHRnMDAxTkR6Yko4QTJzb09oUjl3TURNRzItNXlERXR5V1pZZ0VYSTA3YjFOYjJMSngwZldpQnE4ckl4TkN6aFpZYUFDbDdKOXdLM1Vpdmw5QlVfMFh1WXYwV2_SAcgBQVVfeXFMT3Noc2hjOFhCaXNjNFVqY2owVjU4b1JfbDBEci14OHdhZUZ2QzhZZzlkcXV0T3BSQmh3SlhnOVNwVWs2V2dyaTRIc0RlNF9mUk95MmNtaUgxYWJwSWFQZWRDSGJXOHJkcVlJcGNEZWdOajFvaWFfbHFjSkVZNEd3UzdJczMwUTJscXByWHRJcXJqNjVySWhlZklVd2xtSnhkWU5kekN6VGFvQnc2TzlIVVNITGQ5TmFxUFdGRFRubEZfN1pZM19BRWY?oc=5",
+      "media": "7NEWS",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-10T22:20:00+00:00",
+      "summary": "This clever Cricut machine lets you turn your favourite photos into custom stickers &nbsp;&nbsp; 7NEWS"
+    }
+  ]
+}
