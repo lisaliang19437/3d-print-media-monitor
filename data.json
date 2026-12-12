@@ -1,76 +1,91 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "2026-12-11 07:50 UTC",
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12 07:54 UTC",
   "stats": {
-    "total": 6,
-    "total_reach_display": "11.5M",
+    "total": 5,
+    "total_reach_display": "48.9M",
     "brands_hit": 4,
     "brands_total": 10,
-    "media_count": 6
+    "media_count": 5
   },
   "brand_counts": {
-    "eufyMake": 0,
-    "Bambu Lab": 2,
-    "xTool": 1,
+    "eufyMake": 1,
+    "Bambu Lab": 1,
+    "xTool": 0,
     "Procolored": 0,
     "Anycubic": 0,
     "Formlabs": 0,
     "Longer": 0,
-    "Elegoo": 0,
-    "Creality": 1,
-    "Cricut": 2
+    "Elegoo": 1,
+    "Creality": 2,
+    "Cricut": 0
   },
   "articles": [
     {
-      "id": "6c10007a71",
-      "title": "3D Printer Black Friday deals: Get $120 off this Bambu Lab PS2 Combo 3D Printer",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81ZVhYRFFaTThPeU9LWlZYMW9Hbm4weEUzQWdOZ2RMRzNiTmRMRlBvYzN5Nk9ZWGpWRVloQy0zQnFEa1NtQ2VGOXFhQ1ZpdGZwZGNnN2pCTlZoUnIwWFhUREkxNzdhLWpBbkJ3eUx6QkRENjg?oc=5",
-      "media": "Mashable",
-      "uvpm": 10000000,
-      "uvpm_display": "10.0M",
+      "id": "0c0afa54e7",
+      "title": "Bambu Lab’s New P3C 3D Printer Brings High-End Tech in a Cheaper Package",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aMDlpZzk1cnFpZDBoSmUzMXFuNnJYbHhuek1ORGpDSTdmOWV4NjN1cVlpbWxoQVdHVFZtcjh2endkNlJ5NjBHb0tOTDNuYnRPR3VUaU1xRXVJb1RwVXhXbnduejRJb1BSUUl4M2RQSWJLdl9GbXpwaA?oc=5",
+      "media": "CNET",
+      "uvpm": 38000000,
+      "uvpm_display": "38.0M",
       "tier": 1,
       "category": "brand_news",
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-11T00:58:05+00:00",
-      "summary": "3D Printer Black Friday deals: Get $120 off this Bambu Lab PS2 Combo 3D Printer &nbsp;&nbsp; Mashable"
+      "published": "2026-12-11T16:01:20+00:00",
+      "summary": "Bambu Lab’s New P3C 3D Printer Brings High-End Tech in a Cheaper Package &nbsp;&nbsp; CNET"
     },
     {
-      "id": "45cd54e07e",
-      "title": "A 256 x 256 x 256mm build volume for $259: Bambu Lab's A1 3D printer is 15% off",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nTS0zbFNIZDdiTm1JQm1LdHR4SjdJb2ZTUmt3NnBmSk1PSUlVZEREak1JS3U0TnNBSExqbldMcTFZeXE4TEFyOHlWQnd6Z2ZxZEpUN2prQlEwY1g0SGlMbFpCUEI5cGNmMjBKS3JR?oc=5",
-      "media": "How-To Geek",
+      "id": "c2fc2e16e4",
+      "title": "Creality Christmas Deals 2026: Save Up to 50%! Find the Perfect 3D Printer",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdDNtbmdudzlIT3RkaDh3T2NVaEJvSU5WZ21VR3hKQzBKVEFIRWlpcWtYX0I0QmZvZUlNRXlpLXB4V0pfd3k0dXRVOWRadGl0Y05leFB1NUpWZFFPeG4wY2c5cFM3M3RSZjlDTHZiNXdwSEhnd3hVc0hoSEIzNGNNQzBWdHdTVFhqTmFMMjFXblhzbzlINlY5T3JEOUVIbFZwdEJQQUJsQm1LR3VpOEV4VUMtYVl2U0VkVXNMdA?oc=5",
+      "media": "TechRadar",
+      "uvpm": 10000000,
+      "uvpm_display": "10.0M",
+      "tier": 1,
+      "category": "brand_news",
+      "brands": [
+        "Creality"
+      ],
+      "published": "2026-12-11T13:54:35+00:00",
+      "summary": "Creality Christmas Deals 2026: Save Up to 50%! Find the Perfect 3D Printer &nbsp;&nbsp; TechRadar"
+    },
+    {
+      "id": "ff2ded3790",
+      "title": "Anker IFA 2026: Five brands become one",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GTDFDaDhhTmE4b05DVEl4T09jMk1EVDJpZlFidVZHdi1uV1hlZWVneUJpZWMtR3kyUzhId1Vrbk5nazdWZTFBR3JzbXd5bnREdzgtR25fd3pNa3lNZkE3cUFlcWpwUQ?oc=5",
+      "media": "Tbreak UAE",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "Bambu Lab"
+        "eufyMake"
       ],
-      "published": "2026-12-10T22:33:15+00:00",
-      "summary": "A 256 x 256 x 256mm build volume for $259: Bambu Lab's A1 3D printer is 15% off &nbsp;&nbsp; How-To Geek"
+      "published": "2026-12-11T08:39:33+00:00",
+      "summary": "Anker IFA 2026: Five brands become one &nbsp;&nbsp; Tbreak UAE"
     },
     {
-      "id": "e6d52f386a",
-      "title": "From digital designs to finished goods with the xTool M2",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmQ1eTByVi1GcFZ5cFBsRVp1a3VrSHdtbEkwVC1MUVFNMmJsbVlLX1BiQTA2TDhfT0hYRURWdGt1YUVya21obEJIUjZ3U3R5SC1sME9JbWduNDV0clNVQk5qNUhiZGhoNkRkWTRJS213bXA4OGVmdUhXczBSQWZLWF9jVXhyVkgzbnhwa3NR?oc=5",
-      "media": "Manila Bulletin",
+      "id": "3dd5aa50c6",
+      "title": "The Gift That Prints More Gifts—These 3D Printers and Accessories Are Up to 54% Off",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiYmRnZlBhOGw0UlRFeGtaeWZZRUUyOUI0Y0RPOVk0VlVuQzAtajhRWTJLb2RPdWw3V1NOSEp2M3FXeENhSUZ6SnU0bVFRTmR0djQxOHh2Wi1HMnVxT2J6UktacG14RE1ER0xVR1ZDdkJMYWNuaE1oOTd3TkU?oc=5",
+      "media": "VICE",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "xTool"
+        "Elegoo"
       ],
-      "published": "2026-12-11T00:23:51+00:00",
-      "summary": "From digital designs to finished goods with the xTool M2 &nbsp;&nbsp; Manila Bulletin"
+      "published": "2026-12-11T16:57:40+00:00",
+      "summary": "The Gift That Prints More Gifts—These 3D Printers and Accessories Are Up to 54% Off &nbsp;&nbsp; VICE"
     },
     {
-      "id": "3d94d323f6",
-      "title": "Creality Christmas Gift Guide 2026: 8 Printers, Led by the K3",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rN0JUaE1DZmZMdXdBQ20zSWR3NlhBRXZkd0V6OVN1RzdpYlQwY0JfMGFSWU9va0l0VkEtRG5mNUlINmlTN2RrNnVxdGR1TnhIa0NDdmI1em9mLVljMm1PSzBaMi12Vk02TV85R0dvR1I?oc=5",
-      "media": "https://3dprinting.com/",
+      "id": "4349b69fe5",
+      "title": "Best Creality 3D printer gifts this Christmas — save big on models from $160",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcFNnSG91YXRyYjBLdkpmRm15V00zS0RiT1BDeVNvbWZtb3VvUGtCNWN0cU9HeTlOLVEzVW9MaHRfbnpEdW1NZHR5R01CTC1YMU5sVWM4U28zelRjeFVJRDdmUk5WOGV0b0xleURfUjdLTUJvOEtkVDU3aEJIVlZzZHA3dWVGbDE5aV9odE9BLU94QzFKZ0VjanFrbUlMVkpPYTVpQTkxbF9kZVdiQW5kSXB5UWlfUGVE?oc=5",
+      "media": "Tom's Hardware",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -78,38 +93,8 @@
       "brands": [
         "Creality"
       ],
-      "published": "2026-12-10T15:53:32+00:00",
-      "summary": "Creality Christmas Gift Guide 2026: 8 Printers, Led by the K3 &nbsp;&nbsp; https://3dprinting.com/"
-    },
-    {
-      "id": "a30e5f8b07",
-      "title": "I surprised myself with how I could use xTool’s crafting machine",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemJ1NTI0cmRCMmdleFZzOVVKRUJEWnk2X1drYmgwSEVsMU5VcXlXSEZ2WjNtLXFoMXd2NXdoUHlTTDdqX1NjSEF2ZDB0VTF3TTB6Z0hLNDVkZmpJN2dXeHRkbjdHY0l2c2hoNzF2Y2RjM21NT2otaXcwTC1FLS1YdkhBdlZ0UGJUVkV0LXBR?oc=5",
-      "media": "GadgetGuy",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Cricut"
-      ],
-      "published": "2026-12-10T23:13:15+00:00",
-      "summary": "I surprised myself with how I could use xTool’s crafting machine &nbsp;&nbsp; GadgetGuy"
-    },
-    {
-      "id": "b553199388",
-      "title": "This clever Cricut machine lets you turn your favourite photos into custom stickers",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWNDczJoa3lqZUxXQnp0MnBYZlh2Vl83dWc1REhQekNVUkxjYVlIcjFiT0ktX0ZYeldaM3dEamNjbVpwZnZueXlzbWZndHRELUxEZEZnVk96R2MxeU9aVjBqTkxiQ0pCRHRnMDAxTkR6Yko4QTJzb09oUjl3TURNRzItNXlERXR5V1pZZ0VYSTA3YjFOYjJMSngwZldpQnE4ckl4TkN6aFpZYUFDbDdKOXdLM1Vpdmw5QlVfMFh1WXYwV2_SAcgBQVVfeXFMT3Noc2hjOFhCaXNjNFVqY2owVjU4b1JfbDBEci14OHdhZUZ2QzhZZzlkcXV0T3BSQmh3SlhnOVNwVWs2V2dyaTRIc0RlNF9mUk95MmNtaUgxYWJwSWFQZWRDSGJXOHJkcVlJcGNEZWdOajFvaWFfbHFjSkVZNEd3UzdJczMwUTJscXByWHRJcXJqNjVySWhlZklVd2xtSnhkWU5kekN6VGFvQnc2TzlIVVNITGQ5TmFxUFdGRFRubEZfN1pZM19BRWY?oc=5",
-      "media": "7NEWS",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Cricut"
-      ],
-      "published": "2026-12-10T22:20:00+00:00",
-      "summary": "This clever Cricut machine lets you turn your favourite photos into custom stickers &nbsp;&nbsp; 7NEWS"
+      "published": "2026-12-11T19:03:38+00:00",
+      "summary": "Best Creality 3D printer gifts this Christmas — save big on models from $160 &nbsp;&nbsp; Tom's Hardware"
     }
   ]
 }
