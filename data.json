@@ -1,100 +1,70 @@
 {
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12 07:54 UTC",
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13 06:07 UTC",
   "stats": {
-    "total": 5,
-    "total_reach_display": "48.9M",
-    "brands_hit": 4,
+    "total": 3,
+    "total_reach_display": "10.6M",
+    "brands_hit": 2,
     "brands_total": 10,
-    "media_count": 5
+    "media_count": 3
   },
   "brand_counts": {
-    "eufyMake": 1,
-    "Bambu Lab": 1,
-    "xTool": 0,
+    "eufyMake": 0,
+    "Bambu Lab": 2,
+    "xTool": 1,
     "Procolored": 0,
     "Anycubic": 0,
     "Formlabs": 0,
     "Longer": 0,
-    "Elegoo": 1,
-    "Creality": 2,
+    "Elegoo": 0,
+    "Creality": 0,
     "Cricut": 0
   },
   "articles": [
     {
-      "id": "0c0afa54e7",
-      "title": "Bambu Lab’s New P3C 3D Printer Brings High-End Tech in a Cheaper Package",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aMDlpZzk1cnFpZDBoSmUzMXFuNnJYbHhuek1ORGpDSTdmOWV4NjN1cVlpbWxoQVdHVFZtcjh2endkNlJ5NjBHb0tOTDNuYnRPR3VUaU1xRXVJb1RwVXhXbnduejRJb1BSUUl4M2RQSWJLdl9GbXpwaA?oc=5",
-      "media": "CNET",
-      "uvpm": 38000000,
-      "uvpm_display": "38.0M",
-      "tier": 1,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-11T16:01:20+00:00",
-      "summary": "Bambu Lab’s New P3C 3D Printer Brings High-End Tech in a Cheaper Package &nbsp;&nbsp; CNET"
-    },
-    {
-      "id": "c2fc2e16e4",
-      "title": "Creality Christmas Deals 2026: Save Up to 50%! Find the Perfect 3D Printer",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdDNtbmdudzlIT3RkaDh3T2NVaEJvSU5WZ21VR3hKQzBKVEFIRWlpcWtYX0I0QmZvZUlNRXlpLXB4V0pfd3k0dXRVOWRadGl0Y05leFB1NUpWZFFPeG4wY2c5cFM3M3RSZjlDTHZiNXdwSEhnd3hVc0hoSEIzNGNNQzBWdHdTVFhqTmFMMjFXblhzbzlINlY5T3JEOUVIbFZwdEJQQUJsQm1LR3VpOEV4VUMtYVl2U0VkVXNMdA?oc=5",
-      "media": "TechRadar",
+      "id": "6c10007a71",
+      "title": "3D Printer Black Friday deals: Get $120 off this Bambu Lab PS2 Combo 3D Printer",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81ZVhYRFFaTThPeU9LWlZYMW9Hbm4weEUzQWdOZ2RMRzNiTmRMRlBvYzN5Nk9ZWGpWRVloQy0zQnFEa1NtQ2VGOXFhQ1ZpdGZwZGNnN2pCTlZoUnIwWFhUREkxNzdhLWpBbkJ3eUx6QkRENjg?oc=5",
+      "media": "Mashable",
       "uvpm": 10000000,
       "uvpm_display": "10.0M",
       "tier": 1,
       "category": "brand_news",
       "brands": [
-        "Creality"
+        "Bambu Lab"
       ],
-      "published": "2026-12-11T13:54:35+00:00",
-      "summary": "Creality Christmas Deals 2026: Save Up to 50%! Find the Perfect 3D Printer &nbsp;&nbsp; TechRadar"
+      "published": "2026-12-12T20:50:34+00:00",
+      "summary": "3D Printer Black Friday deals: Get $120 off this Bambu Lab PS2 Combo 3D Printer &nbsp;&nbsp; Mashable"
     },
     {
-      "id": "ff2ded3790",
-      "title": "Anker IFA 2026: Five brands become one",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GTDFDaDhhTmE4b05DVEl4T09jMk1EVDJpZlFidVZHdi1uV1hlZWVneUJpZWMtR3kyUzhId1Vrbk5nazdWZTFBR3JzbXd5bnREdzgtR25fd3pNa3lNZkE3cUFlcWpwUQ?oc=5",
-      "media": "Tbreak UAE",
+      "id": "f272ce978c",
+      "title": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship?",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUk5JZ3I5SWdxUGRaZDZxbkEyaWhHSXlBOVVjV2FoMnllUFM2dllIaExSQ0NXNmg0UmV3RExhQjltX2ZqUFFYY0xkbkhtdHpna3F6TXdZZzBzVFhuZGpzcWotbG5mOUlzLU9sMlk0NGdpRTFmYWdXX3JaWVp2UXZpckwteWJ6NzZyaWV2T0kyTHZDMy1waG5HYnNvZEJjaFdxNE9UaUh2UW9pQ2lTc1hudmVnU2h1S3ZVcGRhMU1oZEhXUW1tVWc3Ng?oc=5",
+      "media": "Notebookcheck",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "eufyMake"
+        "Bambu Lab"
       ],
-      "published": "2026-12-11T08:39:33+00:00",
-      "summary": "Anker IFA 2026: Five brands become one &nbsp;&nbsp; Tbreak UAE"
+      "published": "2026-12-12T10:22:00+00:00",
+      "summary": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship? &nbsp;&nbsp; Notebookcheck"
     },
     {
-      "id": "3dd5aa50c6",
-      "title": "The Gift That Prints More Gifts—These 3D Printers and Accessories Are Up to 54% Off",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiYmRnZlBhOGw0UlRFeGtaeWZZRUUyOUI0Y0RPOVk0VlVuQzAtajhRWTJLb2RPdWw3V1NOSEp2M3FXeENhSUZ6SnU0bVFRTmR0djQxOHh2Wi1HMnVxT2J6UktacG14RE1ER0xVR1ZDdkJMYWNuaE1oOTd3TkU?oc=5",
-      "media": "VICE",
+      "id": "e5e80b1aa3",
+      "title": "xTool X1: Leveling Up My Small Business One Cut At A Time",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTFMbnlOYjRlLXE5STNrakVING9EaEd1NmdXY25RWHIwUDVBUDRCTjlLSDcyWEt0dFRReTFBbXBOcnEzLWhFS0JJendXT1o0MVRuck0teWl1dmJGNHZlZ0pFSzl3VHY5NUctTHpaZzFkQXZjN2lUY1Vza3ZZZUFERVdMRllibWd0OFEyVTBn?oc=5",
+      "media": "GeekDad",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "Elegoo"
+        "xTool"
       ],
-      "published": "2026-12-11T16:57:40+00:00",
-      "summary": "The Gift That Prints More Gifts—These 3D Printers and Accessories Are Up to 54% Off &nbsp;&nbsp; VICE"
-    },
-    {
-      "id": "4349b69fe5",
-      "title": "Best Creality 3D printer gifts this Christmas — save big on models from $160",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcFNnSG91YXRyYjBLdkpmRm15V00zS0RiT1BDeVNvbWZtb3VvUGtCNWN0cU9HeTlOLVEzVW9MaHRfbnpEdW1NZHR5R01CTC1YMU5sVWM4U28zelRjeFVJRDdmUk5WOGV0b0xleURfUjdLTUJvOEtkVDU3aEJIVlZzZHA3dWVGbDE5aV9odE9BLU94QzFKZ0VjanFrbUlMVkpPYTVpQTkxbF9kZVdiQW5kSXB5UWlfUGVE?oc=5",
-      "media": "Tom's Hardware",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Creality"
-      ],
-      "published": "2026-12-11T19:03:38+00:00",
-      "summary": "Best Creality 3D printer gifts this Christmas — save big on models from $160 &nbsp;&nbsp; Tom's Hardware"
+      "published": "2026-12-12T12:30:26+00:00",
+      "summary": "xTool X1: Leveling Up My Small Business One Cut At A Time &nbsp;&nbsp; GeekDad"
     }
   ]
 }

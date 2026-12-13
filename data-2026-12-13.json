@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13 06:07 UTC",
+  "stats": {
+    "total": 3,
+    "total_reach_display": "10.6M",
+    "brands_hit": 2,
+    "brands_total": 10,
+    "media_count": 3
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 2,
+    "xTool": 1,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 0,
+    "Cricut": 0
+  },
+  "articles": [
+    {
+      "id": "6c10007a71",
+      "title": "3D Printer Black Friday deals: Get $120 off this Bambu Lab PS2 Combo 3D Printer",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81ZVhYRFFaTThPeU9LWlZYMW9Hbm4weEUzQWdOZ2RMRzNiTmRMRlBvYzN5Nk9ZWGpWRVloQy0zQnFEa1NtQ2VGOXFhQ1ZpdGZwZGNnN2pCTlZoUnIwWFhUREkxNzdhLWpBbkJ3eUx6QkRENjg?oc=5",
+      "media": "Mashable",
+      "uvpm": 10000000,
+      "uvpm_display": "10.0M",
+      "tier": 1,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-12T20:50:34+00:00",
+      "summary": "3D Printer Black Friday deals: Get $120 off this Bambu Lab PS2 Combo 3D Printer &nbsp;&nbsp; Mashable"
+    },
+    {
+      "id": "f272ce978c",
+      "title": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship?",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUk5JZ3I5SWdxUGRaZDZxbkEyaWhHSXlBOVVjV2FoMnllUFM2dllIaExSQ0NXNmg0UmV3RExhQjltX2ZqUFFYY0xkbkhtdHpna3F6TXdZZzBzVFhuZGpzcWotbG5mOUlzLU9sMlk0NGdpRTFmYWdXX3JaWVp2UXZpckwteWJ6NzZyaWV2T0kyTHZDMy1waG5HYnNvZEJjaFdxNE9UaUh2UW9pQ2lTc1hudmVnU2h1S3ZVcGRhMU1oZEhXUW1tVWc3Ng?oc=5",
+      "media": "Notebookcheck",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-12T10:22:00+00:00",
+      "summary": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship? &nbsp;&nbsp; Notebookcheck"
+    },
+    {
+      "id": "e5e80b1aa3",
+      "title": "xTool X1: Leveling Up My Small Business One Cut At A Time",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTFMbnlOYjRlLXE5STNrakVING9EaEd1NmdXY25RWHIwUDVBUDRCTjlLSDcyWEt0dFRReTFBbXBOcnEzLWhFS0JJendXT1o0MVRuck0teWl1dmJGNHZlZ0pFSzl3VHY5NUctTHpaZzFkQXZjN2lUY1Vza3ZZZUFERVdMRllibWd0OFEyVTBn?oc=5",
+      "media": "GeekDad",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "xTool"
+      ],
+      "published": "2026-12-12T12:30:26+00:00",
+      "summary": "xTool X1: Leveling Up My Small Business One Cut At A Time &nbsp;&nbsp; GeekDad"
+    }
+  ]
+}
