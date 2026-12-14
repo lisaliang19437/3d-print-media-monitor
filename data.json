@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-13",
-  "updated_at": "2026-12-13 06:07 UTC",
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14 05:57 UTC",
   "stats": {
-    "total": 3,
-    "total_reach_display": "10.6M",
+    "total": 5,
+    "total_reach_display": "10.9M",
     "brands_hit": 2,
     "brands_total": 10,
-    "media_count": 3
+    "media_count": 4
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 2,
-    "xTool": 1,
+    "Bambu Lab": 4,
+    "xTool": 0,
     "Procolored": 0,
     "Anycubic": 0,
     "Formlabs": 0,
     "Longer": 0,
     "Elegoo": 0,
-    "Creality": 0,
+    "Creality": 1,
     "Cricut": 0
   },
   "articles": [
@@ -33,14 +33,29 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-12T20:50:34+00:00",
+      "published": "2026-12-13T13:52:34+00:00",
       "summary": "3D Printer Black Friday deals: Get $120 off this Bambu Lab PS2 Combo 3D Printer &nbsp;&nbsp; Mashable"
     },
     {
-      "id": "f272ce978c",
-      "title": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship?",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUk5JZ3I5SWdxUGRaZDZxbkEyaWhHSXlBOVVjV2FoMnllUFM2dllIaExSQ0NXNmg0UmV3RExhQjltX2ZqUFFYY0xkbkhtdHpna3F6TXdZZzBzVFhuZGpzcWotbG5mOUlzLU9sMlk0NGdpRTFmYWdXX3JaWVp2UXZpckwteWJ6NzZyaWV2T0kyTHZDMy1waG5HYnNvZEJjaFdxNE9UaUh2UW9pQ2lTc1hudmVnU2h1S3ZVcGRhMU1oZEhXUW1tVWc3Ng?oc=5",
-      "media": "Notebookcheck",
+      "id": "f0e1b3d871",
+      "title": "Best Black Friday 3D printer deal: The Bambu Lab A1 mini combo is at a new low price at Amazon",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92dTNScmlBQTN1V25GVDhZNWJLckpvdGxHWGdIRlV3Z3pobWRqM09NN2k5ZmRCUnRCZjNvLWxiS0ZnaXBNUXJscUFoN3pSQmJWQlp0czgtYU5ZN0YxOFpaa1IxTnZVWF93X3MwdF9MdWRUR29JRTFHREppcng5QWM?oc=5",
+      "media": "Mashable",
+      "uvpm": 10000000,
+      "uvpm_display": "10.0M",
+      "tier": 1,
+      "category": "product_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-13T12:22:40+00:00",
+      "summary": "Best Black Friday 3D printer deal: The Bambu Lab A1 mini combo is at a new low price at Amazon &nbsp;&nbsp; Mashable"
+    },
+    {
+      "id": "98ba432046",
+      "title": "Bambu Lab wants to detect forgotten build plates with a sensor: Patent application describes a check before printing starts",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmVpNG9SRmg4ZDZMT2h3bGVfUE1rN1NPUlR3SjZJX1YxQ0VKazljNWNSOEZtUTBHNXEwUV9ESHljS3JEWkF0MnBVRmpURnlqRWw3S2dVRl9xNnVJdkJZd3RfbVlOUE9oWlQwUWQyaXFqbWJhX3FhV2VHVXJNdXVFT1ZCN2ZBLVNHUG84?oc=5",
+      "media": "3Druck.com",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -48,23 +63,38 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-12T10:22:00+00:00",
-      "summary": "150 hours with the Bambu Lab H3C: Is it worth upgrading to the nine-toolhead flagship? &nbsp;&nbsp; Notebookcheck"
+      "published": "2026-12-13T10:51:20+00:00",
+      "summary": "Bambu Lab wants to detect forgotten build plates with a sensor: Patent application describes a check before printing starts &nbsp;&nbsp; 3Druck.com"
     },
     {
-      "id": "e5e80b1aa3",
-      "title": "xTool X1: Leveling Up My Small Business One Cut At A Time",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTTFMbnlOYjRlLXE5STNrakVING9EaEd1NmdXY25RWHIwUDVBUDRCTjlLSDcyWEt0dFRReTFBbXBOcnEzLWhFS0JJendXT1o0MVRuck0teWl1dmJGNHZlZ0pFSzl3VHY5NUctTHpaZzFkQXZjN2lUY1Vza3ZZZUFERVdMRllibWd0OFEyVTBn?oc=5",
-      "media": "GeekDad",
+      "id": "9023b27b32",
+      "title": "Bambu Lab Opens Its First Authorised Singapore Store at Funan on 18 December",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcTFrQUM0ZmJQWEFNWFVReTE3TmEycER4MEtxcWFxbVZ4dE5xaWtxZURTbTdMMkdhTEozWUpYakYxcWtOZkRpUmh5VkF1Nk1hTy1ZUjE3MkdRLWZQMGJPT2NuVC1DaVZkRGhWQTZCRjZscDFLVkhXajlzdDRsZjE2RGdyejg4RERmczU0Y2ljUk1SYVliZUs2dTlGMVBBT0xCRG5UOUw1cThoOVd2?oc=5",
+      "media": "DANAMIC",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "xTool"
+        "Bambu Lab"
       ],
-      "published": "2026-12-12T12:30:26+00:00",
-      "summary": "xTool X1: Leveling Up My Small Business One Cut At A Time &nbsp;&nbsp; GeekDad"
+      "published": "2026-12-13T13:29:53+00:00",
+      "summary": "Bambu Lab Opens Its First Authorised Singapore Store at Funan on 18 December &nbsp;&nbsp; DANAMIC"
+    },
+    {
+      "id": "84ce2fcbc1",
+      "title": "Creality coupon codes for Dec 2026 | Exclusive 5% OFF",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jZWs4eGlkU2E5WHZWQ2lTMVlQOExNblg0V1BXSGNsaXN4eTY0clh2SVlnaGFIVDhBZUpDdDBDaVBQZlZMTExfWU84anBEM0tvM3gzN2dNTW0?oc=5",
+      "media": "Tom's Hardware",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Creality"
+      ],
+      "published": "2026-12-13T14:05:57+00:00",
+      "summary": "Creality coupon codes for Dec 2026 | Exclusive 5% OFF &nbsp;&nbsp; Tom's Hardware"
     }
   ]
 }
