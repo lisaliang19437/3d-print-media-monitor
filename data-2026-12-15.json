@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15 12:17 UTC",
+  "stats": {
+    "total": 6,
+    "total_reach_display": "11.5M",
+    "brands_hit": 5,
+    "brands_total": 10,
+    "media_count": 6
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 2,
+    "xTool": 1,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 1,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 1,
+    "Cricut": 1
+  },
+  "articles": [
+    {
+      "id": "830681cbcf",
+      "title": "Creality promo codes for Dec 2026 | Exclusive 5% OFF",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nRlNRSld1azNCVkZLSkNYUTQxRDhORmJfWEZmZ0pRNTFqZEJWWDI1ZnNubms5dlVJbC1RdWg1MWxWbk9YSERHcTVUMTZ6YXZjNlpoTg?oc=5",
+      "media": "TechRadar",
+      "uvpm": 10000000,
+      "uvpm_display": "10.0M",
+      "tier": 1,
+      "category": "brand_news",
+      "brands": [
+        "Creality"
+      ],
+      "published": "2026-12-14T14:27:24+00:00",
+      "summary": "Creality promo codes for Dec 2026 | Exclusive 5% OFF &nbsp;&nbsp; TechRadar"
+    },
+    {
+      "id": "3d680b060c",
+      "title": "Bambu Lab: Cookie Cutter Studio creates cookie cutters and dough stamps for 3D printing",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZU5TeTlROXMtYllvRG93alFQRWtJMWJ0cGxkOHJ5QXpUUWFvMEtyZHU1ak8zb3FMZE80ZDhES3VTVEdBdTc4U3R1SUp1RDEyZnMzbTdYai1qcmhmU0I2a3pVVkczdkthMUlCR21lNV9YaDNscHRwSVJVR2c5cEx1dV9sX2IzN3ZmYmpDV01MWGJtZlk4MGJqd1lOV0xlWmI1TjBhbUVhblNsTDRYWDJISnhDQUpEY1JQOU53czVqY25ZTFFzNmc?oc=5",
+      "media": "3Druck.com",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-14T17:29:12+00:00",
+      "summary": "Bambu Lab: Cookie Cutter Studio creates cookie cutters and dough stamps for 3D printing &nbsp;&nbsp; 3Druck.com"
+    },
+    {
+      "id": "4c0d24b8cf",
+      "title": "Bambu Lab Singapore store opens at Funan on 18 December",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51MHlOX0pST3E1MlR2VDRLejVOZWcyZ2ZYRGtydGw1cXRRSFdiLW5LZUFkNXg3Q01OQ054Z2Q1bTJSN3lqM19XMkR0bGJHbUZGdjdZS3dSZ0JNVVp0d3JOY05qWEwyUHc?oc=5",
+      "media": "https://potions.sg/",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-15T10:45:50+00:00",
+      "summary": "Bambu Lab Singapore store opens at Funan on 18 December &nbsp;&nbsp; https://potions.sg/"
+    },
+    {
+      "id": "535a3cd25d",
+      "title": "xTool M2: getting comfy with lasers",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tX0l2aFY3dWtuRjNLU041Qzhfcnk1TGRFbzM4VVBpYTJxUTFHZXBOZ2loR1NLd1o4dkR5NnFBelRXTG5jZHRvVHdoc3lTQXVqb3NoekdxN0JlUWc1eUhNWi1tLVBycmh3TkxSaUVlbHZQVWc4bjdHTk1fMlpWQdIBgwFBVV95cUxQV3ZwbjRvRHNaZll3RGZNaTNhaFVCSk1OT0xVeGZEc1hrVWlNZnJSWEF3dFJ5TjR2cFJrLWNXTkhCOWZ4UHpQYjV5SlRXLUdjUjhOM3dKczBSZXBWMkRub2V6WGdTeXVGbldiODI1NURpRnI1Z0IzYTkyWEFEYzVJcGdKRQ?oc=5",
+      "media": "Inquirer Technology",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "xTool"
+      ],
+      "published": "2026-12-15T00:44:00+00:00",
+      "summary": "xTool M2: getting comfy with lasers &nbsp;&nbsp; Inquirer Technology"
+    },
+    {
+      "id": "63e7df11d4",
+      "title": "3D Systems validates NextDent dental materials for the Formlabs Form 4B",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkNOUlR4cVgxdDY3RkV5NHp2OW93VUlrUXNEVzU0cFpLOUhHWTJZal82cDRuRGhEWDZyeF9DaGpKdm01UFZPaThnRERTUkQxV3F2OWl0OXRiaV9CRGpqeTk1NXdNQi1PZWFtZllITDlKWkhyTHVpS3FMZ0dTaWRjZ0FVZXIwZ1NzQm1md01jVWxucENldDFxM1huQ3U1S3RuUl9r0gGoAUFVX3lxTE4xWXR5NS1KTG1DS3VONmp4bnZqVF9JeGxjbnVqMUYxNVJadnZRQTA1QzN3YjZKNEsxejFhMEJlNG1tVjZwUGtBd3dfYjJJQ3J4V05sbmZYa0tXZEpNdktDbXVPUXRGYjBxd3RqTld0dE8tVVpaQVZ1VHU1VnhqajE3TUg4ZnVranV2YkJ3RHF4Q2NJYmVTMnhhZ2hRWll6Zm4yNjc2S3I0Qw?oc=5",
+      "media": "VoxelMatters",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Formlabs"
+      ],
+      "published": "2026-12-14T17:34:18+00:00",
+      "summary": "3D Systems validates NextDent dental materials for the Formlabs Form 4B &nbsp;&nbsp; VoxelMatters"
+    },
+    {
+      "id": "7513198c42",
+      "title": "Best Gifts for Crafters and Crafty People: 10 Ideas",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pVXlUSnZsS09MTXJaWnpWNk5nemx5cWRNLV84SGJ5U2tGWnV0cjVYRjNpam1Zdk1ramtIX3dRcHNIOU9NYWh4SlhxRnpfSnd2R3N4ZnNYcU5RdGpYYUtYR3h2TGtsNTQ?oc=5",
+      "media": "The Art Insider",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-15T10:30:00+00:00",
+      "summary": "Best Gifts for Crafters and Crafty People: 10 Ideas &nbsp;&nbsp; The Art Insider"
+    }
+  ]
+}
