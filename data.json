@@ -1,101 +1,26 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16 07:32 UTC",
+  "updated_at": "2026-12-16 22:48 UTC",
   "stats": {
-    "total": 9,
-    "total_reach_display": "4.7M",
-    "brands_hit": 5,
+    "total": 5,
+    "total_reach_display": "1.2M",
+    "brands_hit": 2,
     "brands_total": 10,
-    "media_count": 9
+    "media_count": 4
   },
   "brand_counts": {
-    "eufyMake": 2,
+    "eufyMake": 0,
     "Bambu Lab": 4,
-    "xTool": 1,
+    "xTool": 0,
     "Procolored": 0,
     "Anycubic": 0,
     "Formlabs": 0,
     "Longer": 0,
     "Elegoo": 0,
-    "Creality": 1,
+    "Creality": 0,
     "Cricut": 1
   },
   "articles": [
-    {
-      "id": "b9c01c4801",
-      "title": "Creality US Holiday 3D Printer Deals 2026: Save Big on 3D Printers & Gifts",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdURYSGdnQUhMcHhmeXhMWFNoeHRocUZqZHZUWW5pSEhWNmUtdlVLVXpXcjdwdXdMWUJVWHNCSS1MM09zY0d4RmpoLXlTbVAtdjhvY3YxaXZlVHVVU19NWXB2bEtBNzhGY3YwYlRaTE1CVnp5UFV6Y284STVQdG1RNERxT0pVcnhiT1JnejFFNVlKa1ZuNWRlaA?oc=5",
-      "media": "All3DP",
-      "uvpm": 1800000,
-      "uvpm_display": "1.8M",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Creality"
-      ],
-      "published": "2026-12-15T15:01:27+00:00",
-      "summary": "Creality US Holiday 3D Printer Deals 2026: Save Big on 3D Printers & Gifts &nbsp;&nbsp; All3DP"
-    },
-    {
-      "id": "83e4ac5b53",
-      "title": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFJYZHEybGtuMV9qWVVzS2hqaXlPcHM2bXREQVpfSUVOdGFIN0JQc2x2MFY3aF9UVFNkVWZZTWZBNEVHVnBteXNZRXRuaGFUZVVJSXNLaFh6czFTNHoyekxXdHlqamZjcWppbm96Tm5jdnZ3RE9UeDZSWHJqeVA2eDJ1dTkzSVF2X1k5R2lucFp5U3lqQlpTdTdMUzAtcHNaZ1U0d25lV1lhejdVV2h1MV9TdFl2dHlyQnRHYk5BX1FBUFNa?oc=5",
-      "media": "Hackster.io",
-      "uvpm": 800000,
-      "uvpm_display": "800K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "xTool"
-      ],
-      "published": "2026-12-15T17:41:39+00:00",
-      "summary": "Hackster Gift Guide 2026: Best Fabrication Tools (3D Printers, CNC Mills, Lasers, Welders) &nbsp;&nbsp; Hackster.io"
-    },
-    {
-      "id": "30d506fb6b",
-      "title": "eufyMake Maker Drop 001 Puts 30 Creator Works on Sale",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wRV9sTFktQUZLblBDR1Boel9DWllOMDEwWWdJUEkyczlvUU1rYlBfbWFQYjRpTWhpWjZwY3ZNZGNYNU1QUnpGcHRMTzBKeTVFbFFueWJEdXJXVE3SAWNBVV95cUxOb2hISlVSdG1nZXNlZFJRdFFqTWxkbk4xYVpCa1hMYnJEMXI4LTR4QWh0bzJWc04xNmpMSHNVNHRMRHRBTVBxaWxYNHYxTk9wUGpXal8yRENscUNrMk1MR1poT1k?oc=5",
-      "media": "MacSources",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "eufyMake"
-      ],
-      "published": "2026-12-15T19:27:10+00:00",
-      "summary": "eufyMake Maker Drop 001 Puts 30 Creator Works on Sale &nbsp;&nbsp; MacSources"
-    },
-    {
-      "id": "e815ced53b",
-      "title": "Anker eufyMake Launches THE MAKER DROP 001, Spotlighting 30 One-of-a-Kind Creator Works",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT2cxbzE4ekFhMUdCYl8xTjZDdkFhZ2lXNUJmTl9qV0puWlNsRVNrSGxyTGV6X21xcDBLZnNCRS1NZFFvV2pKZ2l0UHUxN2xNR0dsVjFOMDJteWtQSTZJakdiTDhpaENsbHo0WkVuR3AxRTZMYTdKSjBDNE8xS0xubkhYM2lETnlDazYyM245STdTb05xa3NJOVE4TW0zMlVvRDA0T25pdXlraDBGRGFCLUVLb2N2R201VHAtcVFnQWExanhhVFJRZFM1RXVVdw?oc=5",
-      "media": "EIN Presswire",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "product_news",
-      "brands": [
-        "eufyMake"
-      ],
-      "published": "2026-12-15T17:00:00+00:00",
-      "summary": "Anker eufyMake Launches THE MAKER DROP 001, Spotlighting 30 One-of-a-Kind Creator Works &nbsp;&nbsp; EIN Presswire"
-    },
-    {
-      "id": "b09b2bf380",
-      "title": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban — raises questions about 3D printer maker Bambu Lab at Los Alamos ahead of Pentagon Ban, DoD also sought 75 Chinese 3D printers in September",
-      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNQVlqZGNjUFZhM05YSUl3NlFfSmtvWGN0MkloLXRZX1VXUmhjbkU2STlXM3dVV2NoNXMtUmpob09TaWZDb3MxSDlBaTc5WHNrZElTRXl5b2I5WGVodHJFa1c0OGNYZldiOXlKM01HOEFNODZ1bDRZa2lHN1RKSTZwTTNHbUFXUHN4NjlIY2hBT1o2WElZcmI1a2RINUJ1UXpYSFRSeHF2QjJzLTFkb0JReS1EcXh1dXg2aWtVZlhJYnhWTDhmVE1fckZYd2ZXQUo2ckVzYjNEeDZxM1ZhZkdpUXUwUGFLUlI2Wm5lVGFXOTAzM1QyYU9peUhCQlJsRWVDUklWTjEwS1NsUTFCd2t3LTBtVDNtWjI2Q1JvQ05LQlU4UzBvMFN6aXE4YU40QlZoOWdrQ0N4b0pVM0VBMDBNOUJpRWpXWnRHcE51NjQxWUNFNXF1Z1o5N3Y3NHlOLWFKbGRaaGVPOUFiT0l0RzBsWjdQcXRBbFJnUENQcWNR?oc=5",
-      "media": "Tom's Hardware",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-15T15:35:00+00:00",
-      "summary": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban — raises questions about 3D printer maker Bambu Lab at Los Alamos ahead of Pentagon Ban, DoD also sought 75 Chinese 3D printers in September &nbsp;&nbsp; Tom's Hardware"
-    },
     {
       "id": "bc72ffee3b",
       "title": "The 3D printer everyone is buying for Christmas is $100 off at Best Buy right now",
@@ -112,10 +37,25 @@
       "summary": "The 3D printer everyone is buying for Christmas is $100 off at Best Buy right now &nbsp;&nbsp; MassLive"
     },
     {
-      "id": "d1d2ea4b90",
-      "title": "Los Alamos used a China-made Bambu 3D printer as Pentagon ban nears",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWxmR2tGdnV6SzVRb1ktWXE1LWZWTTdiQVNzcm1jd1I0cEMyUmY4YzU5Zkt3Qk8zZ0diOENsLTd4RnpWY0tCY1lzNW5aMnpfdXl5b2JuN0plQkp2VmUtUk5XaVJtSVhveUhMMllieFJUTjZtTmlLRTBiR180VTVNQWhLNzBvcURBaUREblRuaGFkdw?oc=5",
-      "media": "MLQ.ai",
+      "id": "305aa2ae86",
+      "title": "Bambu Lab H3C First Look: The Future of 3D Printing?",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZl9uMGp5VnZsZmFQRTBCN1N0M3JFU3BjVXJUa3lubHVsczVFSThkSGxOM1dGMkgtanRQSTBzMnBUTzNPRkdBX282Y2xCOWdtUnJYdmpFMTRvMk55aHhTM2RKNGpXN3hWQ0Y1aFNGVVVqVmI4Vy14azdlUlFsY0JCcDZuSE0?oc=5",
+      "media": "Yahoo",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-16T16:00:00+00:00",
+      "summary": "Bambu Lab H3C First Look: The Future of 3D Printing? &nbsp;&nbsp; Yahoo"
+    },
+    {
+      "id": "e0d8e48a7a",
+      "title": "Legacy Effects: Hollywood studio increasingly relies on Bambu Lab 3D printers for special effects",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkJUNGxzRHItYjJqeWZreTZnUnRxTlFFSFRaWkhjSndhVFozTTk1cURTbHRteUZ5Smx0QWUtRktRV1VJTXFEUEhtRW5VQUtHVFg0MUdGYnVZcFU2eEtoZkVzZlhLYlR0a0xBZ3FvNlN4SENsdTktY1EzWk1xTTBfZURHV0tvTW8?oc=5",
+      "media": "3Druck.com",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -123,14 +63,14 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-15T16:39:05+00:00",
-      "summary": "Los Alamos used a China-made Bambu 3D printer as Pentagon ban nears &nbsp;&nbsp; MLQ.ai"
+      "published": "2026-12-16T08:18:16+00:00",
+      "summary": "Legacy Effects: Hollywood studio increasingly relies on Bambu Lab 3D printers for special effects &nbsp;&nbsp; 3Druck.com"
     },
     {
-      "id": "4c0d24b8cf",
-      "title": "Bambu Lab Singapore store opens at Funan on 18 December",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51MHlOX0pST3E1MlR2VDRLejVOZWcyZ2ZYRGtydGw1cXRRSFdiLW5LZUFkNXg3Q01OQ054Z2Q1bTJSN3lqM19XMkR0bGJHbUZGdjdZS3dSZ0JNVVp0d3JOY05qWEwyUHc?oc=5",
-      "media": "https://potions.sg/",
+      "id": "093d499537",
+      "title": "DoodleRun: Generator in Bambu Lab’s MakerLab turns a drawing into a marble run for 3D printing",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZzlEQmUzOHJJTlk1bmZBc3pSTHdVN2YzbkRHOXlZR0hObmNoLWQ2QVViVnN2VHpiam92eVBCMEhsWTlZWlQwVVZBNS0tVXZPUDhzM09wUjFkc2Y3cllTYm9ZV0k1YmtEOFhoaWFBVE9NZjBKRnZhN3h0NVp3bHNLQUlSQ29yZXRfZlpJNy14NDJxRlY3SXR3NHVhWDFQTG9KS0RfUExSTUVxRXAxUHVtMDF0ZlhfNE1PY0RUVXBJc3FPV084eV9IcUphVHM5Zw?oc=5",
+      "media": "3Druck.com",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -138,14 +78,14 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-15T10:45:50+00:00",
-      "summary": "Bambu Lab Singapore store opens at Funan on 18 December &nbsp;&nbsp; https://potions.sg/"
+      "published": "2026-12-16T07:03:02+00:00",
+      "summary": "DoodleRun: Generator in Bambu Lab’s MakerLab turns a drawing into a marble run for 3D printing &nbsp;&nbsp; 3Druck.com"
     },
     {
-      "id": "7513198c42",
-      "title": "The Best Gifts for Crafters and Crafty People: 10 Ideas From Cutting Machines to Starter Kits",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pVXlUSnZsS09MTXJaWnpWNk5nemx5cWRNLV84SGJ5U2tGWnV0cjVYRjNpam1Zdk1ramtIX3dRcHNIOU9NYWh4SlhxRnpfSnd2R3N4ZnNYcU5RdGpYYUtYR3h2TGtsNTQ?oc=5",
-      "media": "The Art Insider",
+      "id": "3c38362384",
+      "title": "Cricut management to present at Barclays and Goldman Sachs investor conferences",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcTJtZGgtX25OREhMMmhud0tLUG4zd3RZQUFqaDg5TERyV05BQ0VGS3BOOFFlSXRncW04T3JudFlfVGRneGRLT0cxRTZxTGZjSElhUk8yY19yT3F3Qkh2bkx3dTlQTnFnRC03UWJqN21UbWJySG5zNkJKc212VTM2Si16aGdVd2liYXJTd2RHQXBUcm9lMEF3RlJMUjRRT29YR1ZrQ0dfc2padGZ2Wlp2WFlkNjRYUHF3VldzWDRlLVVsZUJP?oc=5",
+      "media": "scanx.trade",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -153,8 +93,8 @@
       "brands": [
         "Cricut"
       ],
-      "published": "2026-12-15T10:30:00+00:00",
-      "summary": "The Best Gifts for Crafters and Crafty People: 10 Ideas From Cutting Machines to Starter Kits &nbsp;&nbsp; The Art Insider"
+      "published": "2026-12-16T15:24:15+00:00",
+      "summary": "Cricut management to present at Barclays and Goldman Sachs investor conferences &nbsp;&nbsp; scanx.trade"
     }
   ]
 }
