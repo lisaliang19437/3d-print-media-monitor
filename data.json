@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16 22:48 UTC",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17 20:05 UTC",
   "stats": {
-    "total": 5,
-    "total_reach_display": "1.2M",
-    "brands_hit": 2,
+    "total": 4,
+    "total_reach_display": "900K",
+    "brands_hit": 3,
     "brands_total": 10,
-    "media_count": 4
+    "media_count": 3
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 4,
-    "xTool": 0,
+    "Bambu Lab": 2,
+    "xTool": 1,
     "Procolored": 0,
     "Anycubic": 0,
     "Formlabs": 0,
@@ -22,40 +22,10 @@
   },
   "articles": [
     {
-      "id": "bc72ffee3b",
-      "title": "The 3D printer everyone is buying for Christmas is $100 off at Best Buy right now",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUE1Dbmt0Q3N0VUhEaTFpc1JWV2xReEtjSGF3QTIxRElLUUNlNUtIS25Id0JYRzNwLUpqWG1xNFktTnN6ajE2UW9fR295WkRHUWd4WXRnd25HU2FUNmZWaEZpZlhCemVGR3RrWUpSVUdlUHRNb1kyUkx4WFYtMU8yUllBZHhrb3lNNWIzcllZZmdDWnU5UDhHaHlqcW5fajFNaEZSdWlhSFNNZC1oLVI1NVNueVIwZG5ZZGtjc0theTRnX3VFRUlDeWQ1cFh3QQ?oc=5",
-      "media": "MassLive",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "hands_on_review",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-16T00:13:00+00:00",
-      "summary": "The 3D printer everyone is buying for Christmas is $100 off at Best Buy right now &nbsp;&nbsp; MassLive"
-    },
-    {
-      "id": "305aa2ae86",
-      "title": "Bambu Lab H3C First Look: The Future of 3D Printing?",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZl9uMGp5VnZsZmFQRTBCN1N0M3JFU3BjVXJUa3lubHVsczVFSThkSGxOM1dGMkgtanRQSTBzMnBUTzNPRkdBX282Y2xCOWdtUnJYdmpFMTRvMk55aHhTM2RKNGpXN3hWQ0Y1aFNGVVVqVmI4Vy14azdlUlFsY0JCcDZuSE0?oc=5",
-      "media": "Yahoo",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "hands_on_review",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-16T16:00:00+00:00",
-      "summary": "Bambu Lab H3C First Look: The Future of 3D Printing? &nbsp;&nbsp; Yahoo"
-    },
-    {
-      "id": "e0d8e48a7a",
-      "title": "Legacy Effects: Hollywood studio increasingly relies on Bambu Lab 3D printers for special effects",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkJUNGxzRHItYjJqeWZreTZnUnRxTlFFSFRaWkhjSndhVFozTTk1cURTbHRteUZ5Smx0QWUtRktRV1VJTXFEUEhtRW5VQUtHVFg0MUdGYnVZcFU2eEtoZkVzZlhLYlR0a0xBZ3FvNlN4SENsdTktY1EzWk1xTTBfZURHV0tvTW8?oc=5",
-      "media": "3Druck.com",
+      "id": "6b43d42c4d",
+      "title": "Your 3D Printer May Be Able To Print Curved Layers With This Free App",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5acThpMmkwT0c0UUhpU1FKTEtCa0Iyck1pSXZNbERRZzJIN3A5aWxzZ0l0SzRzc1I5b01NaUwySkVwOE5NUHVZbG5QWXRnajhSOU9tdmpYdkFybmU2eTJsR1VieGdybnpuUzZNSV9BRWpKNWljendV?oc=5",
+      "media": "BGR",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -63,14 +33,14 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-16T08:18:16+00:00",
-      "summary": "Legacy Effects: Hollywood studio increasingly relies on Bambu Lab 3D printers for special effects &nbsp;&nbsp; 3Druck.com"
+      "published": "2026-12-17T11:17:00+00:00",
+      "summary": "Your 3D Printer May Be Able To Print Curved Layers With This Free App &nbsp;&nbsp; BGR"
     },
     {
-      "id": "093d499537",
-      "title": "DoodleRun: Generator in Bambu Lab’s MakerLab turns a drawing into a marble run for 3D printing",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZzlEQmUzOHJJTlk1bmZBc3pSTHdVN2YzbkRHOXlZR0hObmNoLWQ2QVViVnN2VHpiam92eVBCMEhsWTlZWlQwVVZBNS0tVXZPUDhzM09wUjFkc2Y3cllTYm9ZV0k1YmtEOFhoaWFBVE9NZjBKRnZhN3h0NVp3bHNLQUlSQ29yZXRfZlpJNy14NDJxRlY3SXR3NHVhWDFQTG9KS0RfUExSTUVxRXAxUHVtMDF0ZlhfNE1PY0RUVXBJc3FPV084eV9IcUphVHM5Zw?oc=5",
-      "media": "3Druck.com",
+      "id": "b45d099adf",
+      "title": "You Can Turn Your Photos Into 3D Print Models Automatically - Here's How",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByOWpKV2Q1VXlId1pZb05KaTMtbUs0dXE1aFJCUWJXQkQ0QnY2eGFXdEVhc2F0NVA2Z1hZR1pMcGtTa0hKaF9JUThZRllQZUZJVHVfa2UtcXBaaUp6ODNCcTI0bWszVkszREE1cnlyMFhWeVNMZEo4?oc=5",
+      "media": "BGR",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -78,14 +48,29 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-16T07:03:02+00:00",
-      "summary": "DoodleRun: Generator in Bambu Lab’s MakerLab turns a drawing into a marble run for 3D printing &nbsp;&nbsp; 3Druck.com"
+      "published": "2026-12-16T20:17:00+00:00",
+      "summary": "You Can Turn Your Photos Into 3D Print Models Automatically - Here's How &nbsp;&nbsp; BGR"
     },
     {
-      "id": "3c38362384",
-      "title": "Cricut management to present at Barclays and Goldman Sachs investor conferences",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcTJtZGgtX25OREhMMmhud0tLUG4zd3RZQUFqaDg5TERyV05BQ0VGS3BOOFFlSXRncW04T3JudFlfVGRneGRLT0cxRTZxTGZjSElhUk8yY19yT3F3Qkh2bkx3dTlQTnFnRC03UWJqN21UbWJySG5zNkJKc212VTM2Si16aGdVd2liYXJTd2RHQXBUcm9lMEF3RlJMUjRRT29YR1ZrQ0dfc2padGZ2Wlp2WFlkNjRYUHF3VldzWDRlLVVsZUJP?oc=5",
-      "media": "scanx.trade",
+      "id": "e861138b61",
+      "title": "These sleek crafting tools make an ‘unrepeatable’ gift for anyone who loves getting creative this Christmas",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzU4YmlvdGtLblBBdTlqc0lvU2ZwNzVNdUNBcFFQLWZ2eXg0QnU2dTIybnYwUVEtekY3TW55X3ZqV0ZWcEE3Y25SZ0dPd0N3MzY5ZWdpUkhUNDctUFBPUzhaVEpCY0JhNjRKR1locmFWTnhTUG9BUHlnTjg5MnN4T01ZTTZINkxXS1VsSk5vRFlCa3J3RWlxdGg2SGIzNGRW?oc=5",
+      "media": "Good Housekeeping",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "xTool"
+      ],
+      "published": "2026-12-17T12:33:15+00:00",
+      "summary": "These sleek crafting tools make an ‘unrepeatable’ gift for anyone who loves getting creative this Christmas &nbsp;&nbsp; Good Housekeeping"
+    },
+    {
+      "id": "53d5bb0f92",
+      "title": "Designers should stop being snobby about Cricut, and start having fun!",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTThTdW5OMFg1a3FueFhiVVJHR3lQdExJSzBPVVVKN19pV0FaS2NvOU9LZE1velAzMGJjZkctQ1JZSWMxampkS0NmNEN2b2h0VlBxRGtVQlR3Wkd0dW84T0VyZ2Y0NkVlXzY3TGdYY0tOODRRRW0wWks2Ykkyek5ZRC1YTk95cGh5bzVaalVGV1VCaDU0akttNVdzblFNTWd1eWNwVA?oc=5",
+      "media": "Creative Bloq",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -93,8 +78,8 @@
       "brands": [
         "Cricut"
       ],
-      "published": "2026-12-16T15:24:15+00:00",
-      "summary": "Cricut management to present at Barclays and Goldman Sachs investor conferences &nbsp;&nbsp; scanx.trade"
+      "published": "2026-12-17T18:41:52+00:00",
+      "summary": "Designers should stop being snobby about Cricut, and start having fun! &nbsp;&nbsp; Creative Bloq"
     }
   ]
 }

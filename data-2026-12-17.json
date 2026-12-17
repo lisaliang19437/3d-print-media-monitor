@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17 20:05 UTC",
+  "stats": {
+    "total": 4,
+    "total_reach_display": "900K",
+    "brands_hit": 3,
+    "brands_total": 10,
+    "media_count": 3
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 2,
+    "xTool": 1,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 0,
+    "Cricut": 1
+  },
+  "articles": [
+    {
+      "id": "6b43d42c4d",
+      "title": "Your 3D Printer May Be Able To Print Curved Layers With This Free App",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5acThpMmkwT0c0UUhpU1FKTEtCa0Iyck1pSXZNbERRZzJIN3A5aWxzZ0l0SzRzc1I5b01NaUwySkVwOE5NUHVZbG5QWXRnajhSOU9tdmpYdkFybmU2eTJsR1VieGdybnpuUzZNSV9BRWpKNWljendV?oc=5",
+      "media": "BGR",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-17T11:17:00+00:00",
+      "summary": "Your 3D Printer May Be Able To Print Curved Layers With This Free App &nbsp;&nbsp; BGR"
+    },
+    {
+      "id": "b45d099adf",
+      "title": "You Can Turn Your Photos Into 3D Print Models Automatically - Here's How",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByOWpKV2Q1VXlId1pZb05KaTMtbUs0dXE1aFJCUWJXQkQ0QnY2eGFXdEVhc2F0NVA2Z1hZR1pMcGtTa0hKaF9JUThZRllQZUZJVHVfa2UtcXBaaUp6ODNCcTI0bWszVkszREE1cnlyMFhWeVNMZEo4?oc=5",
+      "media": "BGR",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-16T20:17:00+00:00",
+      "summary": "You Can Turn Your Photos Into 3D Print Models Automatically - Here's How &nbsp;&nbsp; BGR"
+    },
+    {
+      "id": "e861138b61",
+      "title": "These sleek crafting tools make an ‘unrepeatable’ gift for anyone who loves getting creative this Christmas",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzU4YmlvdGtLblBBdTlqc0lvU2ZwNzVNdUNBcFFQLWZ2eXg0QnU2dTIybnYwUVEtekY3TW55X3ZqV0ZWcEE3Y25SZ0dPd0N3MzY5ZWdpUkhUNDctUFBPUzhaVEpCY0JhNjRKR1locmFWTnhTUG9BUHlnTjg5MnN4T01ZTTZINkxXS1VsSk5vRFlCa3J3RWlxdGg2SGIzNGRW?oc=5",
+      "media": "Good Housekeeping",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "xTool"
+      ],
+      "published": "2026-12-17T12:33:15+00:00",
+      "summary": "These sleek crafting tools make an ‘unrepeatable’ gift for anyone who loves getting creative this Christmas &nbsp;&nbsp; Good Housekeeping"
+    },
+    {
+      "id": "53d5bb0f92",
+      "title": "Designers should stop being snobby about Cricut, and start having fun!",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTThTdW5OMFg1a3FueFhiVVJHR3lQdExJSzBPVVVKN19pV0FaS2NvOU9LZE1velAzMGJjZkctQ1JZSWMxampkS0NmNEN2b2h0VlBxRGtVQlR3Wkd0dW84T0VyZ2Y0NkVlXzY3TGdYY0tOODRRRW0wWks2Ykkyek5ZRC1YTk95cGh5bzVaalVGV1VCaDU0akttNVdzblFNTWd1eWNwVA?oc=5",
+      "media": "Creative Bloq",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-17T18:41:52+00:00",
+      "summary": "Designers should stop being snobby about Cricut, and start having fun! &nbsp;&nbsp; Creative Bloq"
+    }
+  ]
+}
