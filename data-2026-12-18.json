@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18 20:11 UTC",
+  "stats": {
+    "total": 2,
+    "total_reach_display": "600K",
+    "brands_hit": 2,
+    "brands_total": 10,
+    "media_count": 2
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 1,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 0,
+    "Cricut": 1
+  },
+  "articles": [
+    {
+      "id": "6e664b20d9",
+      "title": "Pentagon ban on 3D printers tied to China takes effect",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMVpSVmdXdjNPM0QycU4wXzB0TXdfekkwN1FuUm9tVFh4ZWp3YWxSdHFCbzctMjhZR1hLbW14enNaNUdjcy1rdWdlYnN5dGlfQkxsSDlXM2xnRnpTUWdCSGtuakRjQ1VXRU82S053VTVTWDVGbm9UM3RGTERwUGl0S0pPZ0xnaVBDUzNkbtIBkgFBVV95cUxONHdMcXluYzlfOWFNOXJQYzFTSWY0VHZxb203S0FaVVYyUDk4dGhUd3U4U0J1eXh2V1NsYTE0ZzQ0aDJleTFuTUxfeGVUQzN5WG5JT290R1oxVU5VTkZkRnhtUGF5U3huc0oycUpvamF5YnA1eXpnajFQZko1X0JhMmREYy1wbW1yQjdPWG95R1lmQQ?oc=5",
+      "media": "VoxelMatters",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-18T13:26:59+00:00",
+      "summary": "Pentagon ban on 3D printers tied to China takes effect &nbsp;&nbsp; VoxelMatters"
+    },
+    {
+      "id": "3c38362384",
+      "title": "Cricut management to present at Barclays and Goldman Sachs investor conferences",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcTJtZGgtX25OREhMMmhud0tLUG4zd3RZQUFqaDg5TERyV05BQ0VGS3BOOFFlSXRncW04T3JudFlfVGRneGRLT0cxRTZxTGZjSElhUk8yY19yT3F3Qkh2bkx3dTlQTnFnRC03UWJqN21UbWJySG5zNkJKc212VTM2Si16aGdVd2liYXJTd2RHQXBUcm9lMEF3RlJMUjRRT29YR1ZrQ0dfc2padGZ2Wlp2WFlkNjRYUHF3VldzWDRlLVVsZUJP?oc=5",
+      "media": "scanx.trade",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-18T01:36:55+00:00",
+      "summary": "Cricut management to present at Barclays and Goldman Sachs investor conferences &nbsp;&nbsp; scanx.trade"
+    }
+  ]
+}
