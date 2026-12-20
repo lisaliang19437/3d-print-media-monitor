@@ -1,115 +1,115 @@
 {
-  "date": "2026-12-19",
-  "updated_at": "2026-12-19 19:23 UTC",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20 19:40 UTC",
   "stats": {
     "total": 6,
-    "total_reach_display": "3.3M",
-    "brands_hit": 4,
+    "total_reach_display": "12.9M",
+    "brands_hit": 2,
     "brands_total": 10,
-    "media_count": 6
+    "media_count": 4
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 3,
-    "xTool": 1,
+    "Bambu Lab": 5,
+    "xTool": 0,
     "Procolored": 0,
     "Anycubic": 0,
     "Formlabs": 0,
     "Longer": 0,
-    "Elegoo": 1,
-    "Creality": 0,
-    "Cricut": 1
+    "Elegoo": 0,
+    "Creality": 1,
+    "Cricut": 0
   },
   "articles": [
     {
-      "id": "d881558605",
-      "title": "This Open Source Failure Detector for the Bambu Lab P1S Can Skip AI and Check the G-Code Instead",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRDNySlNPcVNMallvY0dfMnNycnhiN3FGNnk5RHlwcF9CN0hLWVFZVUw3cllhQWdMZkFuZ29wSmNuLTdRaUMyWGMwUUtPUHVGR05xNl9iTW5Gc3E5cEhFaG1GYVlwUkhfQ3pMcThCMlVQNEE2MndtNERON0xKMU5welFSSTVDZXYzTFR4NXpoSVV3RjNac1FLem1DYV9XR21tRVIwYWxKRkZ4V1NNalJaekJJeE10VnpaNUE?oc=5",
-      "media": "All3DP",
-      "uvpm": 1800000,
-      "uvpm_display": "1.8M",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-18T21:35:05+00:00",
-      "summary": "This Open Source Failure Detector for the Bambu Lab P1S Can Skip AI and Check the G-Code Instead &nbsp;&nbsp; All3DP"
-    },
-    {
-      "id": "21e24ae51f",
-      "title": "Bambu Lab A2L 3D printer review: Bigger prints, bigger possibilities",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ0hsLUJYZjZkX2gwaktOOEJuMmpqYi1ZUktKM0dybFQzcndLSVNYUEdLTEdISDVIOWlPVUtKb25xTHJqQmRQRFI3MVctSE0ycWVvMHZXR3Nmc19Fcjg3SVlLOE5xNGZsYms5Z1phUkI0YVVyYnJxNDl5czFCUHZ1ZFJQLUdJcUxqS3JCNkJvT1RtZmVzUmNUd0J2VmFuc2RkU1VLZnAwUkk2QXJIYkhZaHZXWFl1X1lnMGtnT1V0eDhEdWJBbDRvNlhwbnhZa2lJWTlWM0FLdUpUX0dzRE9PQdIB5gFBVV95cUxPNVhHMlZCd2hwUWRXLU10eVNfOS1Rb25PYVA5X1NnN2pjNjRjY2VUV0h6UUI5SEFrM3FEVl9zeVpoUHBnX2xaUHN6V2tkZzBwaWl5Zk1EMERMQzdhSzNObHV5d0YyanFJVXNpZTk5OTdtY1V6RHBHalpxdFhWWER5Yk43clRHaVlQd2RDcWlqR2c5Mlo4ZVFpWUlETmNyaVdBZXBTdmlGVndDWjZ3U0NoMmlxQkMyQklEbFdsZV9rbm1KWGFDQWZFa3dtN29rZk82UWlxSnZsTGtnMHlJZXA0dHhjLWg2dw?oc=5",
-      "media": "The Times of India",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
+      "id": "a6f9637ba5",
+      "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZFFIcW9VcmxFYVpnV3drM3J3Tm5DZHIzQWlLbGZvY1lqZmdQUDBpN19yWVM1azY4SGxZN0JHZ05qRXl3Y2FkaVIxTmpyR3VLU1NJSG1R?oc=5",
+      "media": "PCMag",
+      "uvpm": 12000000,
+      "uvpm_display": "12.0M",
+      "tier": 1,
       "category": "hands_on_review",
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-19T09:30:00+00:00",
-      "summary": "Bambu Lab A2L 3D printer review: Bigger prints, bigger possibilities &nbsp;&nbsp; The Times of India"
+      "published": "2026-12-19T21:00:39+00:00",
+      "summary": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers &nbsp;&nbsp; PCMag"
     },
     {
-      "id": "a35dd95f8c",
-      "title": "Pentagon Halts Chinese-Linked 3D Printer Purchases, but Not at Los Alamos",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV2NCRG1VVDl4YXVqMFV5Ujd1ZTVpSnRvblVpdnozUmhfYlgxaTJsZHFWWnFrRE1ab2xCOE84dUU3MW4xRVZEMDlUUWhmQjBKd2VGeUJWeExZX3M5R1NIVWUwWDljRWg3clpIYzluN0R2M3ctb3dFb0NaRDdCX1JYR0ZwWFBBQkRzVk9MeWtjUk1iQlJJcTBkNW9B?oc=5",
-      "media": "The SOFX Report",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-19T03:14:11+00:00",
-      "summary": "Pentagon Halts Chinese-Linked 3D Printer Purchases, but Not at Los Alamos &nbsp;&nbsp; The SOFX Report"
-    },
-    {
-      "id": "8b2b4454eb",
-      "title": "xTool M2 Review — Is the Color Print & Cut Bundle Worth It?",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlRHJoSDdPQ0N4U19WRUhmejBadVVMOWoyY2FTc0Z5dHp0MzMwTGFTUWhIWjVGbEZNelUwQ0pVTTFENmdRR1hYTEVteldRdUk?oc=5",
-      "media": "Kingy AI",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "hands_on_review",
-      "brands": [
-        "xTool"
-      ],
-      "published": "2026-12-19T00:40:17+00:00",
-      "summary": "xTool M2 Review — Is the Color Print & Cut Bundle Worth It? &nbsp;&nbsp; Kingy AI"
-    },
-    {
-      "id": "de4a43dc6f",
-      "title": "Save up to 39% on a new Elegoo 3D printer before the holidays, starting from $159 — score Christmas sale discounts on top resin and FDM models, with extra savings on bundles and consumables",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNVFpMTzY5UEk2Z3RVRlAwWm11ZXZKV0hRYXM5WGlkWkI5bFBrd2NVMFNhREZtcThVanQzNkllc2FteDVkVWJPejZ0bUxQcDN3VjN4TUFtdkVfOEw4bmN2TTJLMTRaNU1kUHdwQWhzc0cxYVBSVEE0V0NCQnJwdXgydnBXUkFFUWxDNmxudWlJdWszM3dORzJNRVl1N19ETE82R1NVTS1TNUlnRUFYM0hzYmNaMFhSV3NpNG1uaDA1dmcyLW1yaEEzaVdDZnhZTENPcUM0bzlQNU9QeUhlMjg5MGg1amhGOVh2MEg1aXFhd2R1VGh3cXRjX0Z0YkU4ckRnUFpnbUh1RzN1R05YS1ZGTXdDZVlzSE1ydkJMVDJ4U1gtam51UmFJLUZWVndkYjVXMWVwXzhtcWU3N09hQ2lyQlJLV29ya2FmOEY3akE0LXk4RktQWFE?oc=5",
+      "id": "489d614fe5",
+      "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints — 3D-print-monitor uses simulated G-code and computer vision to match real-world geometry",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQZDZJUURPcUx3UlNEOHJTdDQwYV9qVW9ORFFZb1J1U21WUEZIcUU4ZWYzWC01Y2xIQnFmUFFZMFRyVmpkUjZZaTFSY0pWV29Jbi1vZVUtMzk5SjR3SzlkcU5rc29hSjAwWkhZcUpmYVJvU2ozLXNoWFR4UEI2VWZUMnYzQ2d5OEV2c25td21GLUhFZHNrblpIT0ZxUm9KSVBnYTdQYjFuMkoxU3dYbTlyTThGZTdiZE52RTNOLVA5OFU0R1dLWHZieXc1MzhkVF9WSXZaZTBQSWNzdUY1VjBLTlczUjAyQThrT21NYkxuNktuMmZ6UDFCeWNLQ2NybkZIUW9IQ1ZadGI3TnNxM3cxSzNwZXJUN0dwOWMtdnVrNDYyQlFpdC1rbmRlX2lFWGRyZ0dvSVFSRQ?oc=5",
       "media": "Tom's Hardware",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "Elegoo"
+        "Bambu Lab"
       ],
-      "published": "2026-12-19T14:00:00+00:00",
-      "summary": "Save up to 39% on a new Elegoo 3D printer before the holidays, starting from $159 — score Christmas sale discounts on top resin and FDM models, with extra savings on bundles and consumables &nbsp;&nbsp; Tom's Hardware"
+      "published": "2026-12-20T14:50:00+00:00",
+      "summary": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints — 3D-print-monitor uses simulated G-code and computer vision to match real-world geometry &nbsp;&nbsp; Tom's Hardware"
     },
     {
-      "id": "34142cf476",
-      "title": "Designers Dismiss Cricut, but Guacamole Airplane Uses One to Speed Prototypes",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nLVo2MlJxVWNDYmxNUjlEMzg5THN5elRGQ3lrcGNOc2lGNVpsZVJQYzcxNEZha1RmRVp6R0pTSVV0SzNSRW9tdW5xSGc0cmotd0duQlRyTlZYVVNUNWFEdXFkYW9Yc0hMdzllZHlR?oc=5",
-      "media": "freeyork",
+      "id": "e3535f434a",
+      "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcjJSZ2NOUmt1c1E5Z2MzVGF1cmNiTWpSSXlnX3Q5MTk0MHUycVV5c1FDOTlzTDZESWRyM1ZnWHA2S2lfVkFuZmJwZjdwZEZ6S0RvVk1JS0h2WWtBR01uZXZzdS1NZzFTdEVCTGJ5RkYxRmYtbV9PbWs0Mnd5ZG5lSGNVZWJsYVM0R3hWTWhZWDhPVnl1am9qMS1IOHY3V2FEZFJPemNiQTV4YU4yMUFRcGl3?oc=5",
+      "media": "PCMag Middle East",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-19T21:00:00+00:00",
+      "summary": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers &nbsp;&nbsp; PCMag Middle East"
+    },
+    {
+      "id": "da31d2e62b",
+      "title": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQzlaVnFXZXd6TVhGdEVRaFZIYS13SUFjT2NFdk9GYXpGcHJ0V3lYdVo3WkxqMml6akNCUERIOFcwanBDbnFxZ2tCQWRic1JYOElGWXlIU1ctcVZ5TlhnT1FMTzhja3JBdnlYc2pSQUluZUkwYkluM25wM2xOaFJ6RVBKSm9WdEdCV0tJRjRjTzVUQ2JpWENzdlkzSFdqWXZSMVJ4MzE4Uk8zaFNMNmc2MVdFSnEyX29pcVRMZ3hZYTRuN2I0c0R6N2RlOEpyQ3FoM1NZ?oc=5",
+      "media": "Tom's Hardware",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-20T19:00:00+00:00",
+      "summary": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000 &nbsp;&nbsp; Tom's Hardware"
+    },
+    {
+      "id": "22392dde75",
+      "title": "Bambu Lab P3C Review: The Ultimate Christmas Gift For The Maker In Your Life",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXNWYzd2TmxsOW9FWEdjaG5GUTYtb25HWWRBeWR1QmRtR3FFc1dfbElzdzlTZFBpUEdhcmJlY2ZpdmxyLVEyRUowOGI3OVJxdXpoSUhQaXRyb1FYR1R6MW5Sc05laUlZcGVCT1dxQ05ET3pUY0Ftc0x2WllDU09sa0ItWkJIdEtRdUZBaXgxUXlMdTRNR3c5eEJaNU9IZw?oc=5",
+      "media": "NYLON SINGAPORE",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-20T04:11:16+00:00",
+      "summary": "Bambu Lab P3C Review: The Ultimate Christmas Gift For The Maker In Your Life &nbsp;&nbsp; NYLON SINGAPORE"
+    },
+    {
+      "id": "84c20ed67f",
+      "title": "Redditor says a stranger keeps hijacking their 3D printer — Creality K2 Combo factory reset fails to stop rogue Christmas prints, blocking Alibaba Cloud buys eight quiet hours",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQT19hVkp4OHdhTEE1WVJ5TUpUcmpIc1BjYTZuZkFnTjBWQnN0TGRXVmQtLUwzUmRDeThmUUlCbVNfaW04SHBHNTJwRFVNTXh6UTAwR1cycWtRN3NPLVlhajBBRWR4U2RlZWJKQ1NGUGUxYkQwQ1J0Qk9Xd0Vja21aZmtGY0x5WVZiX05vS3ZaR3pSWm16bUlwUXp4QV81c09ITGVkaUQ4U2JVSzNjMFJYRmxzbTllX01PZEt3OVFqd1ZJNzR2aHB5a29FaHlMajBlOGdnWHdHMTg3SW42NFVfcTFRb3dvemM3cTdjWTExTTZ0Qk9SVHJ0VHRZejRYX1RnSWlyc2o0YnJxNE9EWXhrY2c3TVB2SVV4b0UzNnJqSTRFWkdMZFAyX2ZEcFZfblBiLUc5SEcxQTc?oc=5",
+      "media": "Tom's Hardware",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "Cricut"
+        "Creality"
       ],
-      "published": "2026-12-19T14:59:49+00:00",
-      "summary": "Designers Dismiss Cricut, but Guacamole Airplane Uses One to Speed Prototypes &nbsp;&nbsp; freeyork"
+      "published": "2026-12-20T15:05:50+00:00",
+      "summary": "Redditor says a stranger keeps hijacking their 3D printer — Creality K2 Combo factory reset fails to stop rogue Christmas prints, blocking Alibaba Cloud buys eight quiet hours &nbsp;&nbsp; Tom's Hardware"
     }
   ]
 }

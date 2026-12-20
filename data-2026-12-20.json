@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20 19:40 UTC",
+  "stats": {
+    "total": 6,
+    "total_reach_display": "12.9M",
+    "brands_hit": 2,
+    "brands_total": 10,
+    "media_count": 4
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 5,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 1,
+    "Cricut": 0
+  },
+  "articles": [
+    {
+      "id": "a6f9637ba5",
+      "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZFFIcW9VcmxFYVpnV3drM3J3Tm5DZHIzQWlLbGZvY1lqZmdQUDBpN19yWVM1azY4SGxZN0JHZ05qRXl3Y2FkaVIxTmpyR3VLU1NJSG1R?oc=5",
+      "media": "PCMag",
+      "uvpm": 12000000,
+      "uvpm_display": "12.0M",
+      "tier": 1,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-19T21:00:39+00:00",
+      "summary": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers &nbsp;&nbsp; PCMag"
+    },
+    {
+      "id": "489d614fe5",
+      "title": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints — 3D-print-monitor uses simulated G-code and computer vision to match real-world geometry",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQZDZJUURPcUx3UlNEOHJTdDQwYV9qVW9ORFFZb1J1U21WUEZIcUU4ZWYzWC01Y2xIQnFmUFFZMFRyVmpkUjZZaTFSY0pWV29Jbi1vZVUtMzk5SjR3SzlkcU5rc29hSjAwWkhZcUpmYVJvU2ozLXNoWFR4UEI2VWZUMnYzQ2d5OEV2c25td21GLUhFZHNrblpIT0ZxUm9KSVBnYTdQYjFuMkoxU3dYbTlyTThGZTdiZE52RTNOLVA5OFU0R1dLWHZieXc1MzhkVF9WSXZaZTBQSWNzdUY1VjBLTlczUjAyQThrT21NYkxuNktuMmZ6UDFCeWNLQ2NybkZIUW9IQ1ZadGI3TnNxM3cxSzNwZXJUN0dwOWMtdnVrNDYyQlFpdC1rbmRlX2lFWGRyZ0dvSVFSRQ?oc=5",
+      "media": "Tom's Hardware",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-20T14:50:00+00:00",
+      "summary": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints — 3D-print-monitor uses simulated G-code and computer vision to match real-world geometry &nbsp;&nbsp; Tom's Hardware"
+    },
+    {
+      "id": "e3535f434a",
+      "title": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcjJSZ2NOUmt1c1E5Z2MzVGF1cmNiTWpSSXlnX3Q5MTk0MHUycVV5c1FDOTlzTDZESWRyM1ZnWHA2S2lfVkFuZmJwZjdwZEZ6S0RvVk1JS0h2WWtBR01uZXZzdS1NZzFTdEVCTGJ5RkYxRmYtbV9PbWs0Mnd5ZG5lSGNVZWJsYVM0R3hWTWhZWDhPVnl1am9qMS1IOHY3V2FEZFJPemNiQTV4YU4yMUFRcGl3?oc=5",
+      "media": "PCMag Middle East",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-19T21:00:00+00:00",
+      "summary": "Bambu Lab H3C Review: Raising the Bar for High-End Filament 3D Printers &nbsp;&nbsp; PCMag Middle East"
+    },
+    {
+      "id": "da31d2e62b",
+      "title": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQzlaVnFXZXd6TVhGdEVRaFZIYS13SUFjT2NFdk9GYXpGcHJ0V3lYdVo3WkxqMml6akNCUERIOFcwanBDbnFxZ2tCQWRic1JYOElGWXlIU1ctcVZ5TlhnT1FMTzhja3JBdnlYc2pSQUluZUkwYkluM25wM2xOaFJ6RVBKSm9WdEdCV0tJRjRjTzVUQ2JpWENzdlkzSFdqWXZSMVJ4MzE4Uk8zaFNMNmc2MVdFSnEyX29pcVRMZ3hZYTRuN2I0c0R6N2RlOEpyQ3FoM1NZ?oc=5",
+      "media": "Tom's Hardware",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-20T19:00:00+00:00",
+      "summary": "Axiloop MC8 hands-on — $1,499 eight-tool Klipper 3D printer undercuts Bambu Lab's H3C by $1,000 &nbsp;&nbsp; Tom's Hardware"
+    },
+    {
+      "id": "22392dde75",
+      "title": "Bambu Lab P3C Review: The Ultimate Christmas Gift For The Maker In Your Life",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXNWYzd2TmxsOW9FWEdjaG5GUTYtb25HWWRBeWR1QmRtR3FFc1dfbElzdzlTZFBpUEdhcmJlY2ZpdmxyLVEyRUowOGI3OVJxdXpoSUhQaXRyb1FYR1R6MW5Sc05laUlZcGVCT1dxQ05ET3pUY0Ftc0x2WllDU09sa0ItWkJIdEtRdUZBaXgxUXlMdTRNR3c5eEJaNU9IZw?oc=5",
+      "media": "NYLON SINGAPORE",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-20T04:11:16+00:00",
+      "summary": "Bambu Lab P3C Review: The Ultimate Christmas Gift For The Maker In Your Life &nbsp;&nbsp; NYLON SINGAPORE"
+    },
+    {
+      "id": "84c20ed67f",
+      "title": "Redditor says a stranger keeps hijacking their 3D printer — Creality K2 Combo factory reset fails to stop rogue Christmas prints, blocking Alibaba Cloud buys eight quiet hours",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQT19hVkp4OHdhTEE1WVJ5TUpUcmpIc1BjYTZuZkFnTjBWQnN0TGRXVmQtLUwzUmRDeThmUUlCbVNfaW04SHBHNTJwRFVNTXh6UTAwR1cycWtRN3NPLVlhajBBRWR4U2RlZWJKQ1NGUGUxYkQwQ1J0Qk9Xd0Vja21aZmtGY0x5WVZiX05vS3ZaR3pSWm16bUlwUXp4QV81c09ITGVkaUQ4U2JVSzNjMFJYRmxzbTllX01PZEt3OVFqd1ZJNzR2aHB5a29FaHlMajBlOGdnWHdHMTg3SW42NFVfcTFRb3dvemM3cTdjWTExTTZ0Qk9SVHJ0VHRZejRYX1RnSWlyc2o0YnJxNE9EWXhrY2c3TVB2SVV4b0UzNnJqSTRFWkdMZFAyX2ZEcFZfblBiLUc5SEcxQTc?oc=5",
+      "media": "Tom's Hardware",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Creality"
+      ],
+      "published": "2026-12-20T15:05:50+00:00",
+      "summary": "Redditor says a stranger keeps hijacking their 3D printer — Creality K2 Combo factory reset fails to stop rogue Christmas prints, blocking Alibaba Cloud buys eight quiet hours &nbsp;&nbsp; Tom's Hardware"
+    }
+  ]
+}
