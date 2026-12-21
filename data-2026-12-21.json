@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21 22:46 UTC",
+  "stats": {
+    "total": 5,
+    "total_reach_display": "2.0M",
+    "brands_hit": 1,
+    "brands_total": 10,
+    "media_count": 5
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 5,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 0,
+    "Cricut": 0
+  },
+  "articles": [
+    {
+      "id": "126fce220a",
+      "title": "The Maker’s Toolbox: Bambu Lab P3C 3D Printer Review",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhYMVI4WXNVdDNpUnFzWk5iRVRJeF9VQmc1em5mMnc5Vjk3MDhnYkxVNHZfV2Z6SlNrMWtFX2VSWHBGc1laNndFeU5ROXRfeEVtTEFtMzRFOWRBb2cyb2dfMWtkTHZhR1FHS3lLVG82MUU2R2EtMFNxNWdoUlVfNWx4ZHp3V3RUa2VISUNNTURQWF80TWdSNg?oc=5",
+      "media": "Hackster.io",
+      "uvpm": 800000,
+      "uvpm_display": "800K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-21T13:52:02+00:00",
+      "summary": "The Maker’s Toolbox: Bambu Lab P3C 3D Printer Review &nbsp;&nbsp; Hackster.io"
+    },
+    {
+      "id": "f643fa79fd",
+      "title": "AM's Defining Moments #21: Bambu Lab changes the game",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnFCR1N0c2s5OFBBZ05HSGkzZTBBbER2QmdCbHRmSWxxUDRiVFNQOUdQN25aNEYyMmZ0VVhVal91eFRySG5FelE1b0xXa3ZCa0lneWM1MkM1ZXJsYXBDemVLVDFqUjBEd0YzMkgxTzltMUF4TzJxYzNDWkQtNW1pOXhQTXd0Zw?oc=5",
+      "media": "TCT Magazine",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-21T13:03:51+00:00",
+      "summary": "AM's Defining Moments #21: Bambu Lab changes the game &nbsp;&nbsp; TCT Magazine"
+    },
+    {
+      "id": "3bb6df34f5",
+      "title": "The cheap 3D printer upgrade I should have made on day one",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaHBMUnhxbGJpVkZXS3kwVk82TmtoaHd6OTRmcG96R3NacTYxb0QyVXFmSGtlazhvbGs2a0Qzc2dMNW9reUNjUTdqbHR2Sm1yZU5QaENjU2YzN0xETW9NUlVuVGpXUkJzLXVRaEtIbHZLUzRTVUx2N3RMZzF4S1FJOENGdWtUV2NpbGtJNUVB?oc=5",
+      "media": "MakeUseOf",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "product_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-21T13:30:16+00:00",
+      "summary": "The cheap 3D printer upgrade I should have made on day one &nbsp;&nbsp; MakeUseOf"
+    },
+    {
+      "id": "422717e820",
+      "title": "Bambu Lab opens first authorized premium store in the Philippines",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV293MjVRRXdITFBDek5meXlmbnpNbWk0SGtmeVZQRC1GMXA0YzN2aUE2V0RuRm1VTUVfZWVLbjN3UGtkOElSX20tT1M0dHI3Wi1Ueko1OUlPWnJad0NpOWpUTnc0SmZpb1JQZnBMLU85VjVNaDR0d1NxSDY3Vlp3dWdVTkl3dnhFRGVTUlNqc0I1R0xSREZSd0JB?oc=5",
+      "media": "GadgetMatch",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-21T20:37:30+00:00",
+      "summary": "Bambu Lab opens first authorized premium store in the Philippines &nbsp;&nbsp; GadgetMatch"
+    },
+    {
+      "id": "5c23d95bd6",
+      "title": "Bambu Lab opens first Authorized Premium Store in the Philippines at SM North EDSA",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5adWlqRDRmbWhDdlRqcWg3ckF5YkhGVXd3YTdGeWpZUTVEUzhaNmdIU0dzbWhQc2l2ZEcyX3NGc0JOaDZ2M0thREg2UTcxLWtvV1R4UXB4dHF6WVRWZmdTU1pYc09oZ29XMHROWHk5alBkUHd2RGJaa1hzUmZGQQ?oc=5",
+      "media": "Pinoy Metro Geek",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-21T08:44:00+00:00",
+      "summary": "Bambu Lab opens first Authorized Premium Store in the Philippines at SM North EDSA &nbsp;&nbsp; Pinoy Metro Geek"
+    }
+  ]
+}
