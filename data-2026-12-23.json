@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23 20:57 UTC",
+  "stats": {
+    "total": 1,
+    "total_reach_display": "300K",
+    "brands_hit": 1,
+    "brands_total": 10,
+    "media_count": 1
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 1,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 0,
+    "Cricut": 0
+  },
+  "articles": [
+    {
+      "id": "04412b444e",
+      "title": "The Bambu Lab P3C made multicolor 3D printing something I don't think twice about",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbFFuVDJOUk02eVhoTTlvSmd5OXBCX2k4XzVqMUt5a0xnSUVqMFdndjVVWkc5V2Qzal90TEdLNEJNMm5sOElidDRSQ2lPMm9qMDdXUTJVQldmWXp6ZjZVcWg1ZFpZM1BGQzdXUENnWFlzTEJacGlBSDVxdVBqUUdNdHZubFRaRS11SFJIZEdjeTV5SkMwR0lYQ3kwWEVwOUpzWWx4Uk1ObE5sdzQ?oc=5",
+      "media": "How-To Geek",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-23T05:43:14+00:00",
+      "summary": "The Bambu Lab P3C made multicolor 3D printing something I don't think twice about &nbsp;&nbsp; How-To Geek"
+    }
+  ]
+}

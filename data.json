@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-22 21:08 UTC",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23 20:57 UTC",
   "stats": {
-    "total": 8,
-    "total_reach_display": "2.6M",
-    "brands_hit": 2,
+    "total": 1,
+    "total_reach_display": "300K",
+    "brands_hit": 1,
     "brands_total": 10,
-    "media_count": 7
+    "media_count": 1
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 7,
+    "Bambu Lab": 1,
     "xTool": 0,
     "Procolored": 0,
     "Anycubic": 0,
-    "Formlabs": 1,
+    "Formlabs": 0,
     "Longer": 0,
     "Elegoo": 0,
     "Creality": 0,
@@ -22,39 +22,9 @@
   },
   "articles": [
     {
-      "id": "6d8ad81014",
-      "title": "Senator Cotton urges DOE to ban Chinese-made 3D printers as Pentagon AM restrictions take effect",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdGhKNEExQzRaV1FrTXNuU3JTdWFZaDR2RGVPSDFOS3I0WFZGVnk4a3lNdlppeFBEX2h0MkFJY19Td2FPWmRuQmhSbHIzS3BmTHhpN0plRG43dHRKSmdtMk5pUnJtaERUeU1ObzVMdG10bU9hZWdOaWplWUstaDRKNkZoY0habzRkeHNvQ0gyWFlWUFFoWUp5NlU0dVVRNVczaDU3bHpkQS05am8xYzdXOEZtWXJaVWM0T0hlYks3Q1FoaWctTE83bkIzYlRoTy1WejRDRUNkdw?oc=5",
-      "media": "3D Printing Industry",
-      "uvpm": 850000,
-      "uvpm_display": "850K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-22T10:27:44+00:00",
-      "summary": "Senator Cotton urges DOE to ban Chinese-made 3D printers as Pentagon AM restrictions take effect &nbsp;&nbsp; 3D Printing Industry"
-    },
-    {
-      "id": "2db5e22e55",
-      "title": "The Best Desktop resin 3D printers of 2026: 2026 3D Printing Industry Awards shortlist",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMHg2WWhwVEpma2hqUXRTN1pLcXRkSzE4SmxnWC1hdHI0M0hIdHNVZ1IyRjJtY1RWbVJBT3pYS0NMRXRnN0d5UDJKNllra0xFQzR1cjRkbExHSFY2bE81cHpzTl80cVJnTFhZM3dXUkZ6YzRBUFJtMnJsa2MzZWJ3V0tSeC02N0gzRkZ5cnRsNERMRHNKZUY3cHF2YUpaSXJaQ2t4Y21xcEhwd29xclJ4YU5ncUVyZDA1OU1FV0tsR2dHUjNrSnU2eg?oc=5",
-      "media": "3D Printing Industry",
-      "uvpm": 850000,
-      "uvpm_display": "850K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Formlabs"
-      ],
-      "published": "2026-12-22T07:57:44+00:00",
-      "summary": "The Best Desktop resin 3D printers of 2026: 2026 3D Printing Industry Awards shortlist &nbsp;&nbsp; 3D Printing Industry"
-    },
-    {
-      "id": "4e9d0770e2",
-      "title": "I've owned over a dozen 3D printers and I'll never buy a bed-slinger ever again",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMHVsRlpHNnZfOWJ5RDg4SGU3QUVxeHpXRS1vYzRqd3hCVV93ZjhaME53dEJORUFZbWRZX05ZWjBJT3o4U21Lc1hFVmhWVWdnWlF5SEcyV1NpdHNyaE52a2w1SFFac09icDNYNEhILTJSeE45cnBYSWh5VE5fb003ZkZSd0NNVkZqZnlXUEgwQlN0d2NiaW8xeUhRMWdNS1BjQXEtWVpLRQ?oc=5",
+      "id": "04412b444e",
+      "title": "The Bambu Lab P3C made multicolor 3D printing something I don't think twice about",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbFFuVDJOUk02eVhoTTlvSmd5OXBCX2k4XzVqMUt5a0xnSUVqMFdndjVVWkc5V2Qzal90TEdLNEJNMm5sOElidDRSQ2lPMm9qMDdXUTJVQldmWXp6ZjZVcWg1ZFpZM1BGQzdXUENnWFlzTEJacGlBSDVxdVBqUUdNdHZubFRaRS11SFJIZEdjeTV5SkMwR0lYQ3kwWEVwOUpzWWx4Uk1ObE5sdzQ?oc=5",
       "media": "How-To Geek",
       "uvpm": 300000,
       "uvpm_display": "300K",
@@ -63,83 +33,8 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-22T16:00:15+00:00",
-      "summary": "I've owned over a dozen 3D printers and I'll never buy a bed-slinger ever again &nbsp;&nbsp; How-To Geek"
-    },
-    {
-      "id": "7d46db4696",
-      "title": "Dadprinted Turns His Son’s Drawing Into a 3D Printed Tree Monster",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1BkQ0RKQ3V0RDhZbWJGVkZ1VGhoU0Nhb3cwZnRRaFJjYzQ1U2Q4enl5eW9XWHYwVHBXdGtsM3BBMVBqUks2T1A1UHE1WEpEOF9qd001cnhBLVRabmhhbGFKclJGQmhzT2NBZkNlV2I4UEVQcE1adVh5ZGpvSXZUa0paWlNQUzZ1QWFCcUtnU3h1XzVXdGJnbQ?oc=5",
-      "media": "https://3dprinting.com/",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-22T14:59:52+00:00",
-      "summary": "Dadprinted Turns His Son’s Drawing Into a 3D Printed Tree Monster &nbsp;&nbsp; https://3dprinting.com/"
-    },
-    {
-      "id": "f84e789acb",
-      "title": "Premium 3D printer store opens in Quezon City",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdm41OTd6eFpUSGtyOGdvbURvM25KZzdpQ19lb2g0dzZTanRzMmVRNzZIaFpPTVVKaEFKbnRkdjNjTEdXUFdheDBtb1BUcUdqZWtZTDZpYTFFbUxFaERPUGJFTkRKLUtlNENqc05LYjJ5cHdDTjRyRUduTDEtLVhnUzJhU2tYb2YwZ1cweC1JX3ROandtOGd5VG9lSVNvT1hkZWRLR3BoTQ?oc=5",
-      "media": "GMA Network",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-22T04:52:28+00:00",
-      "summary": "Premium 3D printer store opens in Quezon City &nbsp;&nbsp; GMA Network"
-    },
-    {
-      "id": "9a882ad7ee",
-      "title": "Bambu Lab opens its first authorised store in Singapore at Funan",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkhTWF9GUXpWUk5WMXN5eW1mY3Z0d0p5b2JXTlhXSkVIdVNnZnlyeUI4cHViV2xDSnY1YXlrM0RrcHRrQnZrTXpOc2NIU0NrbkRlTHBrUmVqX1Y5SEFFTEtQaFVoRjRwTTZleDJpRzloSFdlemV6ekx0ejNOSXVWMm9QM2x2aV9PV0tlYWZaTQ?oc=5",
-      "media": "HardwareZone Singapore",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-22T09:59:22+00:00",
-      "summary": "Bambu Lab opens its first authorised store in Singapore at Funan &nbsp;&nbsp; HardwareZone Singapore"
-    },
-    {
-      "id": "2d338e816f",
-      "title": "Bambu Lab expands PH presence with 3D printing store at SM North Edsa",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYU5Jdl9fMFVxRVg1TDJCejFKM3lCQk54R0dmUmo5dFl5MGo4dWttQ0FCc3Bta2tQd2Ewd1NGZlVCeXM1bTBwM2V5VnJXUUtFNFFsazJHY1BwUExsX2pMTmRpWEN1RUNvSmd1bEkwdzlpTUtLTjFJZTdrX0VPQnBJNE9vaUtlb1BjdDNVSFNVa2ZtNXJESGNoOTJXcWRkYmhNVnd0dQ?oc=5",
-      "media": "Newsbytes.PH",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-22T02:18:36+00:00",
-      "summary": "Bambu Lab expands PH presence with 3D printing store at SM North Edsa &nbsp;&nbsp; Newsbytes.PH"
-    },
-    {
-      "id": "d0904a29fe",
-      "title": "Bambu Lab opens first authorized premium store in the Philippines at SM North EDSA",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdVl0eFJzNkdwM3FuMUFiNmR3U0RiSFpUNnRxRGZCTVU1aHM2MDJtYklwQ1hYV2owVG1qcXVoclNvQWhTa2Y0eDE0VkhIRVlvUXVBTmZGVlBIUE0xY0V4V3BtZU1LMjdGMHZETFlOTEtFNVZRazVZTkFoZ011NnN2T2NSekZRdDZXd0hxRExIdzFTMmR0LVlnZWl5bDZnd2lMY3BWVEw4TWx0VWRZS3IwVQ?oc=5",
-      "media": "Manila Bulletin",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-22T05:48:57+00:00",
-      "summary": "Bambu Lab opens first authorized premium store in the Philippines at SM North EDSA &nbsp;&nbsp; Manila Bulletin"
+      "published": "2026-12-23T05:43:14+00:00",
+      "summary": "The Bambu Lab P3C made multicolor 3D printing something I don't think twice about &nbsp;&nbsp; How-To Geek"
     }
   ]
 }
