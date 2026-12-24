@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23 20:57 UTC",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24 20:55 UTC",
   "stats": {
-    "total": 1,
-    "total_reach_display": "300K",
-    "brands_hit": 1,
+    "total": 8,
+    "total_reach_display": "14.1M",
+    "brands_hit": 2,
     "brands_total": 10,
-    "media_count": 1
+    "media_count": 8
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 1,
+    "Bambu Lab": 7,
     "xTool": 0,
     "Procolored": 0,
     "Anycubic": 0,
@@ -18,13 +18,58 @@
     "Longer": 0,
     "Elegoo": 0,
     "Creality": 0,
-    "Cricut": 0
+    "Cricut": 1
   },
   "articles": [
     {
-      "id": "04412b444e",
-      "title": "The Bambu Lab P3C made multicolor 3D printing something I don't think twice about",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbFFuVDJOUk02eVhoTTlvSmd5OXBCX2k4XzVqMUt5a0xnSUVqMFdndjVVWkc5V2Qzal90TEdLNEJNMm5sOElidDRSQ2lPMm9qMDdXUTJVQldmWXp6ZjZVcWg1ZFpZM1BGQzdXUENnWFlzTEJacGlBSDVxdVBqUUdNdHZubFRaRS11SFJIZEdjeTV5SkMwR0lYQ3kwWEVwOUpzWWx4Uk1ObE5sdzQ?oc=5",
+      "id": "1c5c126b33",
+      "title": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YSXg0ZUkwOUVlQUxJQThNTndUdXBwang5bzlzUVBrdTl0d0hQTU1oUm8zOXNxamsyV2t6X3hRQjlKeWVFelpPMG4yZGMyNi1pV3JpQW9B?oc=5",
+      "media": "PCMag",
+      "uvpm": 12000000,
+      "uvpm_display": "12.0M",
+      "tier": 1,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-24T18:00:20+00:00",
+      "summary": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color &nbsp;&nbsp; PCMag"
+    },
+    {
+      "id": "60173840c0",
+      "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers — bars military purchases of popular Chinese brands with no expiration date, no general waiver",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQNWs0MDhQSmwydXZKNWJxQ2xWTlcwamk4SkZoWURmeG02b0YxRDZUX1UyVXZvNEZ2Z19LZVdhNXNkSjI5OU9kUVpmclpKX1dGYm9sMVZsYkpVSzlKZ01oLVFtYkdieXU4RUtNNHNqUUJrQXhqMnNlZ3lQMDl6dXN3S0VjRXJfa1NPd2Nyd0U3RjhFVjROTDBLbFl1QmptLVJ1c3RRTXNWaU5KZE5NU010enBVQ0paR2RWa0lpYndUNWQ5Vnh5NmZtaU9YVEJ1RFlycFlPbU9zZXZvMHk2T01zNUFQaUlLWnBtQkVIbGFkQ192UEdlUDduUmVIazAtQnJ5SjZTekdOcHhGSlltZjZ3UjdPRU9ZanluM0J6VkdYMDRETzY2cWJaUGxWTTNmVm0xN2kxYkVYZw?oc=5",
+      "media": "Tom's Hardware",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-24T15:20:00+00:00",
+      "summary": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers — bars military purchases of popular Chinese brands with no expiration date, no general waiver &nbsp;&nbsp; Tom's Hardware"
+    },
+    {
+      "id": "794dc9a6f9",
+      "title": "Costco’s Multi-Color 3-D Printer Bundle Is the Ultimate Beginner Maker Upgrade",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mSEk1eV9oSk1USTUtYU9xNFB0a1dmYXJpMHdKY2Y1OUJHN0VTX1BMT3k3QTZOb0tpTEFaX0ZoNTEyejE1WU9LUFpWYlBtZ2NxM2ZJb1BQSmMtYWFxTFJUekFWTlFfV00tX2M3VmFvQ2x5Y3FCYXdoa29hdUY?oc=5",
+      "media": "Parade Magazine",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "product_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-24T02:55:00+00:00",
+      "summary": "Costco’s Multi-Color 3-D Printer Bundle Is the Ultimate Beginner Maker Upgrade &nbsp;&nbsp; Parade Magazine"
+    },
+    {
+      "id": "527803a4fa",
+      "title": "I learned the hard way that you can diagnose 3D printer problems by ear",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1RBSERZNGNfdWhpcmxFckxKTF94Z2xoN2sxN2RNVjZJVEN3ci02V1hwZmY2MW9XRTNUaWxQUDRQa3JWT0VCSlNEcW8xNDRWZzBxWVdkUi1RSGxHY2dlZG1HMFI4Z05JdnJGZnczcnBBMU54VDJEWG5YUkM3NTYyamR5cVhkZ0ZGcW8zckhUd3FvR0ROM0NqTVBiNi04NkU?oc=5",
       "media": "How-To Geek",
       "uvpm": 300000,
       "uvpm_display": "300K",
@@ -33,8 +78,68 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-23T05:43:14+00:00",
-      "summary": "The Bambu Lab P3C made multicolor 3D printing something I don't think twice about &nbsp;&nbsp; How-To Geek"
+      "published": "2026-12-23T23:30:15+00:00",
+      "summary": "I learned the hard way that you can diagnose 3D printer problems by ear &nbsp;&nbsp; How-To Geek"
+    },
+    {
+      "id": "ac1bcb9a80",
+      "title": "Discover Costco's Bambu Lab A1 3D Printer Bundle: Perfect for Beginner Makers",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yMFN4QVh0bkFJX1ZYV3AyRGNsSmNrdlZTekZDUzhwNnRnb1R6a2FhNjh2VmNyYVFRUWF4T2V3cmtWTnEzbHl2SWlUeGlhXzIyYmRrMnFkREQ4QTFscmxKdlhWUDQ0Y3JmYmxUcFJjUVVCNnJJb0Juc0xB?oc=5",
+      "media": "Yahoo News UK",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-24T02:55:00+00:00",
+      "summary": "Discover Costco's Bambu Lab A1 3D Printer Bundle: Perfect for Beginner Makers &nbsp;&nbsp; Yahoo News UK"
+    },
+    {
+      "id": "aa35c16650",
+      "title": "Pentagon memo bars military buys of China-made 3D printers like Bambu Lab",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHh0TmNuTThkNUppWXNtTzB0ZHVKbkxpVVJ5VlcyU3poeHZRZ19YVjFESTh4RGt0T1hxeDhaSEtfVkVERDNXWkMwS2luclVlaWxqMlBpWmZoZmhPalp4cHVmVFl0R1Q5V0c4Zlo4MEtvZ3pKdDlYSXlmMUhYVVZGcTVPeVBSVE03ejhEeDRzNVZCbXhiN3ZzNVVn?oc=5",
+      "media": "MLQ.ai",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-24T16:48:17+00:00",
+      "summary": "Pentagon memo bars military buys of China-made 3D printers like Bambu Lab &nbsp;&nbsp; MLQ.ai"
+    },
+    {
+      "id": "1c9b899d16",
+      "title": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1JxMEh5OWNMYVNOVk1JOXlEb19PVzNDRVFjendTNjNuOGpyQnVlWVlhTFJoTExpUVNyWEtNcW12c3BXZEU4MXhvUmxjYnZzbkNxVmoxN1ljZm1WU1Q2QjBTRk9zOVV4RGh5Mnh6aDlFQ2U5SWtiRWk3VFlib1l4Q1JwdkJWN2dPSHZUMDd3Rk45cXJ6eFY1UWFNelA?oc=5",
+      "media": "PCMag UK",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-24T18:00:00+00:00",
+      "summary": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color &nbsp;&nbsp; PCMag UK"
+    },
+    {
+      "id": "b46454aeb1",
+      "title": "Library Makerspace Helps Patrons Turn Ideas into Reality",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRVRLLUc2ekFvOW9McEh1ODRuRGZDNEhiQjFuU3l6Zm9GWGYxM0ktSTgwLWlTTVVGQ1N4c08yajFyTzZVY21Mc1JBaUZrQW1VTW1ORHhrTlcxbDVmdUMyY09yVkRmaW1KVEluY3g5ZG1pVm1OdXUyQmpGdHhmOHBFbENmMHNsUFR2cE1PU3ZpT1o?oc=5",
+      "media": "Port Arthur News",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-24T20:46:53+00:00",
+      "summary": "Library Makerspace Helps Patrons Turn Ideas into Reality &nbsp;&nbsp; Port Arthur News"
     }
   ]
 }
