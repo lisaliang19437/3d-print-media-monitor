@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25 20:58 UTC",
+  "stats": {
+    "total": 3,
+    "total_reach_display": "900K",
+    "brands_hit": 2,
+    "brands_total": 10,
+    "media_count": 3
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 2,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 0,
+    "Cricut": 1
+  },
+  "articles": [
+    {
+      "id": "82e28742cc",
+      "title": "My 3D printer was spying on more than just prints, but this printable screen fixed it",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rNjZ3TFE3WUVjZDlpTENXOVRsS3pHTHpabWhxaEQzWkVkRmMyM1UteFRHSWQxTEN4cUFvOG9OMG5GTGk4RXV1d20tU0RNYkQ2MkotUm1reFhURXZCMVJzWnp4SDUxdDRwVGU5SFE1cHJpT3FsT2praXdB?oc=5",
+      "media": "How-To Geek",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-25T17:00:14+00:00",
+      "summary": "My 3D printer was spying on more than just prints, but this printable screen fixed it &nbsp;&nbsp; How-To Geek"
+    },
+    {
+      "id": "24eec68536",
+      "title": "Maker Scripts a Bambu Lab P2S 3D Printer to Play Carol of the Bells",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWjlkbDExWUQyV19ST3BVLU9jNW9MNTlvb2lmeHB1c2s3eEljSjdxZDR5WkNZQXJYQlowWFRUN1N0cEo1dUxIWlRRdWVNdmtXTVE3NTdCbWNXekUya1M0YXNMQmc2LVdmLXBEQ2NUZF9yeW1DcVlXQmdCX0FMRkVUQjZB?oc=5",
+      "media": "TechEBlog -",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-24T22:14:10+00:00",
+      "summary": "Maker Scripts a Bambu Lab P2S 3D Printer to Play Carol of the Bells &nbsp;&nbsp; TechEBlog -"
+    },
+    {
+      "id": "cae87a965a",
+      "title": "The Brother Bellissimo CT1 is compact, quick, quiet and beginner-friendly – as long as you’re happy to work from your phone or tablet",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTElmQzltRUdUZElLSUpPSTJ4YTl0emstYVlvX1J2ZlZwdjczY1hVLTl5QjF1U2ozczdRY2xBLUxGS25SbXd4Q0tpUzctMnQzNDJ1UWY3aUdEanBabWQ4UEtfdTdlajRQMU1mTnJfb1RkV0RtQURRd1JDNnhLM0p0X0k3d1M4czhySHpRYzRsWWFGUjhILWx2V2Q3MVpsR3RTZWxyVU9WS0pZUURPSm1pajc5RlplbnVkbUxhcGtGME5HYW5hNVpVNzRPQ28xZTYyYnc5UDh5UVBkbTlGN3VmYUlRX2dZdmdiaFNwUE5odW1Ga25HRXRDTA?oc=5",
+      "media": "Creative Bloq",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-25T06:00:00+00:00",
+      "summary": "The Brother Bellissimo CT1 is compact, quick, quiet and beginner-friendly – as long as you’re happy to work from your phone or tablet &nbsp;&nbsp; Creative Bloq"
+    }
+  ]
+}
