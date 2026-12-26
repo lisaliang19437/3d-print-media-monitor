@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25 20:58 UTC",
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26 19:46 UTC",
   "stats": {
     "total": 3,
     "total_reach_display": "900K",
-    "brands_hit": 2,
+    "brands_hit": 1,
     "brands_total": 10,
     "media_count": 3
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 2,
+    "Bambu Lab": 3,
     "xTool": 0,
     "Procolored": 0,
     "Anycubic": 0,
@@ -18,13 +18,13 @@
     "Longer": 0,
     "Elegoo": 0,
     "Creality": 0,
-    "Cricut": 1
+    "Cricut": 0
   },
   "articles": [
     {
-      "id": "82e28742cc",
-      "title": "My 3D printer was spying on more than just prints, but this printable screen fixed it",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rNjZ3TFE3WUVjZDlpTENXOVRsS3pHTHpabWhxaEQzWkVkRmMyM1UteFRHSWQxTEN4cUFvOG9OMG5GTGk4RXV1d20tU0RNYkQ2MkotUm1reFhURXZCMVJzWnp4SDUxdDRwVGU5SFE1cHJpT3FsT2praXdB?oc=5",
+      "id": "ed4e3d5cae",
+      "title": "Bambu Lab might be the best choice for your next 3D printer; but not for me",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHZTbVFWM1NiaElmNlQyZG1jWGF2WHJ5cjZLRmdtV0I4X0szbFVnMmtNc1prRGs5WTRJWHFmcHVqZDBqdWJOVEpFZjRGbHRucXY5bzMxSVRudTVzQW5lUUJhaFJzemYwX1NhY19HaWZoc01mUUdaRFlRMmJtb0l1R3hQMGg2MGJlRkxKcjhKLUxrVVpIUktQNVpwYVI1MXdrNlpV?oc=5",
       "media": "How-To Geek",
       "uvpm": 300000,
       "uvpm_display": "300K",
@@ -33,14 +33,14 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-25T17:00:14+00:00",
-      "summary": "My 3D printer was spying on more than just prints, but this printable screen fixed it &nbsp;&nbsp; How-To Geek"
+      "published": "2026-12-26T15:00:15+00:00",
+      "summary": "Bambu Lab might be the best choice for your next 3D printer; but not for me &nbsp;&nbsp; How-To Geek"
     },
     {
-      "id": "24eec68536",
-      "title": "Maker Scripts a Bambu Lab P2S 3D Printer to Play Carol of the Bells",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWjlkbDExWUQyV19ST3BVLU9jNW9MNTlvb2lmeHB1c2s3eEljSjdxZDR5WkNZQXJYQlowWFRUN1N0cEo1dUxIWlRRdWVNdmtXTVE3NTdCbWNXekUya1M0YXNMQmc2LVdmLXBEQ2NUZF9yeW1DcVlXQmdCX0FMRkVUQjZB?oc=5",
-      "media": "TechEBlog -",
+      "id": "7b78a724a7",
+      "title": "Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199 — popular models like the P1S and A1 mini on sale, with up to 35% off consumables while stock lasts",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNU2RMOE9aZnVyelNqLU9zU1FiZURnY3JnNjkxVVBpU1NxdkNaTTBaUHYzTloxX3M0MlgxdEdsdE5zTHZSMzZVTFRvdy1jRi1PYVJKa2FycW1waXpuQUFrOXNhaXhEQ1FIZlN1Yi01aVZJTEM0dTVyREw1TThFM2tQYU1zTHdnZzVvS2VFUUFPMURHY1dPYlpEbnBwMC1Zd010ZTdYMjlLemVVMl84NlVyN1M0Y0Vxcl96d0FQMFZTS09raDBSbWgwR2pFZDRFYURpWWdpbXUzcm95Rl9aRUdJSkhUOXd5Qm0zaXp3TGlhYWxaUzhGZC1aRWhxVmxJVk9SVHR1RVV2TWdtQVVhRS1fX2xUenBNQzB0SEIwVWpidUlTSTJZWGJPUnhya3RadC1RRjc1Um85MjNKMEJTTnBUcURwdXQ0alhiQndnSEJpTXBJREtmNWRDZWJKOVJWYTRRZ1U1akRKb3Y4X2M?oc=5",
+      "media": "Tom's Hardware",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -48,23 +48,23 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-24T22:14:10+00:00",
-      "summary": "Maker Scripts a Bambu Lab P2S 3D Printer to Play Carol of the Bells &nbsp;&nbsp; TechEBlog -"
+      "published": "2026-12-26T13:00:00+00:00",
+      "summary": "Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199 — popular models like the P1S and A1 mini on sale, with up to 35% off consumables while stock lasts &nbsp;&nbsp; Tom's Hardware"
     },
     {
-      "id": "cae87a965a",
-      "title": "The Brother Bellissimo CT1 is compact, quick, quiet and beginner-friendly – as long as you’re happy to work from your phone or tablet",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTElmQzltRUdUZElLSUpPSTJ4YTl0emstYVlvX1J2ZlZwdjczY1hVLTl5QjF1U2ozczdRY2xBLUxGS25SbXd4Q0tpUzctMnQzNDJ1UWY3aUdEanBabWQ4UEtfdTdlajRQMU1mTnJfb1RkV0RtQURRd1JDNnhLM0p0X0k3d1M4czhySHpRYzRsWWFGUjhILWx2V2Q3MVpsR3RTZWxyVU9WS0pZUURPSm1pajc5RlplbnVkbUxhcGtGME5HYW5hNVpVNzRPQ28xZTYyYnc5UDh5UVBkbTlGN3VmYUlRX2dZdmdiaFNwUE5odW1Ga25HRXRDTA?oc=5",
-      "media": "Creative Bloq",
+      "id": "a2b1c70611",
+      "title": "Bambu Lab 3D Printer Authorization Controls and AGPL Dispute Explained",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3lQN3NTVFctTFc2aTJpR0doX2JjOGo4NlpacENsdUoyQTFRbklVZFZieUFtRUgwTEVRVzh2VUdYYVFGWW9QZXE5NXZrdEx4cnBjZWstUEc3eTgzUEwzQVJOWUc2TnpnTmV2R2Vyc21QeHZsSzlxQ2N5TEE1bWZtVUd1N1hudWpWazY5WmsyRl9DcGQza050UlBLa3FvY2NIcXlhVmJZRUZTX21HeEJVYndPbU8?oc=5",
+      "media": "Windows Forum",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "Cricut"
+        "Bambu Lab"
       ],
-      "published": "2026-12-25T06:00:00+00:00",
-      "summary": "The Brother Bellissimo CT1 is compact, quick, quiet and beginner-friendly – as long as you’re happy to work from your phone or tablet &nbsp;&nbsp; Creative Bloq"
+      "published": "2026-12-26T15:03:47+00:00",
+      "summary": "Bambu Lab 3D Printer Authorization Controls and AGPL Dispute Explained &nbsp;&nbsp; Windows Forum"
     }
   ]
 }
