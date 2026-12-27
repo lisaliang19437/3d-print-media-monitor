@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-26",
-  "updated_at": "2026-12-26 19:46 UTC",
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27 20:14 UTC",
   "stats": {
-    "total": 3,
-    "total_reach_display": "900K",
+    "total": 1,
+    "total_reach_display": "300K",
     "brands_hit": 1,
     "brands_total": 10,
-    "media_count": 3
+    "media_count": 1
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 3,
+    "Bambu Lab": 1,
     "xTool": 0,
     "Procolored": 0,
     "Anycubic": 0,
@@ -22,49 +22,19 @@
   },
   "articles": [
     {
-      "id": "ed4e3d5cae",
-      "title": "Bambu Lab might be the best choice for your next 3D printer; but not for me",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHZTbVFWM1NiaElmNlQyZG1jWGF2WHJ5cjZLRmdtV0I4X0szbFVnMmtNc1prRGs5WTRJWHFmcHVqZDBqdWJOVEpFZjRGbHRucXY5bzMxSVRudTVzQW5lUUJhaFJzemYwX1NhY19HaWZoc01mUUdaRFlRMmJtb0l1R3hQMGg2MGJlRkxKcjhKLUxrVVpIUktQNVpwYVI1MXdrNlpV?oc=5",
-      "media": "How-To Geek",
+      "id": "d3072853ee",
+      "title": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFhkcmlValRXQjVkamh2LUJMTThvZU1VRVJROVpZR0w4djRMQ2JITnhKOE9nR2NITmE1b19uaDdyeFAxTXA3NFp4dmhnU1BXVzY1dXV3SDg4ZjE3WEZBdzJVVGpHU2xGTENsOVFwM2FJSVQ5cHNIdkd4ZllXbTdCSkE0X1hldTcyZ3Z2N2lER3FyTmx1dzd4MnV6bzJOLVU?oc=5",
+      "media": "PCMag Middle East",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
-      "category": "brand_news",
+      "category": "hands_on_review",
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-26T15:00:15+00:00",
-      "summary": "Bambu Lab might be the best choice for your next 3D printer; but not for me &nbsp;&nbsp; How-To Geek"
-    },
-    {
-      "id": "7b78a724a7",
-      "title": "Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199 — popular models like the P1S and A1 mini on sale, with up to 35% off consumables while stock lasts",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNU2RMOE9aZnVyelNqLU9zU1FiZURnY3JnNjkxVVBpU1NxdkNaTTBaUHYzTloxX3M0MlgxdEdsdE5zTHZSMzZVTFRvdy1jRi1PYVJKa2FycW1waXpuQUFrOXNhaXhEQ1FIZlN1Yi01aVZJTEM0dTVyREw1TThFM2tQYU1zTHdnZzVvS2VFUUFPMURHY1dPYlpEbnBwMC1Zd010ZTdYMjlLemVVMl84NlVyN1M0Y0Vxcl96d0FQMFZTS09raDBSbWgwR2pFZDRFYURpWWdpbXUzcm95Rl9aRUdJSkhUOXd5Qm0zaXp3TGlhYWxaUzhGZC1aRWhxVmxJVk9SVHR1RVV2TWdtQVVhRS1fX2xUenBNQzB0SEIwVWpidUlTSTJZWGJPUnhya3RadC1RRjc1Um85MjNKMEJTTnBUcURwdXQ0alhiQndnSEJpTXBJREtmNWRDZWJKOVJWYTRRZ1U1akRKb3Y4X2M?oc=5",
-      "media": "Tom's Hardware",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-26T13:00:00+00:00",
-      "summary": "Score a Bambu Lab 3D printer before the year is out with these holiday sale discounts, starting from $199 — popular models like the P1S and A1 mini on sale, with up to 35% off consumables while stock lasts &nbsp;&nbsp; Tom's Hardware"
-    },
-    {
-      "id": "a2b1c70611",
-      "title": "Bambu Lab 3D Printer Authorization Controls and AGPL Dispute Explained",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3lQN3NTVFctTFc2aTJpR0doX2JjOGo4NlpacENsdUoyQTFRbklVZFZieUFtRUgwTEVRVzh2VUdYYVFGWW9QZXE5NXZrdEx4cnBjZWstUEc3eTgzUEwzQVJOWUc2TnpnTmV2R2Vyc21QeHZsSzlxQ2N5TEE1bWZtVUd1N1hudWpWazY5WmsyRl9DcGQza050UlBLa3FvY2NIcXlhVmJZRUZTX21HeEJVYndPbU8?oc=5",
-      "media": "Windows Forum",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-26T15:03:47+00:00",
-      "summary": "Bambu Lab 3D Printer Authorization Controls and AGPL Dispute Explained &nbsp;&nbsp; Windows Forum"
+      "published": "2026-12-27T03:58:43+00:00",
+      "summary": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color &nbsp;&nbsp; PCMag Middle East"
     }
   ]
 }

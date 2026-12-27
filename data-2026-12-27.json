@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27 20:14 UTC",
+  "stats": {
+    "total": 1,
+    "total_reach_display": "300K",
+    "brands_hit": 1,
+    "brands_total": 10,
+    "media_count": 1
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 1,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 0,
+    "Cricut": 0
+  },
+  "articles": [
+    {
+      "id": "d3072853ee",
+      "title": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFhkcmlValRXQjVkamh2LUJMTThvZU1VRVJROVpZR0w4djRMQ2JITnhKOE9nR2NITmE1b19uaDdyeFAxTXA3NFp4dmhnU1BXVzY1dXV3SDg4ZjE3WEZBdzJVVGpHU2xGTENsOVFwM2FJSVQ5cHNIdkd4ZllXbTdCSkE0X1hldTcyZ3Z2N2lER3FyTmx1dzd4MnV6bzJOLVU?oc=5",
+      "media": "PCMag Middle East",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-27T03:58:43+00:00",
+      "summary": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color &nbsp;&nbsp; PCMag Middle East"
+    }
+  ]
+}
