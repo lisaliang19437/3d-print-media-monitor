@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-27",
-  "updated_at": "2026-12-27 20:14 UTC",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29 00:19 UTC",
   "stats": {
-    "total": 1,
-    "total_reach_display": "300K",
-    "brands_hit": 1,
+    "total": 4,
+    "total_reach_display": "1.2M",
+    "brands_hit": 3,
     "brands_total": 10,
-    "media_count": 1
+    "media_count": 4
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 1,
-    "xTool": 0,
+    "Bambu Lab": 2,
+    "xTool": 1,
     "Procolored": 0,
     "Anycubic": 0,
     "Formlabs": 0,
     "Longer": 0,
-    "Elegoo": 0,
+    "Elegoo": 1,
     "Creality": 0,
     "Cricut": 0
   },
   "articles": [
     {
-      "id": "d3072853ee",
-      "title": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFhkcmlValRXQjVkamh2LUJMTThvZU1VRVJROVpZR0w4djRMQ2JITnhKOE9nR2NITmE1b19uaDdyeFAxTXA3NFp4dmhnU1BXVzY1dXV3SDg4ZjE3WEZBdzJVVGpHU2xGTENsOVFwM2FJSVQ5cHNIdkd4ZllXbTdCSkE0X1hldTcyZ3Z2N2lER3FyTmx1dzd4MnV6bzJOLVU?oc=5",
-      "media": "PCMag Middle East",
+      "id": "db067ec403",
+      "title": "Tested: Bambu Lab’s A2L 3D printer might be the ultimate gift for DIY enthusiasts",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rNG5ab0VPNENGSDJGNl9GdkEtcTVpbDZocWdtY3czQ2d0Uzkza0JSTXY3V2dlUXR3VnJHenFpM1VIZW9pWXNGbzVNTy16a3FNQzVtdzBvcHJJTzBfeENRTHJjdlZXXzRheVlKd19GbWkydw?oc=5",
+      "media": "9to5Toys",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -33,8 +33,53 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-27T03:58:43+00:00",
-      "summary": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color &nbsp;&nbsp; PCMag Middle East"
+      "published": "2026-12-28T14:00:00+00:00",
+      "summary": "Tested: Bambu Lab’s A2L 3D printer might be the ultimate gift for DIY enthusiasts &nbsp;&nbsp; 9to5Toys"
+    },
+    {
+      "id": "d912324f75",
+      "title": "Bambu Lab: Building a Connected Future for Desktop 3D Printing",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmw2WmJaWVdwUFRuZ0pLcldHMjBfdGg0c3Utd1FjVnA4QlhJNGR3bkh6bVBBT1pOVHBfcV9zWGg4WDZWSmptVG1NSGRxM3VHQUl6SGFHRG9JSU9vSXZ0empSLV9XdHBSNWVJTnBEZnVqQXFNdkdjYUN1NWw2ZnNpVzUtdmU1Z1YyQ3lCU1NLUVFWaTQyMGl2QklCODNvb2gzZjdqMUE4Qmk?oc=5",
+      "media": "The Hype Magazine",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-28T07:05:12+00:00",
+      "summary": "Bambu Lab: Building a Connected Future for Desktop 3D Printing &nbsp;&nbsp; The Hype Magazine"
+    },
+    {
+      "id": "a35704c016",
+      "title": "Make Something New in January with Makerspace Courses",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1INTVyeWRkTTRZZHNRZ1BQYWNuZ3NRSHhQM1FhaU1KbVVGXzluWDJtUEpORGlvV3dkeXZqMkpIaU5UT1MtVzRYZ2xoR01QUEpDcFpOaERNbDBBUE50eEI0?oc=5",
+      "media": "City of Abilene, TX (.gov)",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "xTool"
+      ],
+      "published": "2026-12-28T16:25:36+00:00",
+      "summary": "Make Something New in January with Makerspace Courses &nbsp;&nbsp; City of Abilene, TX (.gov)"
+    },
+    {
+      "id": "64494784da",
+      "title": "The ideal budget 3D printer for beginners has $70 off in the Elegoo New Year sale",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeC1NdVY3TEtPTFphT2UxQ3Q3NHpadVdVYTk2UVZuMDhMWW50bVdldHRKRnFWZjhxU0xoa25sVGROT2gzLUs0cXNUY1Z2OWs0ekxvX1NubGlFVWkzRE5jZkVoQlJqeVpSN1BDOWI2ZWNXU2JXQmx6YTAxdzBCZ1FKdVNyTWpDdjRqV1c4UURDVmlmdHYxamYtR2dLa3ZYUUZWeUM2c1VnVkRZUW1Na2pLd0lOYXRsRGlyWVE?oc=5",
+      "media": "Creative Bloq",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Elegoo"
+      ],
+      "published": "2026-12-28T16:22:30+00:00",
+      "summary": "The ideal budget 3D printer for beginners has $70 off in the Elegoo New Year sale &nbsp;&nbsp; Creative Bloq"
     }
   ]
 }
