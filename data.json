@@ -1,31 +1,76 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29 00:19 UTC",
+  "updated_at": "2026-12-29 21:57 UTC",
   "stats": {
-    "total": 4,
-    "total_reach_display": "1.2M",
-    "brands_hit": 3,
+    "total": 10,
+    "total_reach_display": "13.8M",
+    "brands_hit": 5,
     "brands_total": 10,
-    "media_count": 4
+    "media_count": 7
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 2,
+    "Bambu Lab": 6,
     "xTool": 1,
     "Procolored": 0,
-    "Anycubic": 0,
+    "Anycubic": 1,
     "Formlabs": 0,
     "Longer": 0,
-    "Elegoo": 1,
-    "Creality": 0,
-    "Cricut": 0
+    "Elegoo": 0,
+    "Creality": 2,
+    "Cricut": 1
   },
   "articles": [
     {
-      "id": "db067ec403",
-      "title": "Tested: Bambu Lab’s A2L 3D printer might be the ultimate gift for DIY enthusiasts",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rNG5ab0VPNENGSDJGNl9GdkEtcTVpbDZocWdtY3czQ2d0Uzkza0JSTXY3V2dlUXR3VnJHenFpM1VIZW9pWXNGbzVNTy16a3FNQzVtdzBvcHJJTzBfeENRTHJjdlZXXzRheVlKd19GbWkydw?oc=5",
-      "media": "9to5Toys",
+      "id": "cd9c07c2d7",
+      "title": "Bambu Lab P3C Review: With This 3D Printer, Tool-Swap Until You Drop",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sTWNZMHpkNmdFNXBjekducGdNbl90NjhJRUdzY0ozaERNRUJNVWhCaVR2TFNFYy13VzY3YVM3LW1FOWh0TWUzd1RYeWJTeXczdWVTRmFR?oc=5",
+      "media": "PCMag",
+      "uvpm": 12000000,
+      "uvpm_display": "12.0M",
+      "tier": 1,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-29T20:38:41+00:00",
+      "summary": "Bambu Lab P3C Review: With This 3D Printer, Tool-Swap Until You Drop &nbsp;&nbsp; PCMag"
+    },
+    {
+      "id": "2ceee23dcf",
+      "title": "Bambu Lab 3D Printer Comparison 2026: Which Bambu Should You Buy?",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZUE4tNzhwbVFjb3c1SC1sbTN5dlZCbEpBWEVrdi16ZTRYWEVtUXZFZmN3WjdXRkxkOXN5OEtOeEs1eTV2MjJPVU1nUzdCZW9rLUxoMjZDeXdiTDktUUJJNXYyeFZLQzF4c0NFRmw2ZmxlVkdv?oc=5",
+      "media": "https://3dprinting.com/",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-29T04:46:23+00:00",
+      "summary": "Bambu Lab 3D Printer Comparison 2026: Which Bambu Should You Buy? &nbsp;&nbsp; https://3dprinting.com/"
+    },
+    {
+      "id": "ee21c7e5d9",
+      "title": "DJI Convinces Arbitrators 3D Printer Maker Bambu Lab Is a Rival",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmxJZ2lJNmhPZ2lMbG82bTJ5QWFJYkxOUkIxMTdjTVFRd0FWY0VTZFpvVVQ2WnhCSDdxV0ZBQ1ZZVmR6QWt5WWJMOXdfV3ROR0tjM3NUbW83WG05djFVdUdfeVU0ZzJZVW9CV2Jrc212bzRNRnBzX0l6eE1nQnlzT0tjek9nQ3E5UXc?oc=5",
+      "media": "DroneXL",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-29T16:30:00+00:00",
+      "summary": "DJI Convinces Arbitrators 3D Printer Maker Bambu Lab Is a Rival &nbsp;&nbsp; DroneXL"
+    },
+    {
+      "id": "52f17aaefb",
+      "title": "Bambu Lab P3C Review: With This 3D Printer, Tool-Swap Until You Drop",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDBwLUlQYTBYQnV0TXVNS043VkFfRzBRY2xEOXFvVlNPWno5andaSkNQNWUwWXU2SUZacE9rZ1Q2MlUxazQtVmpncGNOcmxKaWxTLUd2UGNDQlBIQUNhZGFNU1dmUE9Qbk9WVWhmWUZYeTBfR0Z1T1huVkRFcVNHVll0THpTLTgwN1BuZnhIbU5wZVRmRk5JUEFqblMtVUdydnczNGh1blNrUQ?oc=5",
+      "media": "PCMag UK",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -33,14 +78,30 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-28T14:00:00+00:00",
-      "summary": "Tested: Bambu Lab’s A2L 3D printer might be the ultimate gift for DIY enthusiasts &nbsp;&nbsp; 9to5Toys"
+      "published": "2026-12-29T20:37:59+00:00",
+      "summary": "Bambu Lab P3C Review: With This 3D Printer, Tool-Swap Until You Drop &nbsp;&nbsp; PCMag UK"
     },
     {
-      "id": "d912324f75",
-      "title": "Bambu Lab: Building a Connected Future for Desktop 3D Printing",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmw2WmJaWVdwUFRuZ0pLcldHMjBfdGg0c3Utd1FjVnA4QlhJNGR3bkh6bVBBT1pOVHBfcV9zWGg4WDZWSmptVG1NSGRxM3VHQUl6SGFHRG9JSU9vSXZ0empSLV9XdHBSNWVJTnBEZnVqQXFNdkdjYUN1NWw2ZnNpVzUtdmU1Z1YyQ3lCU1NLUVFWaTQyMGl2QklCODNvb2gzZjdqMUE4Qmk?oc=5",
-      "media": "The Hype Magazine",
+      "id": "24b70caf37",
+      "title": "Best Multicolor 3D Printers 2026: Every System Compared",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Oc0NQaHZkbmJsbnBlZlM0b0VrbXQyY0JtQ25qZjZxN29nWm1HV3NxNVBmc2VYTmxWUHEzaVMwdVd1WDl3c2F6ZEhEb0pweUlxQURkNXNyeVJSWnpEMW5KZDk3bWgwTnhjeFdocUs2VQ?oc=5",
+      "media": "https://3dprinting.com/",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab",
+        "Creality"
+      ],
+      "published": "2026-12-29T15:26:15+00:00",
+      "summary": "Best Multicolor 3D Printers 2026: Every System Compared &nbsp;&nbsp; https://3dprinting.com/"
+    },
+    {
+      "id": "e272274dee",
+      "title": "Chinese Arbitrators Rule Against Ex-DJI Workers Who Joined Bambu Lab in Non-Compete Case",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ0J5SnZyd3BZYUtVUVA2WTlGNFZycTZHQndieXktdFEtSWZPeUNDVk9hbWM2VnlPYWJNdURHdXl3cHZ6TDc4R3dYVHBBYjFQcE1TSHM5alotazc3dHlYZkNpTHBxNGVuUndwVzNDZFBXVDJYS2dLVElMcEU5dHNCRnFVS3V5d21md2ItY1VkX3BzUE8weEJ6Y21nOExhckttUG9PNlNmbU82SGJ2TWt1YU5lbG9IbndJeS1ybU1acm9NaHUzV2c?oc=5",
+      "media": "Yicai Global",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -48,14 +109,14 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-28T07:05:12+00:00",
-      "summary": "Bambu Lab: Building a Connected Future for Desktop 3D Printing &nbsp;&nbsp; The Hype Magazine"
+      "published": "2026-12-29T05:02:32+00:00",
+      "summary": "Chinese Arbitrators Rule Against Ex-DJI Workers Who Joined Bambu Lab in Non-Compete Case &nbsp;&nbsp; Yicai Global"
     },
     {
-      "id": "a35704c016",
-      "title": "Make Something New in January with Makerspace Courses",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1INTVyeWRkTTRZZHNRZ1BQYWNuZ3NRSHhQM1FhaU1KbVVGXzluWDJtUEpORGlvV3dkeXZqMkpIaU5UT1MtVzRYZ2xoR01QUEpDcFpOaERNbDBBUE50eEI0?oc=5",
-      "media": "City of Abilene, TX (.gov)",
+      "id": "84e170118c",
+      "title": "xTool Showcases Its Expanding Digital Fabrication Ecosystem at CES 2027, Bringing \"Create Infinitely\" to Life",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbi1LSXJVa3ZENFJsQkJyWkFVdkdnVzk1QktaZ3JhV0Q0S1BZWGUzTTFRTmtJTVMxdGphUEJ4UlRGUVZncVlJWmFnTVhVZnlKZVZUc01JcjhWU1NYTU1iS3FfazljMjdhOGZmVXo5UjhTNU9hSmMxVGVWZVR6b2dEQ3dEOHJDdFpDaERfeU1kSXE0YWhvNWpoYWVnOW5tYnJldkxsVjZlTG1vMk1KWk1rME5aSnE2SUM3R1R0M3VvcUEwaXY5MjAxa0FZU0RackF0YlpmVlNLQ1E1bm9SLWZJanlCZnhXVUtCNHVHUzh5NWsycVB2?oc=5",
+      "media": "PR Newswire",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -63,23 +124,53 @@
       "brands": [
         "xTool"
       ],
-      "published": "2026-12-28T16:25:36+00:00",
-      "summary": "Make Something New in January with Makerspace Courses &nbsp;&nbsp; City of Abilene, TX (.gov)"
+      "published": "2026-12-29T17:00:00+00:00",
+      "summary": "xTool Showcases Its Expanding Digital Fabrication Ecosystem at CES 2027, Bringing \"Create Infinitely\" to Life &nbsp;&nbsp; PR Newswire"
     },
     {
-      "id": "64494784da",
-      "title": "The ideal budget 3D printer for beginners has $70 off in the Elegoo New Year sale",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeC1NdVY3TEtPTFphT2UxQ3Q3NHpadVdVYTk2UVZuMDhMWW50bVdldHRKRnFWZjhxU0xoa25sVGROT2gzLUs0cXNUY1Z2OWs0ekxvX1NubGlFVWkzRE5jZkVoQlJqeVpSN1BDOWI2ZWNXU2JXQmx6YTAxdzBCZ1FKdVNyTWpDdjRqV1c4UURDVmlmdHYxamYtR2dLa3ZYUUZWeUM2c1VnVkRZUW1Na2pLd0lOYXRsRGlyWVE?oc=5",
-      "media": "Creative Bloq",
+      "id": "76379b5f07",
+      "title": "Anycubic Photon P1 Max Review: Huge, Gorgeous Resin Prints Worth the Drips",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR25sYUJ5MXZMeHFYVEdYYTlJc1FrOGdNbUxCbjJqc0NqUmc3UnJBWXotNmtiUGtYd25LbVhPalZpT1FKYkxsZ285UTI1S241NG8yTW5vYXAyNlZLQk02US1YZkhMNFFVNENPY0pwemhtUWpRT3hFZkVIdXBWclZqelR1TUxUOGJOdWJKRE0teE82Z2loSm9HZnpvUHNXdzl5OHdWc1A4WWotYUE2ejZJaHhB?oc=5",
+      "media": "PCMag UK",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Anycubic"
+      ],
+      "published": "2026-12-29T14:00:00+00:00",
+      "summary": "Anycubic Photon P1 Max Review: Huge, Gorgeous Resin Prints Worth the Drips &nbsp;&nbsp; PCMag UK"
+    },
+    {
+      "id": "48b53ce2d3",
+      "title": "Best 3D Printers 2026: Top Picks for Every Budget",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzMUMyUlJwODEtVnk1aEJRRGU0WGdiRkhUY21CZkFjNnAyVllkQ1gtendqWnp2aXZuc0tnY2h1SEJCT081dThqdEFDemJQRnk3VmhWV0xmT0hlZ1Q0Rk9Bdw?oc=5",
+      "media": "https://3dprinting.com/",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "Elegoo"
+        "Creality"
       ],
-      "published": "2026-12-28T16:22:30+00:00",
-      "summary": "The ideal budget 3D printer for beginners has $70 off in the Elegoo New Year sale &nbsp;&nbsp; Creative Bloq"
+      "published": "2026-12-29T06:13:24+00:00",
+      "summary": "Best 3D Printers 2026: Top Picks for Every Budget &nbsp;&nbsp; https://3dprinting.com/"
+    },
+    {
+      "id": "74e8f83de2",
+      "title": "Amazon slashed $70 off this Cricut Explore 5 bundle and it makes a perfect engagement gift",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYjA1azBNcmNjTGh3SmNDQUNNS21UZUFuVTE0djR5VnZkQ0N3TGZTRVJvQjBSemxWMkxmRWxheUFyZzJVMmpyRUtYMkhOOXQ3ZlJwQ3d6UDhwMnpyVERhc3V1S1VTaWhGbHpYMzU1aUE4aG45N05UZ1A3d1d6TDhmbHVaUlhBZkdGMGhZYmdPQjNWUXBnTUotekxCY25raHh4SkJWWndlZDVfRi1PcHlJcDhILV9jaFY4S0RzZkdrRm1JblNIb0p0blFR0gHeAUFVX3lxTE9Hd2FSWGs1VUp6RHQzOWU4QnZneldBZjJZVmZXMmZQM3NVVnV2VlBOVE4tWnJVV0IwUFJqODdOU29nN2gzdmdXZFFfYU40UGwxb1ctSXYwVGZDbU5ieFp4bG5rNmRDNmt6N0xWODlCZkFnS3ltVDVXd3paRjFETVZBeXVJQ2RkZ05kd0EtVlhOZnl4S1pOTlBoN3dxaUI0V3hXVFAxcWtITDZuUk0walVZYkczdWRydS1wSjlvY1lyWVRZZDhxamFJam1NNTFzVkg2UmZTWVVDWGRuRUpKUQ?oc=5",
+      "media": "AL.com",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-29T01:12:00+00:00",
+      "summary": "Amazon slashed $70 off this Cricut Explore 5 bundle and it makes a perfect engagement gift &nbsp;&nbsp; AL.com"
     }
   ]
 }
