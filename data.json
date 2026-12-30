@@ -1,46 +1,31 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29 21:57 UTC",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30 23:48 UTC",
   "stats": {
-    "total": 10,
-    "total_reach_display": "13.8M",
-    "brands_hit": 5,
+    "total": 5,
+    "total_reach_display": "1.5M",
+    "brands_hit": 2,
     "brands_total": 10,
-    "media_count": 7
+    "media_count": 5
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 6,
+    "Bambu Lab": 4,
     "xTool": 1,
     "Procolored": 0,
-    "Anycubic": 1,
+    "Anycubic": 0,
     "Formlabs": 0,
     "Longer": 0,
     "Elegoo": 0,
-    "Creality": 2,
-    "Cricut": 1
+    "Creality": 0,
+    "Cricut": 0
   },
   "articles": [
     {
-      "id": "cd9c07c2d7",
-      "title": "Bambu Lab P3C Review: With This 3D Printer, Tool-Swap Until You Drop",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sTWNZMHpkNmdFNXBjekducGdNbl90NjhJRUdzY0ozaERNRUJNVWhCaVR2TFNFYy13VzY3YVM3LW1FOWh0TWUzd1RYeWJTeXczdWVTRmFR?oc=5",
-      "media": "PCMag",
-      "uvpm": 12000000,
-      "uvpm_display": "12.0M",
-      "tier": 1,
-      "category": "hands_on_review",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-29T20:38:41+00:00",
-      "summary": "Bambu Lab P3C Review: With This 3D Printer, Tool-Swap Until You Drop &nbsp;&nbsp; PCMag"
-    },
-    {
-      "id": "2ceee23dcf",
-      "title": "Bambu Lab 3D Printer Comparison 2026: Which Bambu Should You Buy?",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZUE4tNzhwbVFjb3c1SC1sbTN5dlZCbEpBWEVrdi16ZTRYWEVtUXZFZmN3WjdXRkxkOXN5OEtOeEs1eTV2MjJPVU1nUzdCZW9rLUxoMjZDeXdiTDktUUJJNXYyeFZLQzF4c0NFRmw2ZmxlVkdv?oc=5",
-      "media": "https://3dprinting.com/",
+      "id": "8949d13eca",
+      "title": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and funding needed to realize his winning design",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPbjZhTlN5WDlJVGVwcVh6WDBFUFhKc0pPOW9rM09RXzVZT2RTNVJWUGswdnUzTVBtYWU3Zk96b0NEU0lsaElkVm1mSk5xQm9Fa3FNY3MzTjZsSmt1OFFPalZIdkk2QmYtaXZ5cXJRd1pMbGFUTVJlVFl0S2hqMnl4RzlHa3pVeUd5WkVuNzI4Vlg3VVRzYmlSYVdsZ0Uzc3A3TElucjV0Y3N3WTNhRldJSE00WmYyLThmS3RnVjNJSFlsTGFINXVFbnV1c0xTX24zLThZUi1fQlREY2R1N00zWVZRY0dZQi1yN3lRQlY3RFlyektBd1ZZUVd3SjFXb0xTSjlNY294OWk0QTF1b2VSbEpYRnRLRkxEZGlGZy1abldObXBNQmpsc3JFekJMLTZyMHZqcjB1c3lXYldaMkxRdUNlLTlULXRRU05pWUV5bzN5U2t5U2IwR3lab2xUUU1EdUttR3I1WUFDUURkYko1cVpMbEZibDhtNVZjU1pYYmJVZw?oc=5",
+      "media": "Tom's Hardware",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -48,29 +33,14 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-29T04:46:23+00:00",
-      "summary": "Bambu Lab 3D Printer Comparison 2026: Which Bambu Should You Buy? &nbsp;&nbsp; https://3dprinting.com/"
+      "published": "2026-12-30T17:09:48+00:00",
+      "summary": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and funding needed to realize his winning design &nbsp;&nbsp; Tom's Hardware"
     },
     {
-      "id": "ee21c7e5d9",
-      "title": "DJI Convinces Arbitrators 3D Printer Maker Bambu Lab Is a Rival",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYmxJZ2lJNmhPZ2lMbG82bTJ5QWFJYkxOUkIxMTdjTVFRd0FWY0VTZFpvVVQ2WnhCSDdxV0ZBQ1ZZVmR6QWt5WWJMOXdfV3ROR0tjM3NUbW83WG05djFVdUdfeVU0ZzJZVW9CV2Jrc212bzRNRnBzX0l6eE1nQnlzT0tjek9nQ3E5UXc?oc=5",
-      "media": "DroneXL",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-29T16:30:00+00:00",
-      "summary": "DJI Convinces Arbitrators 3D Printer Maker Bambu Lab Is a Rival &nbsp;&nbsp; DroneXL"
-    },
-    {
-      "id": "52f17aaefb",
-      "title": "Bambu Lab P3C Review: With This 3D Printer, Tool-Swap Until You Drop",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDBwLUlQYTBYQnV0TXVNS043VkFfRzBRY2xEOXFvVlNPWno5andaSkNQNWUwWXU2SUZacE9rZ1Q2MlUxazQtVmpncGNOcmxKaWxTLUd2UGNDQlBIQUNhZGFNU1dmUE9Qbk9WVWhmWUZYeTBfR0Z1T1huVkRFcVNHVll0THpTLTgwN1BuZnhIbU5wZVRmRk5JUEFqblMtVUdydnczNGh1blNrUQ?oc=5",
-      "media": "PCMag UK",
+      "id": "6e2a413593",
+      "title": "3D-Printed Drone Hits 451 MPH",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13V0xCeXM1Vkp1Mm4zaEVMdzZiWEFVSUVmck5id3ZYQjkwMElvei1mcHhrcnFiektHQUNqcVAtOV9maE9nSmpTSWVqRlZSS0pGYVRsV0w1VnFrOFh4cFVib3p6QzU4QTR5dWc?oc=5",
+      "media": "Gadget Review",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -78,30 +48,14 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-29T20:37:59+00:00",
-      "summary": "Bambu Lab P3C Review: With This 3D Printer, Tool-Swap Until You Drop &nbsp;&nbsp; PCMag UK"
+      "published": "2026-12-30T19:29:12+00:00",
+      "summary": "3D-Printed Drone Hits 451 MPH &nbsp;&nbsp; Gadget Review"
     },
     {
-      "id": "24b70caf37",
-      "title": "Best Multicolor 3D Printers 2026: Every System Compared",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Oc0NQaHZkbmJsbnBlZlM0b0VrbXQyY0JtQ25qZjZxN29nWm1HV3NxNVBmc2VYTmxWUHEzaVMwdVd1WDl3c2F6ZEhEb0pweUlxQURkNXNyeVJSWnpEMW5KZDk3bWgwTnhjeFdocUs2VQ?oc=5",
-      "media": "https://3dprinting.com/",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Bambu Lab",
-        "Creality"
-      ],
-      "published": "2026-12-29T15:26:15+00:00",
-      "summary": "Best Multicolor 3D Printers 2026: Every System Compared &nbsp;&nbsp; https://3dprinting.com/"
-    },
-    {
-      "id": "e272274dee",
-      "title": "Chinese Arbitrators Rule Against Ex-DJI Workers Who Joined Bambu Lab in Non-Compete Case",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ0J5SnZyd3BZYUtVUVA2WTlGNFZycTZHQndieXktdFEtSWZPeUNDVk9hbWM2VnlPYWJNdURHdXl3cHZ6TDc4R3dYVHBBYjFQcE1TSHM5alotazc3dHlYZkNpTHBxNGVuUndwVzNDZFBXVDJYS2dLVElMcEU5dHNCRnFVS3V5d21md2ItY1VkX3BzUE8weEJ6Y21nOExhckttUG9PNlNmbU82SGJ2TWt1YU5lbG9IbndJeS1ybU1acm9NaHUzV2c?oc=5",
-      "media": "Yicai Global",
+      "id": "00fcbf6f63",
+      "title": "World's Fastest 3D-Printed Drone Hits 461 Mph, Resets Record for Desktop-Printed Quadcopters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUExMV1lzVEFaYXRhYU5hbzJ1ZURwLWctRzhRRjEwbFlLX3l4Q25lVVpKUFB5ckc1RGZWTWZZS3U1YTF5Y3NiN3Nfbi1UU210MnJNa1lOaU5fREdTeXpkeEc3Y0FNdkpwbGdHWkxKMENUc24tM1BjckFFX3hNX1plNjFyaTRSUDQxc1NwclFsell0TXBrM3VqcFRnREY0dkx4b0U0aWp5NllFT3B5UFNOci14cVRNSWxZbEhVeVdaaFFnVUJfS3o2Y0R5MDFaV0pEOFpzdg?oc=5",
+      "media": "autoevolution",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -109,14 +63,29 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-29T05:02:32+00:00",
-      "summary": "Chinese Arbitrators Rule Against Ex-DJI Workers Who Joined Bambu Lab in Non-Compete Case &nbsp;&nbsp; Yicai Global"
+      "published": "2026-12-30T14:00:01+00:00",
+      "summary": "World's Fastest 3D-Printed Drone Hits 461 Mph, Resets Record for Desktop-Printed Quadcopters &nbsp;&nbsp; autoevolution"
     },
     {
-      "id": "84e170118c",
-      "title": "xTool Showcases Its Expanding Digital Fabrication Ecosystem at CES 2027, Bringing \"Create Infinitely\" to Life",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbi1LSXJVa3ZENFJsQkJyWkFVdkdnVzk1QktaZ3JhV0Q0S1BZWGUzTTFRTmtJTVMxdGphUEJ4UlRGUVZncVlJWmFnTVhVZnlKZVZUc01JcjhWU1NYTU1iS3FfazljMjdhOGZmVXo5UjhTNU9hSmMxVGVWZVR6b2dEQ3dEOHJDdFpDaERfeU1kSXE0YWhvNWpoYWVnOW5tYnJldkxsVjZlTG1vMk1KWk1rME5aSnE2SUM3R1R0M3VvcUEwaXY5MjAxa0FZU0RackF0YlpmVlNLQ1E1bm9SLWZJanlCZnhXVUtCNHVHUzh5NWsycVB2?oc=5",
-      "media": "PR Newswire",
+      "id": "01692a4c55",
+      "title": "Bambu Lab opens first authorized premium 3D printing store in the Philippines",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSmRqdFgxTzRFNnVuZnpmS0hLeUtjaHoyQ3hvanZtTVYtMC03eUJKbVhldnNzUHNUVTVHYjVoSG5ENFBnMU55T1dCR2IwRDY0ejlUUnNHUFVOcWk5ZE5Bb0UwVGdIdXllQzZGUF95cFlQSVBDc0wyWnVvQzNaQmtvbG16dHhXLTYxR18zZkxqR2tYcnFySVVtUmpkU3BBNnZrTG95RHliUFFLRy1GZEJoSklMX090QThMNmU2N3FGVnB5VzQtaVE?oc=5",
+      "media": "ABS-CBN",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-30T06:25:40+00:00",
+      "summary": "Bambu Lab opens first authorized premium 3D printing store in the Philippines &nbsp;&nbsp; ABS-CBN"
+    },
+    {
+      "id": "e409ceac47",
+      "title": "xTool will preview blade cutting and embroidery for its maker tools at CES 2027",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM2h5bGpTR1NpNmphSXladWprLUt2NlhUTVBzLVFsNjRQN1l0c2NTbmhMUHN5TkxCSnJZM0V4VUhYTUQyZlMwaDNqUUVHVGxEX2xlSHdZemZRTUNJNWI2MnRUdmdlYWY5Rm95WG5oUk9oMTRfOGEyTVFGR0tpaThrdDlTOS1MenYyN3JZ?oc=5",
+      "media": "Gizmo Times",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -124,53 +93,8 @@
       "brands": [
         "xTool"
       ],
-      "published": "2026-12-29T17:00:00+00:00",
-      "summary": "xTool Showcases Its Expanding Digital Fabrication Ecosystem at CES 2027, Bringing \"Create Infinitely\" to Life &nbsp;&nbsp; PR Newswire"
-    },
-    {
-      "id": "76379b5f07",
-      "title": "Anycubic Photon P1 Max Review: Huge, Gorgeous Resin Prints Worth the Drips",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR25sYUJ5MXZMeHFYVEdYYTlJc1FrOGdNbUxCbjJqc0NqUmc3UnJBWXotNmtiUGtYd25LbVhPalZpT1FKYkxsZ285UTI1S241NG8yTW5vYXAyNlZLQk02US1YZkhMNFFVNENPY0pwemhtUWpRT3hFZkVIdXBWclZqelR1TUxUOGJOdWJKRE0teE82Z2loSm9HZnpvUHNXdzl5OHdWc1A4WWotYUE2ejZJaHhB?oc=5",
-      "media": "PCMag UK",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "hands_on_review",
-      "brands": [
-        "Anycubic"
-      ],
-      "published": "2026-12-29T14:00:00+00:00",
-      "summary": "Anycubic Photon P1 Max Review: Huge, Gorgeous Resin Prints Worth the Drips &nbsp;&nbsp; PCMag UK"
-    },
-    {
-      "id": "48b53ce2d3",
-      "title": "Best 3D Printers 2026: Top Picks for Every Budget",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzMUMyUlJwODEtVnk1aEJRRGU0WGdiRkhUY21CZkFjNnAyVllkQ1gtendqWnp2aXZuc0tnY2h1SEJCT081dThqdEFDemJQRnk3VmhWV0xmT0hlZ1Q0Rk9Bdw?oc=5",
-      "media": "https://3dprinting.com/",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Creality"
-      ],
-      "published": "2026-12-29T06:13:24+00:00",
-      "summary": "Best 3D Printers 2026: Top Picks for Every Budget &nbsp;&nbsp; https://3dprinting.com/"
-    },
-    {
-      "id": "74e8f83de2",
-      "title": "Amazon slashed $70 off this Cricut Explore 5 bundle and it makes a perfect engagement gift",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYjA1azBNcmNjTGh3SmNDQUNNS21UZUFuVTE0djR5VnZkQ0N3TGZTRVJvQjBSemxWMkxmRWxheUFyZzJVMmpyRUtYMkhOOXQ3ZlJwQ3d6UDhwMnpyVERhc3V1S1VTaWhGbHpYMzU1aUE4aG45N05UZ1A3d1d6TDhmbHVaUlhBZkdGMGhZYmdPQjNWUXBnTUotekxCY25raHh4SkJWWndlZDVfRi1PcHlJcDhILV9jaFY4S0RzZkdrRm1JblNIb0p0blFR0gHeAUFVX3lxTE9Hd2FSWGs1VUp6RHQzOWU4QnZneldBZjJZVmZXMmZQM3NVVnV2VlBOVE4tWnJVV0IwUFJqODdOU29nN2gzdmdXZFFfYU40UGwxb1ctSXYwVGZDbU5ieFp4bG5rNmRDNmt6N0xWODlCZkFnS3ltVDVXd3paRjFETVZBeXVJQ2RkZ05kd0EtVlhOZnl4S1pOTlBoN3dxaUI0V3hXVFAxcWtITDZuUk0walVZYkczdWRydS1wSjlvY1lyWVRZZDhxamFJam1NNTFzVkg2UmZTWVVDWGRuRUpKUQ?oc=5",
-      "media": "AL.com",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "brand_news",
-      "brands": [
-        "Cricut"
-      ],
-      "published": "2026-12-29T01:12:00+00:00",
-      "summary": "Amazon slashed $70 off this Cricut Explore 5 bundle and it makes a perfect engagement gift &nbsp;&nbsp; AL.com"
+      "published": "2026-12-30T06:09:04+00:00",
+      "summary": "xTool will preview blade cutting and embroidery for its maker tools at CES 2027 &nbsp;&nbsp; Gizmo Times"
     }
   ]
 }
