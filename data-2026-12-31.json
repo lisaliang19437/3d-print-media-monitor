@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31 21:37 UTC",
+  "stats": {
+    "total": 4,
+    "total_reach_display": "1.2M",
+    "brands_hit": 2,
+    "brands_total": 10,
+    "media_count": 4
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 3,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 0,
+    "Cricut": 1
+  },
+  "articles": [
+    {
+      "id": "4467bdbbce",
+      "title": "The Beginner-Friendly Bambu Lab A1 Combo Multi-Color 3D Printer Drops to $360 at Best Buy",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lUThCT2N2S0p6cEhVVXlzc2tpVE5FMGI3aVhfM2J6SERSSTlMUVlfTFJWU19lNUhDemY2b29iZFdIc2hxbFBFRnhiSmN4d2ZOSmVORUVrUktlLThZcTZVSkM0dkNsbm9hdlJ5R3h3Q0QzcVNWOTMwb3NoTQ?oc=5",
+      "media": "IGN",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "hands_on_review",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-31T19:00:00+00:00",
+      "summary": "The Beginner-Friendly Bambu Lab A1 Combo Multi-Color 3D Printer Drops to $360 at Best Buy &nbsp;&nbsp; IGN"
+    },
+    {
+      "id": "88f57bb20d",
+      "title": "Blackbird Drone Makes Record Time at Bambu Lab Race in South Africa",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDVjRUlSQ202a29sc093Nnp0alBWajlJUXExYm10T010bmdCV2ZTUGhXRTdrajlGbEh2U0NwSmtMb3dlckM4aWN3S2IteERVUUJpMjM4SUlBa193VDhuQ3NHVm8xRmFYQTJBVDc2ekRZMnRwQ0JWc0tTdjZsN1RpU3dFX2poOE03b1BxM3l4eEZZSzhBWHFYUkVVN2JhNnBkZVdF?oc=5",
+      "media": "Dronelife",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-31T16:23:41+00:00",
+      "summary": "Blackbird Drone Makes Record Time at Bambu Lab Race in South Africa &nbsp;&nbsp; Dronelife"
+    },
+    {
+      "id": "75e8818338",
+      "title": "Drone speed record: Australian accelerates 3D-printed quadcopter to 727.4 km/h",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90NlY1YXJmSGJhczN2Z2hRVWNwRmlnUHAydnVnNVQ2OWRfVXNCQ1hPYVB2VzBObFBaWFhjRTQtMzVqQWw4cTE5S3hJMGNEQU81WWVyNndfWGw4cWI5SVRvbnhrZHBHaGY0bWpOWF9WNmM?oc=5",
+      "media": "dev.ua",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2026-12-31T12:53:00+00:00",
+      "summary": "Drone speed record: Australian accelerates 3D-printed quadcopter to 727.4 km/h &nbsp;&nbsp; dev.ua"
+    },
+    {
+      "id": "9be670ab50",
+      "title": "From Creative Hobby to Small Business: Library Makerspace Helps Patrons Turn Ideas into Reality",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZVNDQUotbHBKekpXVTItVlJzMXZ5RURsYUlyQkxJUWRwTFNpdjBVdktBeFp1YmlXQlhnUTdiYnBIVFJFQnlhT3VNMlVtNGh6dkhZM0pLcjA0eC1DUlNXWlVmbjVOOVNidi0xNUhqenFhMjZMM01PQVcyWDBxZ1lHeHZlSS1Fb0xUSF9lLVdiVDl4aGVKbUk1bUpiZnoyazFxZ0k1UkFFYW5FUW5hMllHVlI5MXdYU0xVcldVRTFEd0xHWnJNcVdjSGhaNA?oc=5",
+      "media": "Orange Leader",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2026-12-31T21:05:23+00:00",
+      "summary": "From Creative Hobby to Small Business: Library Makerspace Helps Patrons Turn Ideas into Reality &nbsp;&nbsp; Orange Leader"
+    }
+  ]
+}
