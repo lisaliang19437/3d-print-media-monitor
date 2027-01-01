@@ -1,0 +1,70 @@
+{
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01 21:51 UTC",
+  "stats": {
+    "total": 3,
+    "total_reach_display": "900K",
+    "brands_hit": 3,
+    "brands_total": 10,
+    "media_count": 3
+  },
+  "brand_counts": {
+    "eufyMake": 0,
+    "Bambu Lab": 1,
+    "xTool": 0,
+    "Procolored": 0,
+    "Anycubic": 0,
+    "Formlabs": 0,
+    "Longer": 0,
+    "Elegoo": 0,
+    "Creality": 1,
+    "Cricut": 1
+  },
+  "articles": [
+    {
+      "id": "9dcd0e732a",
+      "title": "3D-Printed Drone Clocks 727 Km/h At Bambu Lab’s Cape Town Speed Challenge",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXNES1phcVFaN3gzdUZNU3ZKRnB0RVRkOU1TRVRHaTBxLUZoSGgydlJDM1lURWVpNlVfZDdrMmJtQUNpcFltWWYzcnd6cVh1WFd4Yzc0ME1TckpueG4wZXp5MFQxX3BTTHhOZFQwaGhxNEtUYjV6N3BzNnR4Znp2UTFkaldTbjNZTXZfc2RnR1pqTlNGTUZVVFNpMjFMZw?oc=5",
+      "media": "SMBtech",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Bambu Lab"
+      ],
+      "published": "2027-01-01T08:38:14+00:00",
+      "summary": "3D-Printed Drone Clocks 727 Km/h At Bambu Lab’s Cape Town Speed Challenge &nbsp;&nbsp; SMBtech"
+    },
+    {
+      "id": "f34f027ac0",
+      "title": "With up to $400 off at Creality, 2027 is the year to finally take up 3D printing",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUx1ZkU3bTNGQ2ViTjI3dzJFUkNSSTlKMlFETTNiREJZTkhQZUoyWjd3UzgxM2I2bjZJWnEtc1NyYllnUlE0ay1QRFNmSlRWWmdaZWJzSkFLa2dnSUlhOE1SaWdMaUwweTNJOEVIaVFidWtrbldHVUZzMzNnOGc4NFQ0eXdTTXZQc2pscFIwdVRkUkY0WDN5ZFlfV3NUMFpuRi12TDhzTk9XdlhUcW80Q3dLUXFNNkE?oc=5",
+      "media": "Creative Bloq",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Creality"
+      ],
+      "published": "2027-01-01T15:00:00+00:00",
+      "summary": "With up to $400 off at Creality, 2027 is the year to finally take up 3D printing &nbsp;&nbsp; Creative Bloq"
+    },
+    {
+      "id": "6bda3d798f",
+      "title": "'Small but mighty' gadget that's must-have for craft lovers is £70 off for New Year",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2NJT2ZvenEzMENOU0VWTzJTRUV4RnFWUHZlT1BXcEh6RFE1Z2wyWDhCUTlzTVlGVmtkZzFtaTBjdnN5bU5vZER6ZnRrMW5XSGF1al9iWjZzUHdxZ3VrdXRkMXJTck1wV1RvalNUQ3lvUzZGXzhZVjZnT19XVG4xQXJjVk_SAYoBQVVfeXFMTmlXczh6MDZDdzh2Vk81RUtrald5dC1DUVJ6TkpoZXNNYk9jSENHMHcyQ240dmZmYkc3YlV3V0FJYlZvQy1pYldZSlpzRzFKSjUxTUh2Q21pZTRwY0NITXgxRTRXYUdFaHVKSlM5czFmVW9qVW9STjJGZUVKR0w1VDZPOHloUGZ2M2J3?oc=5",
+      "media": "The Mirror",
+      "uvpm": 300000,
+      "uvpm_display": "300K",
+      "tier": 2,
+      "category": "brand_news",
+      "brands": [
+        "Cricut"
+      ],
+      "published": "2027-01-01T20:03:00+00:00",
+      "summary": "'Small but mighty' gadget that's must-have for craft lovers is £70 off for New Year &nbsp;&nbsp; The Mirror"
+    }
+  ]
+}

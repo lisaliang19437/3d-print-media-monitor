@@ -1,46 +1,31 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31 21:37 UTC",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01 21:51 UTC",
   "stats": {
-    "total": 4,
-    "total_reach_display": "1.2M",
-    "brands_hit": 2,
+    "total": 3,
+    "total_reach_display": "900K",
+    "brands_hit": 3,
     "brands_total": 10,
-    "media_count": 4
+    "media_count": 3
   },
   "brand_counts": {
     "eufyMake": 0,
-    "Bambu Lab": 3,
+    "Bambu Lab": 1,
     "xTool": 0,
     "Procolored": 0,
     "Anycubic": 0,
     "Formlabs": 0,
     "Longer": 0,
     "Elegoo": 0,
-    "Creality": 0,
+    "Creality": 1,
     "Cricut": 1
   },
   "articles": [
     {
-      "id": "4467bdbbce",
-      "title": "The Beginner-Friendly Bambu Lab A1 Combo Multi-Color 3D Printer Drops to $360 at Best Buy",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lUThCT2N2S0p6cEhVVXlzc2tpVE5FMGI3aVhfM2J6SERSSTlMUVlfTFJWU19lNUhDemY2b29iZFdIc2hxbFBFRnhiSmN4d2ZOSmVORUVrUktlLThZcTZVSkM0dkNsbm9hdlJ5R3h3Q0QzcVNWOTMwb3NoTQ?oc=5",
-      "media": "IGN",
-      "uvpm": 300000,
-      "uvpm_display": "300K",
-      "tier": 2,
-      "category": "hands_on_review",
-      "brands": [
-        "Bambu Lab"
-      ],
-      "published": "2026-12-31T19:00:00+00:00",
-      "summary": "The Beginner-Friendly Bambu Lab A1 Combo Multi-Color 3D Printer Drops to $360 at Best Buy &nbsp;&nbsp; IGN"
-    },
-    {
-      "id": "88f57bb20d",
-      "title": "Blackbird Drone Makes Record Time at Bambu Lab Race in South Africa",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDVjRUlSQ202a29sc093Nnp0alBWajlJUXExYm10T010bmdCV2ZTUGhXRTdrajlGbEh2U0NwSmtMb3dlckM4aWN3S2IteERVUUJpMjM4SUlBa193VDhuQ3NHVm8xRmFYQTJBVDc2ekRZMnRwQ0JWc0tTdjZsN1RpU3dFX2poOE03b1BxM3l4eEZZSzhBWHFYUkVVN2JhNnBkZVdF?oc=5",
-      "media": "Dronelife",
+      "id": "9dcd0e732a",
+      "title": "3D-Printed Drone Clocks 727 Km/h At Bambu Lab’s Cape Town Speed Challenge",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcXNES1phcVFaN3gzdUZNU3ZKRnB0RVRkOU1TRVRHaTBxLUZoSGgydlJDM1lURWVpNlVfZDdrMmJtQUNpcFltWWYzcnd6cVh1WFd4Yzc0ME1TckpueG4wZXp5MFQxX3BTTHhOZFQwaGhxNEtUYjV6N3BzNnR4Znp2UTFkaldTbjNZTXZfc2RnR1pqTlNGTUZVVFNpMjFMZw?oc=5",
+      "media": "SMBtech",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -48,29 +33,29 @@
       "brands": [
         "Bambu Lab"
       ],
-      "published": "2026-12-31T16:23:41+00:00",
-      "summary": "Blackbird Drone Makes Record Time at Bambu Lab Race in South Africa &nbsp;&nbsp; Dronelife"
+      "published": "2027-01-01T08:38:14+00:00",
+      "summary": "3D-Printed Drone Clocks 727 Km/h At Bambu Lab’s Cape Town Speed Challenge &nbsp;&nbsp; SMBtech"
     },
     {
-      "id": "75e8818338",
-      "title": "Drone speed record: Australian accelerates 3D-printed quadcopter to 727.4 km/h",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90NlY1YXJmSGJhczN2Z2hRVWNwRmlnUHAydnVnNVQ2OWRfVXNCQ1hPYVB2VzBObFBaWFhjRTQtMzVqQWw4cTE5S3hJMGNEQU81WWVyNndfWGw4cWI5SVRvbnhrZHBHaGY0bWpOWF9WNmM?oc=5",
-      "media": "dev.ua",
+      "id": "f34f027ac0",
+      "title": "With up to $400 off at Creality, 2027 is the year to finally take up 3D printing",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUx1ZkU3bTNGQ2ViTjI3dzJFUkNSSTlKMlFETTNiREJZTkhQZUoyWjd3UzgxM2I2bjZJWnEtc1NyYllnUlE0ay1QRFNmSlRWWmdaZWJzSkFLa2dnSUlhOE1SaWdMaUwweTNJOEVIaVFidWtrbldHVUZzMzNnOGc4NFQ0eXdTTXZQc2pscFIwdVRkUkY0WDN5ZFlfV3NUMFpuRi12TDhzTk9XdlhUcW80Q3dLUXFNNkE?oc=5",
+      "media": "Creative Bloq",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
       "category": "brand_news",
       "brands": [
-        "Bambu Lab"
+        "Creality"
       ],
-      "published": "2026-12-31T12:53:00+00:00",
-      "summary": "Drone speed record: Australian accelerates 3D-printed quadcopter to 727.4 km/h &nbsp;&nbsp; dev.ua"
+      "published": "2027-01-01T15:00:00+00:00",
+      "summary": "With up to $400 off at Creality, 2027 is the year to finally take up 3D printing &nbsp;&nbsp; Creative Bloq"
     },
     {
-      "id": "9be670ab50",
-      "title": "From Creative Hobby to Small Business: Library Makerspace Helps Patrons Turn Ideas into Reality",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZVNDQUotbHBKekpXVTItVlJzMXZ5RURsYUlyQkxJUWRwTFNpdjBVdktBeFp1YmlXQlhnUTdiYnBIVFJFQnlhT3VNMlVtNGh6dkhZM0pLcjA0eC1DUlNXWlVmbjVOOVNidi0xNUhqenFhMjZMM01PQVcyWDBxZ1lHeHZlSS1Fb0xUSF9lLVdiVDl4aGVKbUk1bUpiZnoyazFxZ0k1UkFFYW5FUW5hMllHVlI5MXdYU0xVcldVRTFEd0xHWnJNcVdjSGhaNA?oc=5",
-      "media": "Orange Leader",
+      "id": "6bda3d798f",
+      "title": "'Small but mighty' gadget that's must-have for craft lovers is £70 off for New Year",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2NJT2ZvenEzMENOU0VWTzJTRUV4RnFWUHZlT1BXcEh6RFE1Z2wyWDhCUTlzTVlGVmtkZzFtaTBjdnN5bU5vZER6ZnRrMW5XSGF1al9iWjZzUHdxZ3VrdXRkMXJTck1wV1RvalNUQ3lvUzZGXzhZVjZnT19XVG4xQXJjVk_SAYoBQVVfeXFMTmlXczh6MDZDdzh2Vk81RUtrald5dC1DUVJ6TkpoZXNNYk9jSENHMHcyQ240dmZmYkc3YlV3V0FJYlZvQy1pYldZSlpzRzFKSjUxTUh2Q21pZTRwY0NITXgxRTRXYUdFaHVKSlM5czFmVW9qVW9STjJGZUVKR0w1VDZPOHloUGZ2M2J3?oc=5",
+      "media": "The Mirror",
       "uvpm": 300000,
       "uvpm_display": "300K",
       "tier": 2,
@@ -78,8 +63,8 @@
       "brands": [
         "Cricut"
       ],
-      "published": "2026-12-31T21:05:23+00:00",
-      "summary": "From Creative Hobby to Small Business: Library Makerspace Helps Patrons Turn Ideas into Reality &nbsp;&nbsp; Orange Leader"
+      "published": "2027-01-01T20:03:00+00:00",
+      "summary": "'Small but mighty' gadget that's must-have for craft lovers is £70 off for New Year &nbsp;&nbsp; The Mirror"
     }
   ]
 }
